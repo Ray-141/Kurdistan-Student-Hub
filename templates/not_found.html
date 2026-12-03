@@ -1,0 +1,10 @@
+{% extends "directory.html" %}
+{% block title %}{{ t("Page not found") }}{% endblock %}
+{% block content %}
+<main class="content">
+    <section class="hero directory-hero">
+        <h1>{{ t("Page not found") }}</h1>
+        <a href="{{ url_for('home') }}">{{ t("Home") }}</a>
+    </section>
+</main>
+{% endblock %}

@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KSH background previews</title>
+<style>
+* {box-sizing:border-box}
+body {margin:0;background:#101b22;color:#f9efdd;font:15px/1.4 system-ui,sans-serif}
+main {display:flex;flex-direction:column;height:100dvh}
+header {display:flex;align-items:center;flex-wrap:wrap;gap:12px 24px;padding:12px clamp(12px,3vw,40px);border-bottom:1px solid #546464}
+h1 {font:600 20px Georgia,serif;margin:0}
+fieldset {display:flex;flex-wrap:wrap;gap:4px;border:0;padding:0;margin:0;min-width:0}
+button,select {font:inherit;color:inherit;background:#203039;border:1px solid #536569;border-radius:8px;padding:8px 11px;cursor:pointer}
+button[aria-pressed=true] {background:#ebd4a8;color:#202c2c}
+label {display:flex;align-items:center;gap:8px}
+iframe {width:100%;flex:1;border:0;background:#152330}
+@media(max-width:590px){header{gap:8px}h1{width:100%}button,select{font-size:13px;padding:7px}}
+</style>
+<main>
+<header>
+  <h1>Background previews</h1>
+  <fieldset aria-label="Background">
+    <button data-design="mist">Mist layers</button>
+    <button data-design="afterglow">Amber crest</button>
+    <button data-design="ink">Etched ridges</button>
+    <button data-design="contours">Contours</button>
+    <button data-design="woven">Woven border</button>
+    <button data-design="dusk">Dusk landscape</button>
+  </fieldset>
+  <label>Page <select id="page">
+    <option value="university">University</option><option value="home">Homepage</option>
+    <option value="college">College</option><option value="department">Department</option>
+  </select></label>
+  <label>Language <select id="lang"><option value="en">English</option><option value="ckb">کوردی</option></select></label>
+</header>
+<iframe title="Live KSH background preview" id="preview"></iframe>
+</main>
+<script>
+const paths = {
+  home: '/', university: '/university/erbil-polytechnic-university',
+  college: '/college/erbil-technical-engineering-college',
+  department: '/department/erbil-technical-engineering-college-building-services-engineering'
+};
+const frame = document.querySelector('#preview');
+const page = document.querySelector('#page');
+const lang = document.querySelector('#lang');
+const buttons = [...document.querySelectorAll('[data-design]')];
+const params = new URLSearchParams(location.search);
+let design = buttons.some(b => b.dataset.design === params.get('design')) ? params.get('design') : 'mist';
+page.value = Object.hasOwn(paths, params.get('page')) ? params.get('page') : 'university';
+lang.value = params.get('lang') === 'ckb' ? 'ckb' : 'en';
+
+function artwork(kind) {
+  if (kind === 'contours') {
+    return Array.from({length:29}, (_,i) => {
+      const n = i * 16;
+      return '<path transform="translate('+n+' '+(-n*0.44)+')" d="M-600 735 C-340 575 -210 720 -38 540 S115 450 232 411 S395 425 483 284 S655 326 722 160 S824 180 936 52 S1115 60 1280 -80" fill="none" stroke="'+(i%7===0?'#dabb84':'#70ada7')+'" stroke-opacity="'+(i%7===0?'.44':'.28')+'" stroke-width="'+(i%7===0?'1.7':'1.2')+'"/>';
+    }).join('');
+  }
+  if (kind === 'woven') {
+    const diamonds = Array.from({length:18},(_,i)=>{
+      const y=i*52;
+      return '<g transform="translate(0 '+y+')"><path d="M3 26l23-23 23 23-23 23z M12 26l14-14 14 14-14 14z" fill="none" stroke="#d9bd91" stroke-width="2"/><path d="M19 26l7-7 7 7-7 7z" fill="#b77c68"/><path d="M55 0v20l6 6-6 6v20" fill="none" stroke="#70a399" stroke-width="2"/></g>';
+    }).join('');
+    return '<g opacity=".65">'+diamonds+'</g><g transform="translate(1200 0) scale(-1 1)" opacity=".65">'+diamonds+'</g>';
+  }
+  return '<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#172b36"/><stop offset=".65" stop-color="#415657"/><stop offset="1" stop-color="#ad8566"/></linearGradient></defs><rect width="1200" height="820" fill="url(#sky)"/><path fill="#526066" d="M0 320L95 291 174 304 268 239 328 255 392 232 490 296 553 276 635 316 718 273 795 283 901 212 954 238 1040 202 1120 243 1200 221V820H0Z"/><path fill="#394f54" d="M0 331l122 21 102-39 117 52 121-34 124 37 108-12 91 34 116-69 125 24 109-47 65 14v508H0Z"/><path fill="#273e45" d="M0 373q120-49 235 12t227 12 213 19 226-14 299-58v476H0Z"/><path fill="#1c3037" d="M0 444q210-64 345 5t329 10 305-18 221-14v393H0Z"/>';
+}
+
+// Each ridge combines a broad silhouette with smaller, irregular shoulders.
+function ridgeArtwork(kind) {
+  const amber = kind === 'afterglow';
+  const etched = kind === 'ink';
+  const layers = etched ? 4 : 6;
+  const shapes = [];
+  const defs = [];
+  for (let i = 0; i < layers; i++) {
+    const points = [];
+    for (let x = -8; x <= 1210; x += 6) {
+      const depth = i / (layers - 1);
+      const y = 283 + 42*i
+        + (36-depth*11)*Math.sin(x/(120+i*11)+i*2.7)
+        + (19-depth*6)*Math.sin(x/57+i*1.8)
+        + (8-depth*4)*Math.sin(x/26+i)
+        + (4-depth*2)*Math.sin(x/9.7+2*i)
+        + 2*Math.sin(x/3.7+i);
+      points.push(x+','+y.toFixed(1));
+    }
+    const line = 'M'+points.join(' L');
+    const colors = amber
+      ? ['#80746b','#626774','#484e61','#333f52','#253446','#1a293b']
+      : etched ? ['#46586a','#394957','#2d4052','#202f42']
+      : ['#2c3c4a','#293947','#253542','#21303e','#1b2939','#172335'];
+    defs.push('<linearGradient id="r'+i+'" x2="0%" y2="100%"><stop stop-color="'+colors[i]+'"/><stop offset=".83" stop-color="#111a2e"/></linearGradient>');
+    shapes.push('<path d="'+line+' L1210,820 H-8Z" fill="url(#r'+i+')"/>');
+    if (etched || (amber && i===0)) {
+      shapes.push('<path d="'+line+'" fill="none" stroke="'+(amber?'#f0bc86':'#9fb2ba')+'" stroke-width="'+(amber?2:1)+'" opacity=".5"/>');
+    }
+    if (etched) {
+      for (const shift of [5,12,22]) shapes.push('<path transform="translate(0 '+shift+')" d="'+line+'" fill="none" stroke="#a8adb0" stroke-width=".8" opacity=".15"/>');
+    }
+  }
+  const glow = amber ? '#a57b64' : etched ? '#344854' : '#304356';
+  return '<defs>'+defs.join('')+'<radialGradient id="haze" cx="'+(amber?'78%':'52%')+'" cy="47%" r="64%"><stop stop-color="'+glow+'" stop-opacity=".69"/><stop offset=".85" stop-color="#111a2e" stop-opacity="0"/></radialGradient></defs><rect width="1200" height="820" fill="url(#haze)"/>'+shapes.join('');
+}
+function applyDesign() {
+  const doc = frame.contentDocument;
+  if (!doc?.body) return;
+  const ridge = ['mist','afterglow','ink'].includes(design);
+  const svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" preserveAspectRatio="'+(ridge?'xMidYMid slice':'none')+'">'+(ridge?ridgeArtwork(design):artwork(design))+'</svg>';
+  const url = 'url("data:image/svg+xml,'+encodeURIComponent(svg)+'")';
+  const backdrop = url + (ridge ? ',var(--home-backdrop)' : ',linear-gradient(125deg,#10262b,#182c36 55%,#10232a)');
+  const style = doc.querySelector('#background-concept') || doc.head.appendChild(doc.createElement('style'));
+  style.id = 'background-concept';
+  style.textContent = `
+    body.ksh-theme, .home-page #universities, .home-page #resources {
+      background-image:${backdrop};background-size:100% 100vh,cover;background-attachment:fixed;
+    }
+    .university-page .directory-hero, .home-page .home-directory-start {
+      background-color:rgb(14 31 39 / 76%);background-image:none;
+    }
+    .university-page .card { background:rgb(24 45 51 / 94%); }
+    .home-page #universities, .home-page #resources {background-color:#172b31}
+  `;
+  if (ridge) {
+    style.textContent += `
+      .home-page #universities,.home-page #resources,body.university-page {
+        background-color:#111a2e;background-repeat:no-repeat;background-size:100% 100vh,cover;
+      }
+      .university-page .directory-hero,.home-page .home-directory-start {
+        background:linear-gradient(115deg, rgb(13 25 40 / 87%), rgb(17 31 45 / 69%));
+      }
+      .university-page .card {background:rgb(23 38 53 / 94%)}
+    `;
+  }
+  if (design === 'mist' && page.value === 'home') {
+    style.textContent += `
+      body.home-page {background:#111a2e}
+      .home-page main {isolation:isolate;background:transparent}
+      .home-page main::before {
+        content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+        background:${url} center / cover no-repeat,#111a2e;
+      }
+      .home-page #universities,.home-page #resources {
+        background:transparent;border-top:0;
+      }
+      .home-page .parallax {background:#111a2e}
+      .home-page .parallax__visuals {
+        mask-image:linear-gradient(to bottom,#000 86%,rgb(0 0 0 / 93%) 89%,
+          rgb(0 0 0 / 58%) 94%,rgb(0 0 0 / 14%) 98%,transparent);
+      }
+      .home-page #universities {
+        background-image:linear-gradient(to bottom,#111a2e,transparent clamp(60px,8vh,100px));
+      }
+      .home-page #resources .section-heading::before {
+        content:"";display:block;height:2px;
+        margin-block:0 clamp(24px,3vw,42px);
+        background:linear-gradient(90deg,transparent,#728183 13%,#b7a260 50%,#728183 87%,transparent);
+      }
+      .home-page .parallax::after {
+        background:linear-gradient(to bottom,rgb(15 25 36 / 48%),transparent 17%);
+      }
+    `;
+  }
+  buttons.forEach(b=>b.setAttribute('aria-pressed', String(b.dataset.design===design)));
+  history.replaceState(null,'','?'+new URLSearchParams({design,page:page.value,lang:lang.value}));
+}
+function loadPage() {
+  frame.src = paths[page.value]+'?lang='+lang.value+(page.value==='home' && design!=='mist'?'#universities':'');
+}
+frame.addEventListener('load',()=>{
+  const path = frame.contentWindow.location.pathname;
+  page.value = Object.keys(paths).find(k=>paths[k]===path) || (path==='/'?'home':path.split('/')[1]);
+  lang.value = frame.contentDocument.documentElement.lang==='ckb'?'ckb':'en';
+  applyDesign();
+  if (page.value === 'home' && design === 'mist' && !frame.contentWindow.location.hash) {
+    const win = frame.contentWindow;
+    const section = frame.contentDocument.getElementById('universities');
+    win.scrollBy({top:section.getBoundingClientRect().top - win.innerHeight * .48,behavior:'instant'});
+  }
+});
+buttons.forEach(b=>b.onclick=()=>{design=b.dataset.design;applyDesign()});
+page.onchange=lang.onchange=loadPage;
+loadPage();
+</script>
+</html>

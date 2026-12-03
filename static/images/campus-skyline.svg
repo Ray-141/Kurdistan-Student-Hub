@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 290" fill="none">
+  <defs>
+    <pattern id="arcade" x="0" y="0" width="29" height="42" patternUnits="userSpaceOnUse">
+      <path fill="#937e67" d="M4 41V18a9 9 0 0 1 18 0v23Z"/>
+      <path fill="#294b49" d="M7 42V19a7 7 0 0 1 14 0v23Z"/>
+    </pattern>
+    <pattern id="windows" width="19" height="20" patternUnits="userSpaceOnUse">
+      <path fill="#35534f" d="M4 3h8v11H4z"/><path fill="#eee0aa" d="M5 4h2v8H5z" opacity=".65"/>
+    </pattern>
+    <g id="cypress"><path fill="#264d49" d="M0 0c-11 23-20 55-13 67l10 5v15h5V71l8-5C17 48 7 12 0 0Z"/><path stroke="#41625a" d="M0 16v49m-8-20 8 13 6-16"/></g>
+    <g id="arch"><path d="M0 67V21L26 5l26 16v46H38V40a12 12 0 0 0-24 0v27Z" fill="#caab85"/><path d="m-3 21 29-18 29 18" stroke="#f0d5a5" stroke-width="4"/></g>
+  </defs>
+  <path fill="#355c56" d="M0 168q90-23 197-9t203-5q98-15 192 1t175 1q125-23 242-12t202-4q140-18 227-11t162-12v173H0Z"/>
+  <!-- The low reading hall and the taller courtyard clock tower share a stone arcade. -->
+  <path fill="#b89e7e" d="M45 132h234v52H45z"/><path fill="url(#arcade)" d="M52 132h222v37H52z"/>
+  <path fill="#e2c69a" d="m35 130 55-17h140l61 17v5H35z"/>
+  <use href="#arch" x="144" y="109"/>
+  <path fill="#9c9079" d="M728 139h142v39H728z"/><path fill="url(#windows)" d="M736 144h127v23H736z"/>
+  <path fill="#d7b78d" d="M722 136h153v6H722z"/>
+  <path fill="#ac977c" d="M929 120h242v63H929z"/><path fill="url(#arcade)" d="M933 128h231v40H933z"/>
+  <path fill="#e5c99e" d="M921 118h257v8H921z"/>
+  <path fill="#cba880" d="M1172 75h42v102h-42z"/><path fill="#98836c" d="M1203 75h11v102h-11z"/>
+  <path fill="#e2c19a" d="M1168 72h50v6h-50zm2-33h45v34h-45z"/>
+  <path fill="#a08b75" d="M1204 39h11v34h-11z"/>
+  <path fill="#375853" d="m1164 40 29-25 28 25z"/><path stroke="#5e6657" stroke-width="2" d="M1193 8v10"/>
+  <circle cx="1188" cy="56" r="9" fill="#f2deac" stroke="#766d5f" stroke-width="2"/>
+  <path stroke="#405851" stroke-width="1.8" d="M1188 50v6l5 2"/>
+  <path fill="#50655a" d="M1184 91h6v24h-6zm10 0h6v24h-6z"/>
+  <path fill="#c0a27e" d="M1215 113h185v65h-185z"/><path fill="url(#arcade)" d="M1220 128h173v40h-173z"/>
+  <path fill="#dfbf92" d="m1209 111 28-9h142l29 9v6h-199z"/><use href="#arch" x="1275" y="103"/>
+  <g>
+    <use href="#cypress" x="16" y="100"/><use href="#cypress" x="318" y="98"/><use href="#cypress" x="334" y="116"/>
+    <use href="#cypress" x="490" y="123"/><use href="#cypress" x="896" y="106"/>
+    <use href="#cypress" x="1430" y="88"/><use href="#cypress" x="1451" y="104"/><use href="#cypress" x="1557" y="92"/>
+  </g>
+  <path fill="#264c48" d="M0 173q120-11 255-2t233-5q132-10 260 4t216-2q111-14 219-5t207-2q102-11 210-4v133H0Z"/>
+  <path stroke="#6d8675" opacity=".65" d="M0 187q107-10 216-4t195-3m477 5q102-15 218-9t186 0m114-2q108-9 194-4"/>
+  <path fill="#193c3b" d="M0 210q165-10 311 1t288-2q122-14 239-4t212-1q150-12 287-3t263-5v94H0Z"/>
+</svg>

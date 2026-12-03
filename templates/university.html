@@ -1,0 +1,54 @@
+{% extends "directory.html" %}
+{% block title %}{{ t(university.name) }}{% endblock %}
+{% block content %}
+<main class="content">
+        <nav class="breadcrumb" aria-label='{{ t("Breadcrumb") }}'>
+            <a href="{{ url_for('home') }}#universities">{{ t("Universities") }}</a>
+            <span aria-hidden="true">/</span>
+            <span aria-current="page">{{ t(university.name) }}</span>
+        </nav>
+
+        <section class="hero directory-hero">
+            <h1>{{ t(university.name) }}</h1>
+            <p>{{ t(university.location) }}</p>
+            <p>{{ t(university.summary) }}</p>
+            <p>{{ university.colleges | length }} {{ t("Academic units") }} {% if department_count %}&middot; {{ department_count }} {{ t("departments listed") }}{% endif %}</p>
+        </section>
+
+        <section class="card" aria-labelledby="admissions-heading">
+            <h2 id="admissions-heading">{{ t("Admissions") }}</h2>
+            <p>{% if university.admission_year %}{{ t("Academic year") }} {{ university.admission_year }}. {% endif %}{{ t("Check the university portal for entry requirements and deadlines.") }}</p>
+            <ul class="directory-links">
+                <li><a href="{{ university.registration_url }}">{{ t("New student registration") }}</a></li>
+                {% if university.admissions_url %}<li><a href="{{ university.admissions_url }}">{{ t("Admissions portal") }}</a></li>{% endif %}
+            </ul>
+        </section>
+
+        {% for kind in ('School', 'College', 'Institute') if university.colleges | selectattr('kind', 'equalto', kind) | list %}
+            <section aria-labelledby="{{ kind | lower }}-heading">
+                <h2 id="{{ kind | lower }}-heading">{{ t({'College':'Colleges','Institute':'Institutes','School':'Schools'}[kind]) }}</h2>
+                <div class="college-list">
+                    {% for college in university.colleges if college.kind == kind %}
+                        <article class="university-card directory-card">
+                            <h3>
+                                <a href="{{ url_for('college_detail', college_id=college.id) }}">{{ t(college.name) }}</a>
+                            </h3>
+                            <p>{{ t(college.location) }} {% if college.departments %}&middot; {{ college.departments | length }} {{ t("departments listed") }}{% endif %}</p>
+                        </article>
+                    {% endfor %}
+                </div>
+            </section>
+        {% endfor %}
+
+        <section class="card">
+            <h2>{{ t("University resources") }}</h2>
+            <ul class="directory-links">
+                <li><a href="{{ university.official_url }}">{{ t("Official website") }}</a></li>
+                {% if university.history_url %}<li><a href="{{ university.history_url }}">{{ t("University history") }}</a></li>{% endif %}
+                <li><a href="{{ university.programs_url }}">{{ t("Program catalog") }}</a></li>
+                {% if university.moodle_url %}<li><a href="{{ university.moodle_url }}">{{ t("EPU Moodle courses") }}</a></li>{% endif %}
+                {% if university.curriculum_url %}<li><a href="{{ university.curriculum_url }}">{{ t("Bologna and ECTS portal") }}</a></li>{% endif %}
+            </ul>
+        </section>
+    </main>
+{% endblock %}

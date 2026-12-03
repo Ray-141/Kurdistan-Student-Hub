@@ -1,0 +1,46 @@
+{% extends "directory.html" %}
+{% block title %}{{ t(department.name) }}{% endblock %}
+{% block content %}
+<main class="content">
+        <nav class="breadcrumb" aria-label='{{ t("Breadcrumb") }}'>
+            <a href="{{ url_for('home') }}#universities">{{ t("Universities") }}</a>
+            <span aria-hidden="true">/</span>
+            <a href="{{ url_for('university_detail', university_id=university.id) }}">{{ t(university.name) }}</a>
+            <span aria-hidden="true">/</span>
+            <a href="{{ url_for('college_detail', college_id=college.id) }}">{{ t(college.name) }}</a>
+            <span aria-hidden="true">/</span>
+            <span aria-current="page">{{ t(department.name) }}</span>
+        </nav>
+
+        <section class="hero directory-hero">
+            <h1>{{ t(department.name) }}</h1>
+            <p>{{ t(college.name) }} &middot; {{ t(college.location) }}</p>
+            {% if department.awards %}
+                <p>{{ department.awards | map('translate') | join(' / ') }}</p>
+            {% endif %}
+        </section>
+
+        <section class="card">
+            <h2>{{ t("Program and admissions information") }}</h2>
+            <p>{{ t("Check the university portal for entry requirements and deadlines.") }}</p>
+            <ul class="directory-links">
+                {% for label, url in college.sources %}
+                    <li><a href="{{ url }}">{{ t(label) }}</a></li>
+                {% endfor %}
+                <li><a href="{{ university.registration_url }}">{{ t("New student registration") }}</a></li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>{{ t("Courses and study materials") }}</h2>
+            {% if not college.moodle_url %}<p><a href="{{ university.programs_url }}">{{ t("Program catalog") }}</a></p>{% endif %}
+            <ul class="directory-links">
+                {% for label, url in department.resources %}
+                    <li><a href="{{ url }}">{{ t(label) }}</a></li>
+                {% endfor %}
+                {% if college.moodle_url %}<li><a href="{{ college.moodle_url }}">{{ t("EPU Moodle courses") }}</a></li>{% endif %}
+                {% if university.curriculum_url %}<li><a href="{{ university.curriculum_url }}">{{ t("Bologna and ECTS portal") }}</a></li>{% endif %}
+            </ul>
+        </section>
+    </main>
+{% endblock %}

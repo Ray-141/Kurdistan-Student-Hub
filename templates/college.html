@@ -1,0 +1,60 @@
+{% extends "directory.html" %}
+{% block title %}{{ t(college.name) }}{% endblock %}
+{% block content %}
+<main class="content">
+        <nav class="breadcrumb" aria-label='{{ t("Breadcrumb") }}'>
+            <a href="{{ url_for('home') }}#universities">{{ t("Universities") }}</a>
+            <span aria-hidden="true">/</span>
+            <a href="{{ url_for('university_detail', university_id=university.id) }}">{{ t(university.name) }}</a>
+            <span aria-hidden="true">/</span>
+            <span aria-current="page">{{ t(college.name) }}</span>
+        </nav>
+
+        <section class="hero directory-hero">
+            <h1>{{ t(college.name) }}</h1>
+            <p>{{ t(college.location) }}</p>
+            {% if college.summary %}<p>{{ t(college.summary) }}</p>{% endif %}
+        </section>
+
+        {% if college.departments %}
+        <section aria-labelledby="departments-heading">
+            <h2 id="departments-heading">{{ t("Departments") }}</h2>
+            <form class="search-form" action="{{ url_for('college_detail', college_id=college.id) }}" method="get">
+                {% if rtl %}<input type="hidden" name="lang" value="ckb">{% endif %}
+                <input type="search" name="q" aria-label='{{ t("Search departments") }}' placeholder='{{ t("Search departments") }}' value="{{ search_query }}">
+                <button type="submit">{{ t("Search") }}</button>
+            </form>
+
+            {% if search_query %}
+                <p>{{ departments | length }} {{ t("of") }} {{ college.departments | length }} {{ t("departments") }} &middot; <a href="{{ url_for('college_detail', college_id=college.id) }}">{{ t("Clear search") }}</a></p>
+            {% endif %}
+
+            {% if departments %}
+                <div class="college-list">
+                    {% for department in departments %}
+                        <article class="university-card directory-card">
+                            <h3><a href="{{ url_for('department_detail', department_id=department.id) }}">{{ t(department.name) }}</a></h3>
+                            {% if department.awards %}
+                                <p>{{ department.awards | map('translate') | join(' / ') }}</p>
+                            {% endif %}
+                        </article>
+                    {% endfor %}
+                </div>
+            {% else %}
+                <p>{{ t("No departments match your search.") }}</p>
+            {% endif %}
+        </section>
+
+        {% endif %}
+        <section class="card">
+            <h2>{{ t("Official information") }}</h2>
+            <ul class="directory-links">
+                {% for label, url in college.sources %}
+                    <li><a href="{{ url }}">{{ t(label) }}</a></li>
+                {% endfor %}
+                <li><a href="{{ university.registration_url }}">{{ t("New student registration") }}</a></li>
+                {% if college.moodle_url %}<li><a href="{{ college.moodle_url }}">{{ t("EPU Moodle courses") }}</a></li>{% endif %}
+            </ul>
+        </section>
+    </main>
+{% endblock %}

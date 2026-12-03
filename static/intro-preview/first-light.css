@@ -1,0 +1,103 @@
+.first-light-atlas {
+    --atlas-progress: 1;
+    --atlas-travel: 180px;
+    --atlas-drift: 115px;
+}
+
+.first-light-atlas .first-light-image {
+    animation: none;
+    transform: scale(1.025) translateY(calc(var(--atlas-progress) * 16px));
+}
+
+.first-light-atlas::after {
+    background:
+        linear-gradient(180deg, rgb(10 17 31 / 55%), transparent 24%),
+        linear-gradient(90deg, rgb(12 22 40 / 88%), rgb(12 22 40 / 65%) 38%, rgb(12 22 40 / 22%) 100%);
+}
+
+.first-light-atlas .first-light-intro {
+    position: relative;
+    z-index: 1;
+}
+
+.first-light-atlas-art {
+    position: absolute;
+    top: 49%;
+    right: max(var(--home-gutter), calc((100% - 1760px) / 2));
+    width: min(42%, 640px);
+    height: auto;
+    overflow: visible;
+    transform: translateY(calc(-50% + var(--atlas-progress) * var(--atlas-drift)));
+    pointer-events: none;
+}
+
+.first-light-atlas-art :is(.atlas-orbit, .atlas-back, .atlas-map, .atlas-front) {
+    transform-box: fill-box;
+    transform-origin: center;
+}
+
+.first-light-atlas-art .atlas-orbit {
+    transform: scale(calc(1 + var(--atlas-progress) * .1));
+}
+
+.first-light-atlas-art .atlas-base {
+    transform: translateY(calc(var(--atlas-progress) * 12px));
+}
+
+.first-light-atlas-art .atlas-back {
+    transform: translateY(calc(var(--atlas-progress) * -32px)) rotate(calc(var(--atlas-progress) * 5deg));
+}
+
+.first-light-atlas-art .atlas-map {
+    transform: translate(calc(var(--atlas-progress) * -24px), calc(var(--atlas-progress) * -76px)) rotate(calc(var(--atlas-progress) * -12deg));
+}
+
+.first-light-atlas-art .atlas-front {
+    transform: translate(calc(var(--atlas-progress) * 30px), calc(var(--atlas-progress) * 48px)) rotate(calc(var(--atlas-progress) * 14deg));
+}
+
+@media (min-width: 901px) {
+    .first-light-atlas .first-light-intro h1,
+    .first-light-atlas .first-light-intro p {
+        max-width: 56%;
+    }
+}
+
+@media (max-width: 900px) {
+    .first-light-atlas {
+        --atlas-travel: 90px;
+
+        grid-template-rows: 1fr auto;
+        align-items: end;
+        min-height: 0;
+        padding-block: 106px 48px;
+    }
+
+    .first-light-atlas::after {
+        background: linear-gradient(180deg, rgb(10 17 31 / 82%), rgb(10 17 31 / 34%) 37%, rgb(10 17 31 / 94%) 100%);
+    }
+
+    .first-light-atlas .first-light-intro {
+        grid-row: 2;
+    }
+
+    .first-light-atlas-art {
+        position: relative;
+        inset: auto;
+        grid-row: 1;
+        justify-self: center;
+        width: min(82%, 390px, 43svh);
+        margin-block: 22px 12px;
+        transform: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .first-light-atlas {
+        --atlas-drift: 0px;
+    }
+
+    .first-light-atlas .first-light-image {
+        transform: none;
+    }
+}

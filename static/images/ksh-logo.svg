@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 48" fill="none">
+  <circle cx="36" cy="11" r="6" fill="#FFC570"/>
+  <!-- The ridge folds into the gutter of an open book. -->
+  <path d="M3 27 19 9l9 12 5-5 10 9 10-3v11c-10 0-17 3-25 9-7-6-16-9-25-10z" fill="#FFF1D8"/>
+  <path d="m19 14 7 10-6-3-6 3z" fill="#477572"/>
+  <path d="M28 36c6-5 13-8 21-9-8 0-16 2-21 6-5-4-12-6-20-6 7 2 14 5 20 9z" fill="#27514F"/>
+  <path d="M4 37c9 1 17 4 24 9 7-5 15-8 24-9" stroke="#FFC570" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

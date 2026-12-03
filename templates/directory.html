@@ -1,0 +1,22 @@
+
+<!DOCTYPE html>
+<html lang="{{ 'ckb' if rtl else 'en' }}" dir="{{ 'rtl' if rtl else 'ltr' }}">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}{% endblock %} | {{ t("Kurdistan Student Hub") }}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/home.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/university.css') }}">
+</head>
+<body class="ksh-theme university-page">
+
+    <header class="home-header">
+        {% with brand_url=url_for('home') %}
+            {% include "_brand.html" %}
+        {% endwith %}
+        {% include "_main_nav.html" %}
+    </header>
+    {% block content %}{% endblock %}
+</body>
+</html>

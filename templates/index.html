@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="{{ 'ckb' if rtl else 'en' }}" dir="{{ 'rtl' if rtl else 'ltr' }}">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ t("Kurdistan Student Hub") }}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/home.css') }}">
+    <script src="{{ url_for('static', filename='js/vendor/gsap.min.js') }}" defer></script>
+    <script src="{{ url_for('static', filename='js/vendor/ScrollTrigger.min.js') }}" defer></script>
+    <script src="{{ url_for('static', filename='campus-parallax.js') }}" defer></script>
+</head>
+<body class="ksh-theme home-page">
+    <header class="home-header">
+        {% with brand_url=url_for(request.endpoint) %}
+            {% include "_brand.html" %}
+        {% endwith %}
+        {% include "_main_nav.html" %}
+    </header>
+
+    <main>
+        <section class="parallax" aria-labelledby="campus-title">
+            <div class="parallax__visuals">
+                <div data-parallax-layers class="parallax__layers">
+                    <div class="parallax__landscape parallax__poster">
+                        <img src="{{ url_for('static', filename='images/commute-poster-clean.webp') }}"
+                             class="parallax__layer-img" alt="" fetchpriority="high">
+                    </div>
+                    <div data-parallax-layer="1" class="parallax__landscape parallax__peaks parallax__detail">
+                        <img src="{{ url_for('static', filename='images/commute-peaks-clean.webp') }}"
+                             class="parallax__layer-img" alt="">
+                    </div>
+                    <div data-parallax-layer="2" class="parallax__landscape parallax__foothills parallax__detail">
+                        <img src="{{ url_for('static', filename='images/commute-foothills.webp') }}"
+                             class="parallax__layer-img" alt="">
+                    </div>
+                    <div data-parallax-layer="3" class="parallax__layer-title">
+                        <h1 class="parallax__title" id="campus-title">{{ t("Kurdistan") }} <span>{{ t("Student Hub") }}</span></h1>
+                        <p class="parallax__subtitle">{{ t("Your guide to student life in Kurdistan.") }}</p>
+                    </div>
+                    <img src="{{ url_for('static', filename='images/commute-window.webp') }}"
+                         data-parallax-layer="4" class="parallax__layer-img parallax__detail" alt="">
+                </div>
+            </div>
+            <a class="parallax__explore" href="#universities">{{ t("Explore universities") }} <span aria-hidden="true">&darr;</span></a>
+        </section>
+
+        <section id="universities" class="home-directory" aria-labelledby="universities-heading">
+            <div class="home-shell">
+                <h2 id="universities-heading">{{ t("Explore universities") }}</h2>
+                <div class="home-directory-start">
+                    <div class="home-directory-tools">
+                        <form class="search-form" action="{{ url_for(request.endpoint, _anchor='universities') }}" method="get">
+                            {% if rtl %}<input type="hidden" name="lang" value="ckb">{% endif %}
+                            <input type="search" name="q" aria-label='{{ t("Search universities") }}'
+                                   placeholder='{{ t("Search universities") }}' value="{{ search_query }}">
+                            <button type="submit">{{ t("Search") }}</button>
+                        </form>
+
+                        {% if search_query %}
+                            <a class="home-clear-search" href="{{ url_for(request.endpoint, _anchor='universities') }}">{{ t("Clear search") }}</a>
+                        {% endif %}
+                    </div>
+
+                    {% if universities %}
+                        <ul class="home-university-list">
+                            {% for university in universities %}
+                                <li class="campus-card campus-{{ university.short_name|lower }}">
+                                    <a class="home-university-link"
+                                       href="{{ url_for('university_detail', university_id=university.id) }}">
+                                        <img class="campus-photo" src="{{ url_for('static', filename='images/' ~ university.short_name|lower ~ '-campus.webp') }}" alt="" loading="lazy">
+                                        <span class="campus-caption">
+                                            <span class="campus-initials" dir="ltr">{{ university.short_name }}</span>
+                                            <strong>{{ t(university.name) }}</strong>
+                                        </span>
+                                    </a>
+                                    <div class="campus-location">{{ t(university.location) }}</div>
+                                    <details class="home-colleges">
+                                        <summary>{{ t('Browse schools' if university.short_name == 'UKH' else 'Browse colleges') }}</summary>
+                                        <ul class="college-preview">
+                                            {% for college in university.colleges %}
+                                                <li><a href="{{ url_for('college_detail', college_id=college.id) }}">{{ t(college.name) }}</a></li>
+                                            {% endfor %}
+                                        </ul>
+                                    </details>
+                                </li>
+                            {% endfor %}
+                        </ul>
+                    {% else %}
+                        <p class="home-search-empty">{{ t("No universities found. Try another search.") }}</p>
+                    {% endif %}
+
+                </div>
+            </div>
+        </section>
+
+        <section id="resources" class="resources-section" aria-labelledby="resources-heading">
+            <div class="section-heading home-shell">
+                <h2 id="resources-heading">{{ t("Learning resources") }}</h2>
+                <p>{{ t("Useful tools and courses to build skills beyond the classroom.") }}</p>
+            </div>
+
+            <div class="resource-grid home-shell">
+
+                <article class="resource-card">
+                    <span class="resource-icon">&lt;/&gt;</span>
+                    <p class="resource-category">{{ t("PROGRAMMING") }}</p>
+                    <h3>{{ t("Python & C++") }}</h3>
+                    <p>{{ t("Learn programming fundamentals, solve problems, and build projects.") }}</p>
+                    <a href="https://docs.python.org/3/tutorial/"
+                    target="_blank" rel="noopener noreferrer">
+                        {{ t("Python Tutorial") }} <span>↗</span>
+                    </a>
+                    <a href="https://www.learncpp.com/"
+                    target="_blank" rel="noopener noreferrer">
+                        {{ t("Learn C++") }} <span>↗</span>
+                    </a>
+                </article>
+
+                <article class="resource-card">
+                    <span class="resource-icon">∑</span>
+                    <p class="resource-category">{{ t("MATHEMATICS") }}</p>
+                    <h3>{{ t("Linear Algebra") }}</h3>
+                    <p>{{ t("Understand vectors, matrices, transformations, and the math behind engineering.") }}</p>
+                    <a href="https://www.3blue1brown.com/topics/linear-algebra"
+                    target="_blank" rel="noopener noreferrer">
+                        {{ t("Visual Linear Algebra") }} <span>↗</span>
+                    </a>
+                    <a href="https://www.khanacademy.org/math/linear-algebra"
+                    target="_blank" rel="noopener noreferrer">
+                        {{ t("Khan Academy") }} <span>↗</span>
+                    </a>
+                </article>
+
+                <article class="resource-card">
+                    <span class="resource-icon">⌘</span>
+                    <p class="resource-category">{{ t("ARTIFICIAL INTELLIGENCE") }}</p>
+                    <h3>{{ t("Machine Learning") }}</h3>
+                    <p>{{ t("Explore neural networks and discover how machines learn from data.") }}</p>
+                    <a href="https://www.3blue1brown.com/topics/neural-networks"
+                    target="_blank" rel="noopener noreferrer">
+                        {{ t("Neural Networks Explained") }} <span>↗</span>
+                    </a>
+                    <a href="https://www.kaggle.com/learn/intro-to-machine-learning"
+                    target="_blank" rel="noopener noreferrer">
+                        {{ t("Intro to Machine Learning") }} <span>↗</span>
+                    </a>
+                </article>
+
+                <article class="resource-card">
+                    <span class="resource-icon">▦</span>
+                    <p class="resource-category">{{ t("ENGINEERING TOOLS") }}</p>
+                    <h3>MATLAB</h3>
+                    <p>{{ t("Practice matrix operations, numerical calculations, scripts, and plotting.") }}</p>
+                    <a href="https://matlabacademy.mathworks.com/"
+                    target="_blank" rel="noopener noreferrer">
+                        {{ t("MATLAB Academy") }} <span>↗</span>
+                    </a>
+                    <a href="https://www.mathworks.com/help/matlab/"
+                    target="_blank" rel="noopener noreferrer">
+                        {{ t("MATLAB Documentation") }} <span>↗</span>
+                    </a>
+                </article>
+
+            </div>
+        </section>
+    </main>
+</body>
+</html>

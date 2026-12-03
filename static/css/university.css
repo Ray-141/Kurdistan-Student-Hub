@@ -1,0 +1,93 @@
+.university-page {
+    background: url("../images/mist-ridges.svg") center / cover fixed no-repeat, var(--home-backdrop);
+}
+
+.university-page .home-header {
+    border-bottom: 1px solid var(--home-rule);
+    background: var(--home-night);
+}
+
+.university-page .content {
+    max-width: 1440px;
+    padding-inline: var(--home-gutter);
+    padding-bottom: 1px;
+}
+
+.university-page p,
+.university-page .breadcrumb {
+    color: var(--home-muted);
+}
+
+.university-page .breadcrumb a,
+.university-page .directory-links a {
+    color: var(--home-amber);
+}
+
+.university-page .breadcrumb a:hover,
+.university-page .directory-links a:hover,
+.university-page .directory-card a:hover {
+    text-decoration: underline;
+    text-underline-offset: .2em;
+}
+
+.university-page .directory-hero {
+    padding: clamp(24px, 5vw, 72px);
+    border-color: var(--home-rule);
+    border-bottom-color: var(--home-amber);
+    background: linear-gradient(115deg, rgb(13 25 40 / 87%), rgb(17 31 45 / 69%));
+}
+
+.university-page .directory-hero h1 {
+    max-width: 18ch;
+    margin-bottom: 16px;
+    font: 900 clamp(34px, 5.5vw, 72px)/1 "Arial Black", Arial, sans-serif;
+    letter-spacing: -.055em;
+}
+
+.university-page .directory-hero p {
+    font-size: clamp(15px, 1.6vw, 18px);
+    line-height: 1.6;
+}
+
+.university-page .directory-hero p:last-child {
+    color: var(--home-cream);
+    font-weight: 700;
+}
+
+.university-page .content h2 {
+    margin-bottom: 16px;
+    font: bold clamp(28px, 3.05vw, 44px)/1.1 var(--home-serif);
+    letter-spacing: -.04em;
+}
+
+.university-page .card,
+.university-page .directory-card {
+    padding: clamp(18px, 2.5vw, 32px);
+    border-color: var(--home-rule);
+    border-top: 3px solid var(--home-amber);
+    background: rgb(23 38 53 / 94%);
+}
+
+.university-page .card:hover,
+.university-page .directory-card:hover {
+    transform: none;
+}
+
+.university-page .directory-card:focus-within,
+.university-page .directory-card:hover {
+    background: var(--home-panel-hover);
+}
+
+.university-page .directory-card h3 {
+    font-family: var(--home-serif);
+}
+
+.university-page .directory-card a {
+    color: var(--home-ink);
+}
+
+.university-page .content :is(h1,h2,h3,.breadcrumb [aria-current]) { color: var(--home-ink); }
+.university-page .directory-card { background: linear-gradient(120deg,#244443,#203140); }
+.university-page .search-form input { background: #172a34; color: var(--home-ink); }
+.university-page .search-form button { background: var(--home-cream); color: var(--home-night); }
+.university-page .card a { color: var(--home-cream); }

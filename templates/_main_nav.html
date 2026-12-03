@@ -1,0 +1,14 @@
+<nav class="site-navigation" aria-label="{{ t('Main navigation') }}">
+    <a href="{{ url_for('home') }}">{{ t('Home') }}</a>
+    <details class="nav-directory">
+        <summary>{{ t('Universities') }}</summary>
+        <div class="nav-directory-panel">
+            <a href="{{ url_for('home', _anchor='universities') }}">{{ t('Browse all universities') }}</a>
+            {% for item in nav_universities %}
+                <a href="{{ url_for('university_detail', university_id=item.id) }}">{{ t(item.name) }}</a>
+            {% endfor %}
+        </div>
+    </details>
+    <a href="{{ url_for('home', _anchor='resources') }}">{{ t('Resources') }}</a>
+    {% include "_language.html" %}
+</nav>
