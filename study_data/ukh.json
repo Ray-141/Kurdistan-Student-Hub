@@ -1,0 +1,201 @@
+{
+  "ukh-mbbs-clinical": {
+    "source": "https://www.ukh.edu.krd/programs/bachelor-of-medicine-bachelor-of-surgery-mbbs/",
+    "program": "MBBS · Clinical sciences",
+    "topics": true,
+    "courses": [
+      ["Internal medicine","پزیشکیی ناوخۆ"],
+      ["Pediatrics","پزیشکیی منداڵان"],
+      ["Surgery","نەشتەرگەری"]
+    ],
+    "example": [
+      "Read a fictional patient history and decide which missing details you would want to discuss on a ward round.",
+      "مێژووی نەخۆشێکی خەیاڵی بخوێنەوە و دیاری بکە لە گەڕی پزیشکاندا دەتەوێت باسی کام وردەکاریی ونکراو بکەیت."
+    ]
+  },
+  "ukh-mbbs-pre-clinical": {
+    "source": "https://www.ukh.edu.krd/programs/bachelor-of-medicine-bachelor-of-surgery-mbbs/",
+    "program": "MBBS · Pre-clinical sciences",
+    "topics": true,
+    "courses": [
+      ["Human structure and function","پێکهاتە و کارکردنی جەستەی مرۆڤ"],
+      ["Pathology","نەخۆشیناسی"],
+      ["Pharmacology","دەرمانناسی"]
+    ],
+    "example": [
+      "Trace blood through a heart diagram and explain how the shape of each chamber relates to its job.",
+      "ڕێڕەوی خوێن لە نەخشەی دڵدا بکێشە و پەیوەندیی شێوەی هەر ژوورێکی بە کارەکەی ڕوون بکەرەوە."
+    ]
+  },
+  "ukh-medical-education": {
+    "source": "https://www.ukh.edu.krd/programs/msc-in-medical-education/",
+    "program": "MSc in Health Professions Education",
+    "topics": true,
+    "courses": [
+      ["Teaching and learning","وانەوتنەوە و فێربوون"],
+      ["Assessment and feedback","هەڵسەنگاندن و ڕاوبۆچوون"],
+      ["Curriculum design","داڕشتنی پرۆگرامی خوێندن"]
+    ],
+    "example": [
+      "Design a short lesson, then write one question that would show whether learners understood it.",
+      "وانەیەکی کورت دابڕێژە، پاشان پرسیارێک بنووسە کە تێگەیشتنی فێرخوازان دەربخات."
+    ]
+  },
+  "ukh-dentistry": {
+    "source": "https://www.ukh.edu.krd/programs/bachelor-of-dental-surgery-bds/",
+    "program": "Bachelor of Dental Surgery (BDS)",
+    "topics": true,
+    "courses": [
+      ["Case-based learning in dentistry","فێربوونی پزیشکیی ددان لە ڕێی نموونەی نەخۆشانەوە"],
+      ["Ethics in patient care","ڕەوشت لە چاودێریی نەخۆشدا"]
+    ],
+    "example": [
+      "Read a fictional dental case and explain how you would discuss the patient’s concerns in everyday language.",
+      "نموونەیەکی خەیاڵی لە پزیشکیی ددان بخوێنەوە و بڵێ چۆن بە زمانی ڕۆژانە باسی نیگەرانییەکانی نەخۆشەکە دەکەیت."
+    ]
+  },
+  "ukh-pharmacy": {
+    "source": "https://www.ukh.edu.krd/programs/bsc-in-pharmacy/",
+    "program": "Bachelor of Pharmacy",
+    "courses": [
+      ["Pharmaceutical Chemistry","کیمیای دەرمانی"],
+      ["Pharmacology","دەرمانناسی"],
+      ["Pharmaceutics","فارماسیوتیکس"]
+    ],
+    "example": [
+      "Compare the label on a tablet with one on a liquid medicine. How is the amount of medicine expressed on each?",
+      "نووسینی سەر پاکەتێکی حەب بە هی دەرمانێکی شل بەراورد بکە. بڕی دەرمانەکە لە هەر یەکدا چۆن نووسراوە؟"
+    ]
+  },
+  "ukh-business-and-management": {
+    "source": "https://www.ukh.edu.krd/programs/bsc-in-business-and-management/",
+    "program": "BSc in Business and Management",
+    "courses": [
+      ["Principles of Management","بنەماکانی بەڕێوەبردن"],
+      ["People and Work Culture","کارمەندان و کەلتووری کار"],
+      ["Principles of Marketing","بنەماکانی بازاڕگەری"]
+    ],
+    "example": [
+      "A shop expects twice as many customers on Friday. Plan staffing and explain how you would know the plan worked.",
+      "دووکانێک چاوەڕوانی دوو ئەوەندە کڕیارە لە هەینی. کارمەندەکان دابەش بکە و ڕوون بکەرەوە چۆن دەزانیت پلانەکە سەرکەوتوو بووە."
+    ]
+  },
+  "ukh-economics-and-finance": {
+    "source": "https://www.ukh.edu.krd/programs/bsc-in-banking-and-finance/",
+    "program": "BSc in Banking and Finance",
+    "courses": [
+      ["Microeconomic Principles","بنەماکانی ئابووریی ورد"],
+      ["Principles of Corporate Finance","بنەماکانی دارایی کۆمپانیاکان"],
+      ["Introduction to Banking Systems","پێشەکیی سیستەمە بانکییەکان"]
+    ],
+    "example": [
+      "Compare two ways to finance a shop’s expansion. How would a change in interest rates affect each option?",
+      "دوو ڕێگای دابینکردنی پارە بۆ فراوانکردنی دووکانێک بەراورد بکە. گۆڕانی ڕێژەی سوود چ کاریگەرییەکی لەسەر هەر کامیان هەیە؟"
+    ]
+  },
+  "ukh-computer-science": {
+    "source": "https://www.ukh.edu.krd/programs/bsc-in-computer-science/",
+    "program": "BSc in Computer Science and Artificial Intelligence",
+    "courses": [
+      ["Data Structures and Algorithms","پێکهاتەکانی داتا و ئەلگۆریتمەکان"],
+      ["Machine Learning","فێربوونی ئامێر"],
+      ["AI Ethics and Responsible AI","ڕەوشتی زیرەکیی دەستکرد و بەکارهێنانی بەرپرسیارانەی"]
+    ],
+    "example": [
+      "Given a map of bus stops, describe how a program could find the shortest route and test your idea on two routes.",
+      "لەسەر نەخشەی وێستگەکانی پاس ڕوون بکەرەوە بەرنامەیەک چۆن کورتترین ڕێگا دەدۆزێتەوە و بیرۆکەکەت لەسەر دوو ڕێگا تاقی بکەرەوە."
+    ]
+  },
+  "ukh-computer-engineering": {
+    "source": "https://www.ukh.edu.krd/programs/bsc-in-software-engineering/",
+    "program": "BSc in Software Engineering",
+    "courses": [
+      ["Software Engineering Principles","بنەماکانی ئەندازیاریی نەرمەکاڵا"],
+      ["Web Development","گەشەپێدانی وێب"],
+      ["Principles of Database Systems","بنەماکانی سیستەمەکانی بنکەدراوە"]
+    ],
+    "example": [
+      "A student needs to change a bus booking. Sketch the feature and decide what to test if two people try to book the last seat.",
+      "خوێندکارێک دەیەوێت حجزی پاسەکەی بگۆڕێت. خزمەتگوزارییەکە بکێشە و بڵێ ئەگەر دوو کەس هەمان کورسیی کۆتایی بخوازن چی تاقی دەکەیتەوە."
+    ]
+  },
+  "ukh-natural-resources-engineering-and-management": {
+    "source": "https://www.ukh.edu.krd/programs/bsc-in-energy-resources-engineering-with-a-minor-in-management/",
+    "program": "BSc in Energy Resources Engineering with a minor in Management",
+    "topics": true,
+    "courses": [
+      ["Reservoir engineering","ئەندازیاریی کۆگاکانی نەوت و گاز"],
+      ["Energy conversion","گۆڕینی وزە"],
+      ["Environmental impact assessment","هەڵسەنگاندنی کاریگەری لەسەر ژینگە"]
+    ],
+    "example": [
+      "Compare solar output on two days against a building’s electricity use. When would another source be needed?",
+      "بەرهەمی وزەی خۆر لە دوو ڕۆژدا بە بەکارهێنانی کارەبای بینایەک بەراورد بکە. کەی پێویست بە سەرچاوەیەکی تر دەبێت؟"
+    ]
+  },
+  "ukh-architectural-engineering": {
+    "source": "https://www.ukh.edu.krd/programs/bsc-in-architectural-engineering-and-sustainability/",
+    "program": "BSc in Architectural Engineering and Sustainability",
+    "courses": [
+      ["Architectural Design Studio","ستۆدیۆی دیزاینی تەلارسازی"],
+      ["Steel Design","دیزاینی پێکهاتەی پۆڵایی"],
+      ["Surveying","ڕووپێوی"]
+    ],
+    "example": [
+      "Sketch a small room in plan and in three dimensions. Can someone locate the same doorway in both views?",
+      "ژوورێکی بچووک لە سەرەوە و بە سێ ڕەهەند بکێشە. ئایا کەسێک دەتوانێت هەمان دەرگا لە هەردوو وێنەکەدا بدۆزێتەوە؟"
+    ]
+  },
+  "ukh-civil-engineering": {
+    "source": "https://www.ukh.edu.krd/programs/bsc-in-civil-engineering/",
+    "program": "BSc in Civil Engineering",
+    "courses": [
+      ["Soil Mechanics","میکانیکی خاک"],
+      ["Bridge Design","دیزاینی پرد"],
+      ["Structural Analysis","شیکاریی پێکهاتە"]
+    ],
+    "example": [
+      "Sketch a bridge span and trace how the load from vehicles reaches the ground.",
+      "بەشێکی پردێک بکێشە و ڕێڕەوی گواستنەوەی باری ئۆتۆمبێلەکان بۆ زەوی دیاری بکە."
+    ]
+  },
+  "ukh-politics-and-international-relations": {
+    "source": "https://www.ukh.edu.krd/programs/ba-in-politics-and-international-relations/",
+    "program": "BA in Politics and International Relations",
+    "courses": [
+      ["Political Ideologies","ئایدیۆلۆژیا سیاسییەکان"],
+      ["Comparative Political Systems","سیستەمە سیاسییە بەراوردکارییەکان"],
+      ["International Law and Organisations","یاسا و ڕێکخراوە نێودەوڵەتییەکان"]
+    ],
+    "example": [
+      "Compare how two political systems make the same policy decision. Who gets to propose, debate and approve it?",
+      "بەراورد بکە دوو سیستەمی سیاسی چۆن هەمان بڕیاری سیاسەتی گشتی دەدەن. کێ پێشنیار و گفتوگۆ و پەسەندی دەکات؟"
+    ]
+  },
+  "ukh-law": {
+    "source": "https://www.ukh.edu.krd/programs/ba-in-law/",
+    "program": "BA in Law",
+    "courses": [
+      ["Constitutional Law I","یاسای دەستووری ١"],
+      ["History of Law","مێژووی یاسا"],
+      ["Human Rights Law","یاسای مافەکانی مرۆڤ"]
+    ],
+    "example": [
+      "Read a fictional dispute and separate the facts people agree on from the legal questions they still need to resolve.",
+      "ناکۆکییەکی خەیاڵی بخوێنەوە. ئەو ڕاستییانەی هەردوولا لەسەریان کۆکن لە پرسیارە یاساییە چارەسەرنەکراوەکان جیا بکەرەوە."
+    ]
+  },
+  "ukh-english-language": {
+    "source": "https://www.ukh.edu.krd/programs/ba-in-english/",
+    "program": "BA in English",
+    "courses": [
+      ["Introduction to Literature: Prose, Poetry and Drama","پێشەکیی ئەدەب، پەخشان و شیعر و شانۆ"],
+      ["English Composition & Academic Grammar","داڕشتن بە ئینگلیزی و ڕێزمانی ئەکادیمی"],
+      ["Introduction to Linguistics: Phonetics & Phonology","پێشەکیی زمانەوانی، دەنگسازی و دەنگناسی"]
+    ],
+    "example": [
+      "Read a short story twice, once for the events and once for the narrator’s choice of words. How does the second reading change it?",
+      "چیرۆکێکی کورت دوو جار بخوێنەوە، جارێک بۆ ڕووداوەکان و جارێک بۆ وشەکانی گێڕەرەوە. خوێندنەوەی دووەم چیت بۆ دەردەخات؟"
+    ]
+  }
+}

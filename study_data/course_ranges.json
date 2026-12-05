@@ -1,0 +1,73 @@
+{
+  "ukh-civil-engineering": [
+    {
+      "first": 1,
+      "last": 4,
+      "courses": [
+        "Statics",
+        "Dynamics",
+        "Mechanics of Materials",
+        "Fluid Mechanics",
+        "Soil Mechanics",
+        "Rock Mechanics",
+        "Construction Materials",
+        "Hydraulics",
+        "Surveying",
+        "Stress Analysis",
+        "Structural Analysis"
+      ],
+      "source": "https://www.ukh.edu.krd/programs/bsc-in-civil-engineering/"
+    },
+    {
+      "first": 5,
+      "last": 8,
+      "courses": [
+        "Highway Engineering",
+        "Transportation Engineering",
+        "Bridge Design",
+        "Environmental Engineering",
+        "Water Distribution System Design",
+        "Wastewater Treatment Plant Design",
+        "Geotechnical Engineering",
+        "Foundation Engineering",
+        "Tunnel Engineering"
+      ],
+      "source": "https://www.ukh.edu.krd/programs/bsc-in-civil-engineering/"
+    },
+    {
+      "first": 7,
+      "last": 8,
+      "courses": [
+        "Senior Design Project"
+      ],
+      "source": "https://www.ukh.edu.krd/programs/bsc-in-civil-engineering/"
+    }
+  ],
+  "ukh-mbbs-clinical": [
+    {
+      "first": 7,
+      "last": 12,
+      "courses": [
+        "Internal Medicine",
+        "Surgery",
+        "Pediatrics",
+        "Obstetrics/Gynecology",
+        "Medical Subspecialties",
+        "Minor Surgical Specialties",
+        "Behavioral Medicine"
+      ],
+      "source": "https://www.ukh.edu.krd/programs/bachelor-of-medicine-bachelor-of-surgery-mbbs/"
+    }
+  ],
+  "ukh-mbbs-pre-clinical": [
+    {
+      "first": 1,
+      "last": 6,
+      "courses": [
+        "Human Structure, Function, and Development",
+        "Foundations of Sciences in Disease"
+      ],
+      "source": "https://www.ukh.edu.krd/programs/bachelor-of-medicine-bachelor-of-surgery-mbbs/"
+    }
+  ]
+}

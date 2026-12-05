@@ -1,5 +1,10 @@
 """College names from Salahaddin University–Erbil's official admissions directory."""
 
+import re
+
+from study_data import load_guides
+
+DEPARTMENT_GUIDES = load_guides("salahaddin")
 ADMISSIONS = "https://su.edu.krd/qa/accreditation/student-admission"
 COLLEGES = {
     "College of Science": "کۆلێژی زانست",
@@ -36,7 +41,14 @@ salahaddin = {
             "name": name, "kind": "College",
             "location": {"College of Education, Shaqlawa": "Shaqlawa", "College of Education, Makhmour": "Makhmour"}.get(name, "Erbil"),
             "sources": [("University admissions guide", ADMISSIONS)],
-            "departments": [],
+            "departments": [
+                {
+                    "id": "sue-" + re.sub(r"[^a-z0-9]+", "-", f"{name}-{department}".lower()).strip("-"),
+                    "name": department,
+                    "study_guide": guide,
+                }
+                for department, guide in DEPARTMENT_GUIDES.get(name, {}).items()
+            ],
         }
         for name in COLLEGES
     ],

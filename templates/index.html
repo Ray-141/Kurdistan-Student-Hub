@@ -6,9 +6,12 @@
     <title>{{ t("Kurdistan Student Hub") }}</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
     <link rel="stylesheet" href="{{ url_for('static', filename='css/home.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/major-finder.css') }}">
+    {% include "_saved_assets.html" %}
     <script src="{{ url_for('static', filename='js/vendor/gsap.min.js') }}" defer></script>
     <script src="{{ url_for('static', filename='js/vendor/ScrollTrigger.min.js') }}" defer></script>
     <script src="{{ url_for('static', filename='campus-parallax.js') }}" defer></script>
+    <script src="{{ url_for('static', filename='js/major-finder.js') }}" defer></script>
 </head>
 <body class="ksh-theme home-page">
     <header class="home-header">
@@ -35,7 +38,7 @@
                              class="parallax__layer-img" alt="">
                     </div>
                     <div data-parallax-layer="3" class="parallax__layer-title">
-                        <h1 class="parallax__title" id="campus-title">{{ t("Kurdistan") }} <span>{{ t("Student Hub") }}</span></h1>
+                        <h1 class="parallax__title" id="campus-title"><span class="site-title-first-line">{{ t("Kurdistan") }}</span> <span class="parallax__title-second-line">{{ t("Student Hub") }}</span></h1>
                         <p class="parallax__subtitle">{{ t("Your guide to student life in Kurdistan.") }}</p>
                     </div>
                     <img src="{{ url_for('static', filename='images/commute-window.webp') }}"
@@ -45,6 +48,7 @@
             <a class="parallax__explore" href="#universities">{{ t("Explore universities") }} <span aria-hidden="true">&darr;</span></a>
         </section>
 
+        {% include "_major_nav.html" %}
         <section id="universities" class="home-directory" aria-labelledby="universities-heading">
             <div class="home-shell">
                 <h2 id="universities-heading">{{ t("Explore universities") }}</h2>
@@ -93,6 +97,8 @@
                 </div>
             </div>
         </section>
+
+        {% include "_major_finder.html" %}
 
         <section id="resources" class="resources-section" aria-labelledby="resources-heading">
             <div class="section-heading home-shell">

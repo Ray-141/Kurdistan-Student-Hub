@@ -1,0 +1,2702 @@
+[
+  {
+    "departments": [
+      "Computer Science",
+      "Artificial Intelligence",
+      "Artificial Intelligence and Robotics Engineering",
+      "Software Engineering",
+      "Computer Engineering",
+      "Computer Science and Information Technology"
+    ],
+    "en": [
+      "Software developer",
+      "Build a bus timetable with a Route object that holds stops and departure times. Add a second route, then test what a passenger sees when the last bus has left."
+    ],
+    "ckb": [
+      "گەشەپێدەری نەرمەکاڵا",
+      "خشتەی پاسێک دروست بکە کە هەر هێڵێکی وێستگە و کاتی ڕۆیشتنی خۆی هەبێت. هێڵێکی تر زیاد بکە و تاقی بکەرەوە دوای ڕۆیشتنی کۆتا پاس چی بۆ سەرنشین دەردەکەوێت."
+    ],
+    "careers": [
+      {
+        "en": [
+          "Software developer",
+          "Builds and maintains features such as search, accounts and booking."
+        ],
+        "ckb": [
+          "گەشەپێدەری نەرمەکاڵا",
+          "تایبەتمەندیی وەک گەڕان و هەژمار و حجزکردن دروست دەکات و دەپارێزێت."
+        ]
+      },
+      {
+        "en": [
+          "Software tester",
+          "Designs tests for edge cases and documents failures for developers."
+        ],
+        "ckb": [
+          "تاقیکەری نەرمەکاڵا",
+          "بۆ دۆخی تایبەت تاقیکردنەوە دادەڕێژێت و هەڵەکان تۆمار دەکات."
+        ]
+      },
+      {
+        "en": [
+          "Data analyst",
+          "Turns records into measures a team can use to make decisions."
+        ],
+        "ckb": [
+          "شیکارکەری داتا",
+          "تۆمار دەکات بە پێوەر بۆ یارمەتیدانی بڕیاری تیم."
+        ]
+      },
+      {
+        "en": [
+          "Machine learning engineer",
+          "Trains and evaluates models for tasks such as classification."
+        ],
+        "ckb": [
+          "ئەندازیاری فێربوونی ئامێر",
+          "مۆدێلەکان بۆ کاری وەک پۆلێنکردن ڕادەهێنێت و هەڵدەسەنگێنێت."
+        ]
+      },
+      {
+        "en": [
+          "Systems analyst",
+          "Translates a user’s workflow into requirements for a system."
+        ],
+        "ckb": [
+          "شیکارکەری سیستەم",
+          "هەنگاوەکانی کاری بەکارهێنەر دەکات بە داواکاریی سیستەم."
+        ]
+      }
+    ],
+    "follow_up": [
+      "A route is cancelled after someone opens the timetable. Give two classmates different tickets and check that both see the update without losing their chosen stop.",
+      "هێڵێک دوای کردنەوەی خشتەکە هەڵدەوەشێتەوە. دوو بلیتی جیاواز بە دوو هاوپۆل بدە و بپشکنە هەردووکیان نوێکارییەکە ببینن و وێستگەی هەڵبژێردراویان ون نەبێت."
+    ],
+    "specialties": {
+      "Artificial Intelligence and Robotics Engineering": [
+        {
+          "en": [
+            "Robotics developer",
+            "Integrates sensor readings and control software into a robot’s behaviour."
+          ],
+          "ckb": [
+            "گەشەپێدەری ڕۆبۆت",
+            "پێوانەی هەستەوەر و نەرمەکاڵای کۆنترۆڵ بە ڕەفتاری ڕۆبۆت دەبەستێتەوە."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "departments": [
+      "Information Technology",
+      "Information Systems Engineering",
+      "Information and Communication Technology Engineering",
+      "Management Information Systems",
+      "Information Techniques and Electronic Library"
+    ],
+    "en": [
+      "Systems analyst",
+      "A student reserves a library book twice. Draw the steps from search to checkout, then change the record design so the second reservation shows that the copy is already held."
+    ],
+    "ckb": [
+      "شیکارکەری سیستەم",
+      "خوێندکارێک دوو جار هەمان کتێب دەگرێت. هەنگاوەکانی گەڕان تا وەرگرتن بکێشە و تۆمارەکە وا بگۆڕە کە جاری دووەم دیار بێت کتێبەکە گیراوە."
+    ],
+    "careers": [
+      {
+        "en": [
+          "IT support technician",
+          "Diagnoses account, device and application problems for users."
+        ],
+        "ckb": [
+          "تەکنیککاری پشتگیریی زانیاری",
+          "کێشەی هەژمار و ئامێر و بەرنامەی بەکارهێنەر دەدۆزێتەوە."
+        ]
+      },
+      {
+        "en": [
+          "Systems administrator",
+          "Maintains access, backups and the availability of shared services."
+        ],
+        "ckb": [
+          "بەڕێوەبەری سیستەم",
+          "دەستگەیشتن و پاشەکەوت و بەردەوامیی خزمەتگوزاری دەپارێزێت."
+        ]
+      },
+      {
+        "en": [
+          "Database administrator",
+          "Keeps records organised, available and recoverable."
+        ],
+        "ckb": [
+          "بەڕێوەبەری بنکەدراوە",
+          "تۆمارەکان ڕێک دەخات و بەردەست و گەڕانەوەپێکراویان دەکات."
+        ]
+      },
+      {
+        "en": [
+          "Information systems analyst",
+          "Maps how information moves and recommends changes to a system."
+        ],
+        "ckb": [
+          "شیکارکەری سیستەمی زانیاری",
+          "ڕێڕەوی زانیاری دەکێشێت و گۆڕان بۆ سیستەم پێشنیار دەکات."
+        ]
+      },
+      {
+        "en": [
+          "Digital services coordinator",
+          "Improves how people find and use an organisation’s online resources."
+        ],
+        "ckb": [
+          "هەماهەنگکاری خزمەتگوزاریی دیجیتاڵ",
+          "دۆزینەوە و بەکارهێنانی سەرچاوە ئۆنلاینەکان ئاسان دەکات."
+        ]
+      }
+    ],
+    "follow_up": [
+      "Now two students press Reserve at the same moment. Make a before-and-after table of the records, then show the librarian exactly who should receive the pickup notice.",
+      "ئێستا دوو خوێندکار لە یەک کاتدا داوای کتێب دەکەن. خشتەی پێش و دوای تۆمارەکان بکێشە و بە کتێبدار بڵێ ئاگاداریی وەرگرتن بۆ کێ دەچێت."
+    ],
+    "specialties": {
+      "Information Techniques and Electronic Library": [
+        {
+          "en": [
+            "Digital collections librarian",
+            "Indexes digital holdings and improves retrieval and reader access."
+          ],
+          "ckb": [
+            "کتێبداری کۆمەڵەی دیجیتاڵ",
+            "سەرچاوە دیجیتاڵەکان پێڕست دەکات و گەڕان و دەستگەیشتنی خوێنەر باشتر دەکات."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "departments": [
+      "Accounting",
+      "Accounting Techniques",
+      "Finance and Banking",
+      "Financial Administration",
+      "Economics",
+      "Economics and Finance",
+      "Quality Assurance and Insurance"
+    ],
+    "en": [
+      "Financial analyst",
+      "A shop wants a second freezer. Compare its purchase price, monthly electricity bill and expected sales in a spreadsheet. Show the owner how many extra sales would cover the cost."
+    ],
+    "ckb": [
+      "شیکارکەری دارایی",
+      "دووکانێک دەیەوێت بەستێنەرێکی تر بکڕێت. نرخ و پارەی کارەبا و فرۆشی چاوەڕوانکراو لە خشتەیەک بەراورد بکە. پیشانی خاوەنەکە بدە چەند فرۆشتنی زیاتر تێچووەکە دەپۆشێت."
+    ],
+    "careers": [
+      {
+        "en": [
+          "Accounts assistant",
+          "Matches invoices to payments and reconciles balances."
+        ],
+        "ckb": [
+          "یاریدەدەری ژمێریاری",
+          "پسووڵەکان بە پارەدان بەراورد دەکات و باڵانس دەپشکنێت."
+        ]
+      },
+      {
+        "en": [
+          "Budget analyst",
+          "Compares planned spending with actual costs and investigates differences."
+        ],
+        "ckb": [
+          "شیکارکەری بودجە",
+          "خەرجیی پلانکراو بە تێچووی ڕاستەقینە بەراورد دەکات."
+        ]
+      },
+      {
+        "en": [
+          "Credit analyst",
+          "Reviews income, debt and repayment history when assessing lending risk."
+        ],
+        "ckb": [
+          "شیکارکەری قەرز",
+          "داهات و قەرز و مێژووی دانەوە بۆ هەڵسەنگاندنی مەترسی دەپشکنێت."
+        ]
+      },
+      {
+        "en": [
+          "Audit associate",
+          "Checks a sample of transactions against supporting records."
+        ],
+        "ckb": [
+          "یاریدەدەری وردبینی",
+          "نموونەی مامەڵەکان بە بەڵگە پشتگیرەکان دەپشکنێت."
+        ]
+      },
+      {
+        "en": [
+          "Financial reporting analyst",
+          "Explains changes in revenue, costs and cash flow to managers."
+        ],
+        "ckb": [
+          "شیکارکەری ڕاپۆرتی دارایی",
+          "گۆڕانی داهات و تێچوو و ڕەوتی نەختینە بۆ بەڕێوەبەر ڕوون دەکاتەوە."
+        ]
+      }
+    ],
+    "follow_up": [
+      "The owner expects 30 extra sales a week, but the last three weeks brought 12, 18 and 26. Show the owner when the purchase pays for itself under each assumption.",
+      "خاوەنەکە چاوەڕێی ٣٠ فرۆشتنی زیادەیە، بەڵام سێ هەفتەی ڕابردوو ١٢ و ١٨ و ٢٦ بووە. بۆ هەر گریمانەیەک کاتی گەڕانەوەی تێچوو پیشان بدە."
+    ],
+    "specialties": {
+      "Quality Assurance and Insurance": [
+        {
+          "en": [
+            "Claims examiner",
+            "Compares loss documentation with policy terms."
+          ],
+          "ckb": [
+            "پشکنەری داواکاریی قەرەبوو",
+            "بەڵگەی زیان بە مەرجەکانی گرێبەستی بیمە بەراورد دەکات."
+          ]
+        },
+        {
+          "en": [
+            "Underwriting assistant",
+            "Organises risk information before an insurance decision."
+          ],
+          "ckb": [
+            "یاریدەدەری هەڵسەنگاندنی بیمە",
+            "پێش بڕیاری بیمە زانیاریی مەترسی ڕێک دەخات."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "departments": [
+      "Administration",
+      "Business Administration",
+      "Business Administration (Taq Taq)",
+      "Business Management Techniques",
+      "Business and Management",
+      "Commercial Foundations Administration",
+      "Human Resource Management"
+    ],
+    "en": [
+      "Operations coordinator",
+      "Use a week of fictional checkout times to find a shop’s busiest hour. Draft a shift roster that covers the rush and still gives each worker a break."
+    ],
+    "ckb": [
+      "هەماهەنگکاری کارەکان",
+      "لە کاتە خەیاڵییەکانی پارەدانی یەک هەفتەدا قەرەباڵغترین کاتژمێری دووکانێک بدۆزەوە. خشتەیەک بۆ کارمەندان دابنێ کە لەو کاتەدا کار بکەن و هەریەکەشیان پشوو بدات."
+    ],
+    "careers": [
+      {
+        "en": [
+          "Operations coordinator",
+          "Schedules people and materials to keep daily work moving."
+        ],
+        "ckb": [
+          "هەماهەنگکاری کارەکان",
+          "خشتەی ستاف و کەرەستە بۆ بەردەوامیی کاری ڕۆژانە دادەنێت."
+        ]
+      },
+      {
+        "en": [
+          "HR coordinator",
+          "Tracks hiring, onboarding and staff records."
+        ],
+        "ckb": [
+          "هەماهەنگکاری سەرچاوە مرۆییەکان",
+          "دامەزراندن و ناساندنی کارمەندی نوێ و تۆمارەکان بەدواداچوون دەکات."
+        ]
+      },
+      {
+        "en": [
+          "Procurement officer",
+          "Compares supplier quotes and follows orders through delivery."
+        ],
+        "ckb": [
+          "کارمەندی کڕین",
+          "نرخی دابینکەران بەراورد دەکات و داواکاری تا گەیاندن بەدواداچوون دەکات."
+        ]
+      },
+      {
+        "en": [
+          "Project coordinator",
+          "Tracks deadlines, budgets and decisions across a team."
+        ],
+        "ckb": [
+          "هەماهەنگکاری پڕۆژە",
+          "کات و بودجە و بڕیارەکانی تیم بەدواداچوون دەکات."
+        ]
+      },
+      {
+        "en": [
+          "Business analyst",
+          "Uses records and interviews to identify where a process can improve."
+        ],
+        "ckb": [
+          "شیکارکەری کاروبار",
+          "بە تۆمار و چاوپێکەوتن شوێنی باشترکردنی کار دەدۆزێتەوە."
+        ]
+      }
+    ],
+    "follow_up": [
+      "One worker calls in sick ten minutes before the rush. Move two breaks, mark the uncovered checkout and explain to the supervisor which customers will wait longest.",
+      "دە خولەک پێش قەرەباڵغی کارمەندێک بە نەخۆشی نایەت. کاتی دوو پشوو بگۆڕە و کاشێری بەتاڵ و کڕیارانی چاوەڕوان دیاری بکە."
+    ],
+    "specialties": {
+      "Human Resource Management": [
+        {
+          "en": [
+            "Recruitment officer",
+            "Screens applications, coordinates interviews and tracks hiring decisions."
+          ],
+          "ckb": [
+            "کارمەندی دامەزراندن",
+            "داواکارییەکان دەپشکنێت و چاوپێکەوتن و بڕیارەکان ڕێک دەخات."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "departments": [
+      "Marketing Management",
+      "Marketing and International Languages",
+      "Media and Marketing",
+      "Media",
+      "Media Techniques",
+      "Religious Discourse & Media"
+    ],
+    "en": [
+      "Communications editor",
+      "Draft two headlines for a student event. Ask five readers what each headline promises, compare their answers with the actual event, and revise the misleading words."
+    ],
+    "ckb": [
+      "دەستکاریکەری ناوەڕۆک",
+      "دوو ناونیشان بۆ بۆنەیەکی خوێندکاری بنووسە. لە پێنج خوێنەر بپرسە چ چاوەڕوانییەکیان دروست دەکات، وەڵامەکان بە بۆنەکە بەراورد بکە و وشە ناڕوونەکان بگۆڕە."
+    ],
+    "careers": [
+      {
+        "en": [
+          "Content editor",
+          "Checks wording, structure and facts before publication."
+        ],
+        "ckb": [
+          "دەستکاریکەری ناوەڕۆک",
+          "پێش بڵاوکردنەوە وشە و پێکهاتە و ڕاستییەکان دەپشکنێت."
+        ]
+      },
+      {
+        "en": [
+          "Communications officer",
+          "Writes announcements and handles public enquiries."
+        ],
+        "ckb": [
+          "کارمەندی پەیوەندی",
+          "ڕاگەیاندن دەنووسێت و وەڵامی پرسیارە گشتییەکان دەداتەوە."
+        ]
+      },
+      {
+        "en": [
+          "Audience researcher",
+          "Uses interviews and readership data to understand an audience."
+        ],
+        "ckb": [
+          "توێژەری جەماوەر",
+          "بە چاوپێکەوتن و داتای خوێنەران جەماوەر دەناسێت."
+        ]
+      },
+      {
+        "en": [
+          "Digital campaign coordinator",
+          "Schedules messages and measures which channels bring responses."
+        ],
+        "ckb": [
+          "هەماهەنگکاری هەڵمەتی دیجیتاڵ",
+          "پەیام کاتبەندی دەکات و وەڵامی کەناڵەکان دەپێوێت."
+        ]
+      },
+      {
+        "en": [
+          "Media producer",
+          "Organises interviews, recordings and edits into a finished story."
+        ],
+        "ckb": [
+          "بەرهەمهێنەری میدیا",
+          "چاوپێکەوتن و تۆمار و دەستکاری دەکات بە چیرۆکی تەواو."
+        ]
+      }
+    ],
+    "follow_up": [
+      "One headline gets more clicks, but readers think admission is free. Rewrite it in twelve words and test whether three new readers can name the price and venue.",
+      "ناونیشانێک کلیکی زیاتر وەردەگرێت بەڵام خوێنەران وا دەزانن چوونەژوورەوە بەخۆڕاییە. بە دوازدە وشە بینووسەوە و لە سێ خوێنەری نوێ نرخ و شوێن بپرسە."
+    ]
+  },
+  {
+    "departments": [
+      "Arabic",
+      "Arabic Language",
+      "Chinese",
+      "English",
+      "English Language",
+      "French",
+      "German",
+      "Kurdish",
+      "Kurdish Language",
+      "Persian",
+      "Syriac Language",
+      "Turkish",
+      "Translation",
+      "Translation Techniques",
+      "Language Translation Techniques",
+      "Translation Techniques (English)"
+    ],
+    "en": [
+      "Language editor",
+      "Adapt a museum label for a visitor who has never heard the local place name. Keep the meaning of a difficult phrase, then ask a reader to retell the story in their own words."
+    ],
+    "ckb": [
+      "دەستکاریکەری زمان",
+      "دەقی تابلۆی مۆزەخانەیەک بۆ گەشتیارێک بنووسەوە کە ناوی شوێنەکە ناناسێت. مانای دەستەواژەیەکی دژوار بپارێزە و داوا لە خوێنەرێک بکە چیرۆکەکە بە وشەی خۆی بگێڕێتەوە."
+    ],
+    "careers": [
+      {
+        "en": [
+          "Translator",
+          "Produces a written version that preserves meaning and tone."
+        ],
+        "ckb": [
+          "وەرگێڕ",
+          "وەشانی نووسراو دروست دەکات و مانا و ئاوازی دەق دەپارێزێت."
+        ]
+      },
+      {
+        "en": [
+          "Interpreter",
+          "Conveys spoken messages between languages during conversations."
+        ],
+        "ckb": [
+          "وەرگێڕی زارەکی",
+          "لە کاتی گفتوگۆدا پەیامی زارەکی لەنێوان زمانەکان دەگوازێتەوە."
+        ]
+      },
+      {
+        "en": [
+          "Language editor",
+          "Revises text for clarity, consistency and register."
+        ],
+        "ckb": [
+          "دەستکاریکەری زمان",
+          "دەق بۆ ڕوونی و یەکسانی و ئاستی زمان دەستکاری دەکات."
+        ]
+      },
+      {
+        "en": [
+          "Language tutor",
+          "Designs practice around a learner’s reading or speaking difficulties."
+        ],
+        "ckb": [
+          "مامۆستای زمان",
+          "بەپێی کێشەی خوێندنەوە یان قسەکردنی فێرخواز ڕاهێنان دادەڕێژێت."
+        ]
+      },
+      {
+        "en": [
+          "Localisation specialist",
+          "Adapts interface text and examples to a particular language community."
+        ],
+        "ckb": [
+          "پسپۆڕی خۆماڵیکردن",
+          "دەقی ڕووکار و نموونەکان بۆ کۆمەڵگەیەکی زمانی دەگونجێنێت."
+        ]
+      }
+    ],
+    "follow_up": [
+      "The museum can print only forty words. Keep the place name, explain one unfamiliar term and aloud compare your version with the original to check what disappeared.",
+      "مۆزەخانە تەنها چل وشە چاپ دەکات. ناوی شوێن بپارێزە و زاراوەیەک ڕوون بکەرەوە. هەردوو دەقەکە بە دەنگ بخوێنەوە بۆ دۆزینەوەی مانای لەدەستچوو."
+    ]
+  },
+  {
+    "departments": [
+      "Architectural Engineering",
+      "Architectural Techniques",
+      "Technical Architecture",
+      "Landscape Architecture Engineering",
+      "Horticulture and Landscape Design"
+    ],
+    "en": [
+      "Design assistant",
+      "Map the entrance to a school courtyard. Mark where wheelchairs turn, where rain collects and where afternoon shade falls. Draw a revised entrance and explain one trade-off."
+    ],
+    "ckb": [
+      "یاریدەدەری دیزاین",
+      "دەروازەی حەوشەی قوتابخانەیەک بکێشە. شوێنی سووڕانەوەی کورسیی چەرخدار و کۆبوونەوەی باران و سێبەری دوای نیوەڕۆ دیاری بکە. نەخشەیەکی نوێ بکێشە و هۆی یەک بڕیارت بڵێ."
+    ],
+    "careers": [
+      {
+        "en": [
+          "Design assistant",
+          "Develops layout options from a brief and site measurements."
+        ],
+        "ckb": [
+          "یاریدەدەری دیزاین",
+          "بە پێی داواکاری و پێوانەی شوێن نەخشە دادەڕێژێت."
+        ]
+      },
+      {
+        "en": [
+          "CAD technician",
+          "Produces dimensioned drawings that the project team can build from."
+        ],
+        "ckb": [
+          "تەکنیککاری نەخشەکێشان",
+          "نەخشەی پێوانەدار بۆ تیمی جێبەجێکردن ئامادە دەکات."
+        ]
+      },
+      {
+        "en": [
+          "Visualisation artist",
+          "Builds models and views to explain a proposed space."
+        ],
+        "ckb": [
+          "هونەرمەندی وێنەسازیی دیزاین",
+          "مۆدێل و دید دروست دەکات بۆ ڕوونکردنەوەی بۆشاییەکی پێشنیارکراو."
+        ]
+      },
+      {
+        "en": [
+          "Site coordinator",
+          "Records design changes and checks them against the site plan."
+        ],
+        "ckb": [
+          "هەماهەنگکاری شوێنی پڕۆژە",
+          "گۆڕانی دیزاین تۆمار دەکات و بە نەخشەی شوێن دەپشکنێت."
+        ]
+      },
+      {
+        "en": [
+          "Landscape planning assistant",
+          "Maps planting, circulation and maintenance needs outdoors."
+        ],
+        "ckb": [
+          "یاریدەدەری پلاندانانی دیمەن",
+          "چاندن و هاتوچۆ و پێویستیی چاودێریی دەرەوە دیاری دەکات."
+        ]
+      }
+    ],
+    "follow_up": [
+      "The caretaker says a delivery van also needs the entrance every Tuesday. Trace its turning path on your drawing and mark the changes needed to keep the pedestrian route clear.",
+      "کارمەندی قوتابخانە دەڵێت سێشەممانە ئۆتۆمبێلی گەیاندن هەمان دەروازە بەکاردەهێنێت. ڕێڕەوی سووڕانەوەی بکێشە و گۆڕان بۆ بەتاڵمانەوەی ڕێگای پیادە دیاری بکە."
+    ],
+    "specialties": {
+      "Architectural Engineering": [
+        {
+          "en": [
+            "Architectural designer",
+            "Develops plans that coordinate space, use, structure and access."
+          ],
+          "ckb": [
+            "دیزاینەری تەلارسازی",
+            "نەخشە دادەڕێژێت کە بۆشایی و بەکارهێنان و پێکهاتە و دەستگەیشتن بگونجێنێت."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "departments": [
+      "Building Services Engineering",
+      "Building and Construction",
+      "Civil Engineering",
+      "Construction and Materials Technology Engineering",
+      "Dams and Water Resources Engineering",
+      "Highway and Bridge Engineering",
+      "Road Construction",
+      "Surveying",
+      "Geomatics (Surveying) Engineering"
+    ],
+    "en": [
+      "Survey technician",
+      "Use a sample street plan and spot elevations to trace where rain will flow. Mark the low point, draw a proposed drain location and label the measurements a site team would need to confirm."
+    ],
+    "ckb": [
+      "تەکنیککاری ڕووپێوی",
+      "لەسەر نەخشەی شەقامێک بە بەرزیی خاڵەکان ڕێڕەوی ئاوی باران بدۆزەوە. نزمترین خاڵ و شوێنێک بۆ ئاوەڕۆ دیاری بکە، ئەو پێوانانەش بنووسە کە تیمەکە دەبێت لە شوێنەکە پشتڕاستیان بکاتەوە."
+    ],
+    "careers": [
+      {
+        "en": [
+          "Survey technician",
+          "Measures levels and positions for site plans and construction layouts."
+        ],
+        "ckb": [
+          "تەکنیککاری ڕووپێوی",
+          "بەرزی و شوێن بۆ نەخشە و جێبەجێکردنی پڕۆژە دەپێوێت."
+        ]
+      },
+      {
+        "en": [
+          "CAD technician",
+          "Turns measurements into scaled plans, sections and details."
+        ],
+        "ckb": [
+          "تەکنیککاری نەخشەکێشان",
+          "پێوانەکان دەکات بە نەخشە و بڕگە و وردەکاریی پێوانەدار."
+        ]
+      },
+      {
+        "en": [
+          "Quantity surveyor",
+          "Calculates material quantities and compares costs with the budget."
+        ],
+        "ckb": [
+          "ڕووپێوی بڕ و تێچوو",
+          "بڕی کەرەستە هەژمار دەکات و تێچوو بە بودجە بەراورد دەکات."
+        ]
+      },
+      {
+        "en": [
+          "Site inspector",
+          "Checks completed work against drawings and records discrepancies."
+        ],
+        "ckb": [
+          "پشکنەری شوێنی کار",
+          "کارە تەواوکراوەکان بە نەخشە دەپشکنێت و جیاوازی تۆمار دەکات."
+        ]
+      },
+      {
+        "en": [
+          "Infrastructure project coordinator",
+          "Tracks survey, design and construction milestones."
+        ],
+        "ckb": [
+          "هەماهەنگکاری پڕۆژەی ژێرخان",
+          "قۆناغەکانی ڕووپێوی و دیزاین و بیناسازی بەدواداچوون دەکات."
+        ]
+      }
+    ],
+    "follow_up": [
+      "A second team measures the low point 8 cm higher. Recheck the reference level, then give the designer two annotated plans showing how that difference could change the drain location.",
+      "تیمی دووەم نزمترین خاڵ ٨ سم بەرزتر دەپێوێت. ئاستی بنەڕەت بپشکنەوە و دوو نەخشە بۆ دیزاینەر بکێشە کە گۆڕانی شوێنی ئاوەڕۆ پیشان بدەن."
+    ],
+    "specialties": {
+      "Surveying": [
+        {
+          "en": [
+            "GIS analyst",
+            "Combines map layers and measurements to answer location-based questions."
+          ],
+          "ckb": [
+            "شیکارکەری زانیاریی جوگرافی",
+            "چینەکانی نەخشە و پێوانە تێکەڵ دەکات بۆ وەڵامی پرسیاری شوێن."
+          ]
+        }
+      ],
+      "Geomatics (Surveying) Engineering": [
+        {
+          "en": [
+            "GIS analyst",
+            "Combines map layers and measurements to answer location-based questions."
+          ],
+          "ckb": [
+            "شیکارکەری زانیاریی جوگرافی",
+            "چینەکانی نەخشە و پێوانە تێکەڵ دەکات بۆ وەڵامی پرسیاری شوێن."
+          ]
+        }
+      ],
+      "Civil Engineering": [
+        {
+          "en": [
+            "Civil design engineer",
+            "Designs infrastructure and reviews plans against site conditions and loads."
+          ],
+          "ckb": [
+            "ئەندازیاری دیزاینی مەدەنی",
+            "ژێرخان دادەڕێژێت و نەخشە بە دۆخی شوێن و باردا دەپشکنێت."
+          ]
+        }
+      ],
+      "Dams and Water Resources Engineering": [
+        {
+          "en": [
+            "Water resources engineer",
+            "Models water demand and flow to compare storage and distribution options."
+          ],
+          "ckb": [
+            "ئەندازیاری سەرچاوەکانی ئاو",
+            "داواکاری و ڕەوتی ئاو مۆدێل دەکات بۆ بەراوردی هەڵگرتن و دابەشکردن."
+          ]
+        }
+      ],
+      "Highway and Bridge Engineering": [
+        {
+          "en": [
+            "Highway design technician",
+            "Prepares road alignments, drainage details and pavement drawings."
+          ],
+          "ckb": [
+            "تەکنیککاری دیزاینی ڕێگا",
+            "ڕێڕەوی ڕێگا و وردەکاریی ئاوەڕۆ و نەخشەی ڕووکەش ئامادە دەکات."
+          ]
+        }
+      ],
+      "Road Construction": [
+        {
+          "en": [
+            "Highway design technician",
+            "Prepares road alignments, drainage details and pavement drawings."
+          ],
+          "ckb": [
+            "تەکنیککاری دیزاینی ڕێگا",
+            "ڕێڕەوی ڕێگا و وردەکاریی ئاوەڕۆ و نەخشەی ڕووکەش ئامادە دەکات."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "departments": [
+      "Aircraft Engineering",
+      "Automotive Technology Engineering",
+      "Electrical Engineering",
+      "Industrial Automation Technology Engineering",
+      "Mechanical and Energy Engineering",
+      "Mechanical and Mechatronics Engineering",
+      "Renewable Energy Technology"
+    ],
+    "en": [
+      "Engineering test technician",
+      "In a simulator, compare a motor’s energy use when idle and under load. Plot both readings and write a test note describing the one condition you would change on the next run."
+    ],
+    "ckb": [
+      "تەکنیککاری تاقیکردنەوەی ئەندازیاری",
+      "لە شبیهسازێکدا بەکارهێنانی وزەی ماتۆڕێک لە بێباری و ژێر باردا بەراورد بکە. هەردوو پێوانە بکێشە و بۆ تاقیکردنەوەی داهاتوو یەک مەرجی گۆڕاو بنووسە."
+    ],
+    "careers": [
+      {
+        "en": [
+          "Test technician",
+          "Measures equipment performance under specified operating conditions."
+        ],
+        "ckb": [
+          "تەکنیککاری تاقیکردنەوە",
+          "کاراییی ئامێر لە دۆخی کارکردنی دیاریکراو دەپێوێت."
+        ]
+      },
+      {
+        "en": [
+          "Maintenance planner",
+          "Schedules inspections and repairs using service records."
+        ],
+        "ckb": [
+          "پلاندانەری چاکسازی",
+          "بە تۆماری خزمەتگوزاری خشتەی پشکنین و چاککردن دادەنێت."
+        ]
+      },
+      {
+        "en": [
+          "Design technician",
+          "Develops parts or schematics from engineering requirements."
+        ],
+        "ckb": [
+          "تەکنیککاری دیزاین",
+          "بە داواکاریی ئەندازیاری پارچە یان نەخشە دروست دەکات."
+        ]
+      },
+      {
+        "en": [
+          "Quality engineer",
+          "Investigates variation between a specification and measured performance."
+        ],
+        "ckb": [
+          "ئەندازیاری کوالێتی",
+          "جیاوازیی نێوان تایبەتمەندیی داواکراو و کاراییی پێوانەکراو دەپشکنێت."
+        ]
+      },
+      {
+        "en": [
+          "Field service engineer",
+          "Diagnoses equipment faults and documents repairs on site."
+        ],
+        "ckb": [
+          "ئەندازیاری خزمەتگوزاریی مەیدانی",
+          "کێشەی ئامێر دەدۆزێتەوە و چاکسازیی شوێن تۆمار دەکات."
+        ]
+      }
+    ],
+    "follow_up": [
+      "One run draws more power even though the load is the same. Compare the recorded speed and temperature, then specify the next measurement that would distinguish two explanations.",
+      "لە تاقیکردنەوەیەکدا بە هەمان بار وزەی زیاتر بەکاردێت. خێرایی و گەرمیی تۆمارکراو بەراورد بکە و پێوانەیەک بۆ جیاکردنەوەی دوو هۆکار دیاری بکە."
+    ],
+    "specialties": {
+      "Aircraft Engineering": [
+        {
+          "en": [
+            "Aircraft maintenance planner",
+            "Uses inspection intervals and service records to plan maintenance work."
+          ],
+          "ckb": [
+            "پلاندانەری چاودێریی فڕۆکە",
+            "بە کاتی پشکنین و تۆماری خزمەتگوزاری کاری چاکسازی دادەڕێژێت."
+          ]
+        }
+      ],
+      "Electrical Engineering": [
+        {
+          "en": [
+            "Electrical systems designer",
+            "Sizes components and prepares electrical drawings for energy systems."
+          ],
+          "ckb": [
+            "دیزاینەری سیستەمی کارەبا",
+            "قەبارەی پارچەکان دیاری دەکات و نەخشەی کارەبایی بۆ سیستەمی وزە ئامادە دەکات."
+          ]
+        }
+      ],
+      "Industrial Automation Technology Engineering": [
+        {
+          "en": [
+            "Automation engineer",
+            "Connects sensors, controllers and machinery to coordinate a production line."
+          ],
+          "ckb": [
+            "ئەندازیاری ئۆتۆماتیک",
+            "هەستەوەر و کۆنترۆڵکەر و ئامێر بۆ ڕێکخستنی هێڵی بەرهەمهێنان دەبەستێتەوە."
+          ]
+        }
+      ],
+      "Mechanical and Mechatronics Engineering": [
+        {
+          "en": [
+            "Automation engineer",
+            "Connects sensors, controllers and machinery to coordinate a production line."
+          ],
+          "ckb": [
+            "ئەندازیاری ئۆتۆماتیک",
+            "هەستەوەر و کۆنترۆڵکەر و ئامێر بۆ ڕێکخستنی هێڵی بەرهەمهێنان دەبەستێتەوە."
+          ]
+        }
+      ],
+      "Renewable Energy Technology": [
+        {
+          "en": [
+            "Electrical systems designer",
+            "Sizes components and prepares electrical drawings for energy systems."
+          ],
+          "ckb": [
+            "دیزاینەری سیستەمی کارەبا",
+            "قەبارەی پارچەکان دیاری دەکات و نەخشەی کارەبایی بۆ سیستەمی وزە ئامادە دەکات."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "departments": [
+      "Chemical and Petrochemical Engineering",
+      "Earth Sciences and Petroleum",
+      "Natural Resources Engineering and Management",
+      "Oil and Gas Technology",
+      "Petrochemical Technology",
+      "Petroleum Technology (Production and Refining)"
+    ],
+    "en": [
+      "Energy analyst",
+      "Two sites report different daily output in different units. Convert the figures to the same unit, chart a week of readings and flag one day that needs checking against the original log."
+    ],
+    "ckb": [
+      "شیکارکەری وزە",
+      "دوو شوێن بەرهەمی ڕۆژانە بە دوو یەکەی جیاواز تۆمار دەکەن. ژمارەکان بگۆڕە بۆ هەمان یەکە، هێڵکاریی هەفتەیەک بکێشە و ڕۆژێک دیاری بکە کە پێویستی بە پشکنینی تۆمارەکە هەیە."
+    ],
+    "careers": [
+      {
+        "en": [
+          "Energy analyst",
+          "Compares output, consumption and costs across sites."
+        ],
+        "ckb": [
+          "شیکارکەری وزە",
+          "بەرهەم و بەکارهێنان و تێچووی شوێنەکان بەراورد دەکات."
+        ]
+      },
+      {
+        "en": [
+          "Field data technician",
+          "Checks field measurements and maintains consistent production records."
+        ],
+        "ckb": [
+          "تەکنیککاری داتای مەیدانی",
+          "پێوانەکان دەپشکنێت و تۆماری بەرهەم یەکسان ڕادەگرێت."
+        ]
+      },
+      {
+        "en": [
+          "Environmental monitoring officer",
+          "Tracks indicators such as water quality near industrial sites."
+        ],
+        "ckb": [
+          "کارمەندی چاودێریی ژینگە",
+          "پێوەری وەک کوالێتیی ئاو لە نزیک شوێنی پیشەسازی بەدواداچوون دەکات."
+        ]
+      },
+      {
+        "en": [
+          "Technical reporting specialist",
+          "Turns measurements and site notes into reports for project teams."
+        ],
+        "ckb": [
+          "پسپۆڕی ڕاپۆرتی تەکنیکی",
+          "پێوانە و تێبینیی مەیدانی دەکات بە ڕاپۆرت بۆ تیم."
+        ]
+      },
+      {
+        "en": [
+          "Resource planning analyst",
+          "Uses forecasts to compare production or investment options."
+        ],
+        "ckb": [
+          "شیکارکەری پلانی سەرچاوە",
+          "بە پێشبینی هەڵبژاردەی بەرهەمهێنان یان وەبەرهێنان بەراورد دەکات."
+        ]
+      }
+    ],
+    "follow_up": [
+      "A meter was replaced halfway through the week. Mark the swap on the chart and send the site lead a one-paragraph note separating the measured change from a possible recording error.",
+      "لە ناوەڕاستی هەفتە ئامێری پێوانە گۆڕاوە. گۆڕینەکە لە هێڵکاری نیشان بدە و بۆ سەرپەرشت بە بڕگەیەک گۆڕانی پێوانەکراو لە هەڵەی تۆمار جیا بکەرەوە."
+    ],
+    "specialties": {
+      "Earth Sciences and Petroleum": [
+        {
+          "en": [
+            "Geological mapping assistant",
+            "Logs rock observations and helps compile geological cross-sections."
+          ],
+          "ckb": [
+            "یاریدەدەری نەخشەی زەویناسی",
+            "تێبینیی بەرد تۆمار دەکات و بڕگەی زەویناسی ئامادە دەکات."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "departments": [
+      "Classroom Teacher",
+      "Educational and Psychological Counseling",
+      "General Sciences",
+      "Kindergarten",
+      "Religious Education",
+      "Special Education",
+      "Medical Education"
+    ],
+    "en": [
+      "Learning materials designer",
+      "Teach a five-minute lesson using a picture and an everyday object. Write one question that reveals a common misunderstanding, then revise the picture using a learner’s answer."
+    ],
+    "ckb": [
+      "دیزاینەری کەرەستەی فێرکاری",
+      "بە وێنە و شتێکی ڕۆژانە وانەیەکی پێنج خولەکی بدە. پرسیارێک بنووسە کە تێگەیشتنێکی هەڵە دەردەخات، پاشان بە وەڵامی فێرخوازێک وێنەکە باشتر بکە."
+    ],
+    "careers": [
+      {
+        "en": [
+          "Learning materials designer",
+          "Builds activities and examples for a specific learning objective."
+        ],
+        "ckb": [
+          "دیزاینەری کەرەستەی فێرکاری",
+          "بۆ ئامانجێکی دیاریکراو چالاکی و نموونە دروست دەکات."
+        ]
+      },
+      {
+        "en": [
+          "Teaching assistant",
+          "Supports learners in lessons and records where they need more practice."
+        ],
+        "ckb": [
+          "یاریدەدەری وانەوتنەوە",
+          "لە وانەدا پشتگیری دەکات و پێویستیی ڕاهێنانی زیاتر تۆمار دەکات."
+        ]
+      },
+      {
+        "en": [
+          "Learning support coordinator",
+          "Organises adaptations and follows individual learner progress."
+        ],
+        "ckb": [
+          "هەماهەنگکاری پشتگیریی فێربوون",
+          "گونجاندنی وانە ڕێک دەخات و پێشکەوتنی تاک بەدواداچوون دەکات."
+        ]
+      },
+      {
+        "en": [
+          "Training facilitator",
+          "Runs workshops and adjusts activities when learners get stuck."
+        ],
+        "ckb": [
+          "ڕاهێنەر",
+          "وۆرکشۆپ بەڕێوە دەبات و چالاکی بەپێی پێویستیی فێرخواز دەگۆڕێت."
+        ]
+      },
+      {
+        "en": [
+          "Assessment assistant",
+          "Develops questions and checks whether they measure the intended skill."
+        ],
+        "ckb": [
+          "یاریدەدەری هەڵسەنگاندن",
+          "پرسیار دادەڕێژێت و دەپشکنێت ئایا توانای مەبەست دەپێوێت."
+        ]
+      }
+    ],
+    "follow_up": [
+      "One learner remembers the picture but misses the idea. Try a second example with a different object and use their explanation to decide which part of the lesson to change.",
+      "فێرخوازێک وێنەکەی بیر ماوە بەڵام چەمکەکەی نەگرتووە. بە شتێکی جیاواز نموونەی دووەم تاقی بکەرەوە و بە وەڵامەکەی دیاری بکە کام بەشی وانەکە بگۆڕیت."
+    ],
+    "specialties": {
+      "Medical Education": [
+        {
+          "en": [
+            "Clinical curriculum designer",
+            "Sequences learning objectives, placements and assessment across a health programme."
+          ],
+          "ckb": [
+            "دیزاینەری بەرنامەی کلینیکی",
+            "ئامانجی فێربوون و ڕاهێنان و هەڵسەنگاندن ڕێک دەخات."
+          ]
+        }
+      ],
+      "Classroom Teacher": [
+        {
+          "en": [
+            "Classroom educator",
+            "Plans lessons and adjusts activities to pupils’ development and access needs."
+          ],
+          "ckb": [
+            "پەروەردەکاری پۆل",
+            "وانە دادەڕێژێت و چالاکی بە گەشە و پێویستیی قوتابی دەگونجێنێت."
+          ]
+        }
+      ],
+      "Kindergarten": [
+        {
+          "en": [
+            "Classroom educator",
+            "Plans lessons and adjusts activities to pupils’ development and access needs."
+          ],
+          "ckb": [
+            "پەروەردەکاری پۆل",
+            "وانە دادەڕێژێت و چالاکی بە گەشە و پێویستیی قوتابی دەگونجێنێت."
+          ]
+        }
+      ],
+      "Special Education": [
+        {
+          "en": [
+            "Classroom educator",
+            "Plans lessons and adjusts activities to pupils’ development and access needs."
+          ],
+          "ckb": [
+            "پەروەردەکاری پۆل",
+            "وانە دادەڕێژێت و چالاکی بە گەشە و پێویستیی قوتابی دەگونجێنێت."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "departments": [
+      "Field Crops and Medicinal Plants",
+      "Forestry",
+      "Hydroponics",
+      "Medicinal Plants",
+      "Plant Protection",
+      "Soil and Water Management"
+    ],
+    "en": [
+      "Agricultural field technician",
+      "Compare a week of moisture readings from two planting beds. Mark where the readings diverge, check the watering log and draw a sampling map for the next visit."
+    ],
+    "ckb": [
+      "تەکنیککاری کشتوکاڵ",
+      "پێوانەکانی شێی دوو پارچە زەوی بۆ هەفتەیەک بەراورد بکە. جیاوازییەکان دیاری بکە، تۆماری ئاودان بپشکنە و نەخشەی وەرگرتنی نموونە بۆ سەردانی داهاتوو بکێشە."
+    ],
+    "careers": [
+      {
+        "en": [
+          "Field technician",
+          "Collects crop, soil or moisture observations at marked locations."
+        ],
+        "ckb": [
+          "تەکنیککاری مەیدانی",
+          "تێبینیی بەرهەم و خاک یان شێ لە شوێنی دیاریکراو کۆ دەکاتەوە."
+        ]
+      },
+      {
+        "en": [
+          "Nursery supervisor",
+          "Plans propagation, watering and plant health checks."
+        ],
+        "ckb": [
+          "سەرپەرشتی پەپوولەخانەی ڕووەک",
+          "زیادکردن و ئاودان و پشکنینی تەندروستیی ڕووەک دابەش دەکات."
+        ]
+      },
+      {
+        "en": [
+          "Agricultural adviser",
+          "Helps growers interpret problems and compare management options."
+        ],
+        "ckb": [
+          "ڕاوێژکاری کشتوکاڵ",
+          "یارمەتیی جوتیار دەدات کێشە لێک بداتەوە و هەڵبژاردە بەراورد بکات."
+        ]
+      },
+      {
+        "en": [
+          "Resource monitoring technician",
+          "Maps changes in land or water conditions across seasons."
+        ],
+        "ckb": [
+          "تەکنیککاری چاودێریی سەرچاوە",
+          "گۆڕانی دۆخی زەوی یان ئاو لە وەرزەکان تۆمار دەکات."
+        ]
+      },
+      {
+        "en": [
+          "Agricultural research assistant",
+          "Maintains plot records and summarises observations for a study."
+        ],
+        "ckb": [
+          "یاریدەدەری توێژینەوەی کشتوکاڵی",
+          "تۆماری زەوی دەپارێزێت و تێبینییەکان بۆ توێژینەوە پوخت دەکاتەوە."
+        ]
+      }
+    ],
+    "follow_up": [
+      "The driest reading came from a shaded corner. Mark the sensor position and watering time, then choose two places to remeasure before recommending a change to irrigation.",
+      "وشکترین پێوانە لە گۆشەیەکی سێبەر هاتووە. شوێنی هەستەوەر و کاتی ئاودان بنووسە و پێش گۆڕینی ئاودان دوو شوێن بۆ پێوانەکردنەوە هەڵبژێرە."
+    ],
+    "specialties": {
+      "Forestry": [
+        {
+          "en": [
+            "Forest inventory officer",
+            "Estimates tree cover and growth from mapped field measurements."
+          ],
+          "ckb": [
+            "کارمەندی ئاماری دارستان",
+            "ڕووپۆش و گەشەی دار بە پێوانەی مەیدانی دەخەمڵێنێت."
+          ]
+        }
+      ],
+      "Plant Protection": [
+        {
+          "en": [
+            "Crop protection adviser",
+            "Identifies field damage and helps growers select appropriate controls."
+          ],
+          "ckb": [
+            "ڕاوێژکاری پاراستنی بەرهەم",
+            "زیانی مەیدانی دەناسێتەوە و لە هەڵبژاردنی کۆنترۆڵ یارمەتیی جوتیار دەدات."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "departments": [
+      "Dentistry",
+      "Dental Assisting",
+      "Dental Technology"
+    ],
+    "en": [
+      "Dental team project",
+      "Using a teaching model and an anonymous lab order, match the marked tooth to its diagram, record the requested work and flag one detail the dental team must clarify."
+    ],
+    "ckb": [
+      "پڕۆژەی تیمی ددان",
+      "بە مۆدێلێکی فێرکاری و داواکارییەکی بێناو، ددانە دیاریکراوەکە لەسەر نەخشەکە بدۆزەوە، کارە داواکراوەکە تۆمار بکە و خاڵێک بۆ ڕوونکردنەوە لەگەڵ تیمەکە دیاری بکە."
+    ],
+    "careers": [
+      {
+        "en": [
+          "Dental laboratory technician",
+          "Builds or adjusts restorations from a clinician’s prescription."
+        ],
+        "ckb": [
+          "تەکنیککاری تاقیگەی ددان",
+          "بەپێی داواکاریی پزیشک پارچەی جێگرەوە دروست یان ڕاست دەکاتەوە."
+        ]
+      },
+      {
+        "en": [
+          "Dental clinic assistant",
+          "Prepares the treatment space and supports the dental team."
+        ],
+        "ckb": [
+          "یاریدەدەری کلینیکی ددان",
+          "شوێنی کار ئامادە دەکات و پشتگیریی تیم دەکات."
+        ]
+      },
+      {
+        "en": [
+          "Dental records coordinator",
+          "Checks charts, images and lab orders for completeness."
+        ],
+        "ckb": [
+          "هەماهەنگکاری تۆماری ددان",
+          "تەواوی تۆمار و وێنە و داواکاریی تاقیگە دەپشکنێت."
+        ]
+      },
+      {
+        "en": [
+          "Oral health educator",
+          "Develops accessible material on everyday oral care."
+        ],
+        "ckb": [
+          "فێرکاری تەندروستیی دەم",
+          "کەرەستەی تێگەیشتوو بۆ چاودێریی ڕۆژانەی دەم ئامادە دەکات."
+        ]
+      }
+    ],
+    "follow_up": [
+      "Two model trays have similar labels. Use the fictional order numbers to trace the mix-up and write a handover that lets the next team member identify both trays.",
+      "دوو مۆدێل نیشانەی لەیەکچوویان هەیە. بە ژمارە خەیاڵییەکان هەڵەکە بدۆزەوە و تۆمارێک بنووسە تا ئەندامی داهاتووی تیم هەردووکیان بناسێتەوە."
+    ],
+    "specialties": {
+      "Dentistry": [
+        {
+          "en": [
+            "General dentist",
+            "After clinical qualification, assesses oral health and plans dental care."
+          ],
+          "ckb": [
+            "پزیشکی ددان",
+            "دوای بەدەستهێنانی شایستەیی کلینیکی تەندروستیی دەم هەڵدەسەنگێنێت و چاودێری دادەڕێژێت."
+          ]
+        },
+        {
+          "en": [
+            "Community dental practitioner",
+            "Combines clinical work with prevention and outreach services."
+          ],
+          "ckb": [
+            "پزیشکی ددانی کۆمەڵگە",
+            "کارە کلینیکییەکان بە پێشگیری و گەیاندنی خزمەتگوزاری دەبەستێتەوە."
+          ]
+        }
+      ],
+      "Dental Assisting": [
+        {
+          "en": [
+            "Chairside assistant",
+            "Prepares records and supports a dentist during patient appointments."
+          ],
+          "ckb": [
+            "یاریدەدەری کورسیی ددان",
+            "تۆمار ئامادە دەکات و لە سەردانی نەخۆشدا یارمەتیی پزیشک دەدات."
+          ]
+        }
+      ],
+      "Dental Technology": [
+        {
+          "en": [
+            "Digital dental designer",
+            "Uses scans and design software to model a prescribed restoration."
+          ],
+          "ckb": [
+            "دیزاینەری دیجیتاڵیی ددان",
+            "بە سکان و نەرمەکاڵا جێگرەوەی داواکراو مۆدێل دەکات."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "departments": [
+      "Anesthesia",
+      "Community Health",
+      "MBBS Clinical",
+      "MBBS Pre-Clinical",
+      "Midwifery",
+      "Nursing",
+      "Nursing (Taq Taq)",
+      "Pharmacy",
+      "Physiotherapy",
+      "Prosthetics and Orthotics",
+      "Optometry"
+    ],
+    "en": [
+      "Patient education project",
+      "A fictional patient leaves a teaching clinic with a page full of unfamiliar terms. Turn it into a short illustrated note, mark questions for the supervising clinician and test whether a classmate can explain it back."
+    ],
+    "ckb": [
+      "پڕۆژەی فێرکردنی نەخۆش",
+      "نەخۆشێکی خەیاڵی بە پەڕەیەک زاراوەی نامۆوە لە کلینیک دەردەچێت. بە وێنە پوختەی بکەوە، پرسیارەکان بۆ سەرپەرشت بنووسە و لە هاوپۆلێکت بپرسە چۆن ناوەڕۆکەکە دەگێڕێتەوە."
+    ],
+    "careers": [
+      {
+        "en": [
+          "Clinical care team member",
+          "Applies profession-specific training to assessment and supervised care."
+        ],
+        "ckb": [
+          "ئەندامی تیمی چاودێری",
+          "ڕاهێنانی پیشەکە لە هەڵسەنگاندن و چاودێریی ژێر سەرپەرشتی بەکار دەهێنێت."
+        ]
+      },
+      {
+        "en": [
+          "Patient educator",
+          "Adapts explanations so patients can describe their care plan back to the team."
+        ],
+        "ckb": [
+          "فێرکاری نەخۆش",
+          "زانیاری وا دەگونجێنێت کە نەخۆش بتوانێت پلانی چاودێری بگێڕێتەوە."
+        ]
+      },
+      {
+        "en": [
+          "Clinical study coordinator",
+          "Tracks visits, consent documentation and study records."
+        ],
+        "ckb": [
+          "هەماهەنگکاری توێژینەوەی کلینیکی",
+          "سەردان و بەڵگەی ڕەزامەندی و تۆماری توێژینەوە بەدواداچوون دەکات."
+        ]
+      },
+      {
+        "en": [
+          "Quality improvement officer",
+          "Reviews care records and measures whether a service change helped patients."
+        ],
+        "ckb": [
+          "کارمەندی باشترکردنی کوالێتی",
+          "تۆماری چاودێری دەپشکنێت و کاریگەریی گۆڕانی خزمەتگوزاری دەپێوێت."
+        ]
+      },
+      {
+        "en": [
+          "Clinical educator",
+          "Teaches practical skills within their profession after gaining experience."
+        ],
+        "ckb": [
+          "فێرکاری کلینیکی",
+          "دوای بەدەستهێنانی ئەزموون توانای کرداریی پیشەکە فێر دەکات."
+        ]
+      }
+    ],
+    "follow_up": [
+      "Your classmate interprets one sentence in two ways. Circle the ambiguous word, replace it with everyday language and leave the clinical decision as a question for the supervisor.",
+      "هاوپۆلەکەت ڕستەیەک بە دوو مانا دەخوێنێتەوە. وشە ناڕوونەکە دیاری بکە و بە زمانی ئاسایی بیگۆڕە و بڕیاری کلینیکی بۆ سەرپەرشت بهێڵەوە."
+    ],
+    "specialties": {
+      "Anesthesia": [
+        {
+          "en": [
+            "Anaesthesia technician",
+            "Prepares and checks equipment before procedures under supervision."
+          ],
+          "ckb": [
+            "تەکنیککاری بێهۆشی",
+            "ژێر سەرپەرشتی پێش کارەکان ئامێر ئامادە دەکات و دەپشکنێت."
+          ]
+        },
+        {
+          "en": [
+            "Theatre equipment coordinator",
+            "Maintains equipment readiness and service records for operating rooms."
+          ],
+          "ckb": [
+            "هەماهەنگکاری ئامێری نەشتەرگەری",
+            "ئامادەیی ئامێر و تۆماری چاکسازیی ژووری نەشتەرگەری دەپارێزێت."
+          ]
+        }
+      ],
+      "Community Health": [
+        {
+          "en": [
+            "Health promotion officer",
+            "Plans community outreach and evaluates who the service reached."
+          ],
+          "ckb": [
+            "کارمەندی بەرەوپێشبردنی تەندروستی",
+            "گەیشتن بە کۆمەڵگە دادەڕێژێت و بەشداربووان هەڵدەسەنگێنێت."
+          ]
+        },
+        {
+          "en": [
+            "Public health data officer",
+            "Checks population records and tracks service coverage."
+          ],
+          "ckb": [
+            "کارمەندی داتای تەندروستیی گشتی",
+            "تۆماری دانیشتووان و گەیشتنی خزمەتگوزاری دەپشکنێت."
+          ]
+        }
+      ],
+      "MBBS Clinical": [
+        {
+          "en": [
+            "Clinical physician",
+            "After completing the medical degree and required training, assesses patients and coordinates treatment."
+          ],
+          "ckb": [
+            "پزیشکی کلینیکی",
+            "دوای تەواوکردنی خوێندن و ڕاهێنانی پێویست نەخۆش هەڵدەسەنگێنێت و چارەسەر هەماهەنگ دەکات."
+          ]
+        },
+        {
+          "en": [
+            "Public health physician",
+            "Uses population evidence to plan prevention and evaluate health services."
+          ],
+          "ckb": [
+            "پزیشکی تەندروستیی گشتی",
+            "بە بەڵگەی دانیشتووان پێشگیری دادەڕێژێت و خزمەتگوزاری هەڵدەسەنگێنێت."
+          ]
+        }
+      ],
+      "MBBS Pre-Clinical": [
+        {
+          "en": [
+            "Clinical physician",
+            "After completing the medical degree and required training, assesses patients and coordinates treatment."
+          ],
+          "ckb": [
+            "پزیشکی کلینیکی",
+            "دوای تەواوکردنی خوێندن و ڕاهێنانی پێویست نەخۆش هەڵدەسەنگێنێت و چارەسەر هەماهەنگ دەکات."
+          ]
+        },
+        {
+          "en": [
+            "Public health physician",
+            "Uses population evidence to plan prevention and evaluate health services."
+          ],
+          "ckb": [
+            "پزیشکی تەندروستیی گشتی",
+            "بە بەڵگەی دانیشتووان پێشگیری دادەڕێژێت و خزمەتگوزاری هەڵدەسەنگێنێت."
+          ]
+        }
+      ],
+      "Midwifery": [
+        {
+          "en": [
+            "Midwife",
+            "Supports pregnancy, birth and postnatal follow-up within the maternity team."
+          ],
+          "ckb": [
+            "مامان",
+            "لە تیمی دایکایەتیدا پشتگیریی دووگیانی و لەدایکبوون و دوای منداڵبوون دەکات."
+          ]
+        },
+        {
+          "en": [
+            "Antenatal educator",
+            "Prepares families for maternity visits and the postnatal period."
+          ],
+          "ckb": [
+            "فێرکاری پێش لەدایکبوون",
+            "خێزان بۆ سەردانەکان و قۆناغی دوای منداڵبوون ئامادە دەکات."
+          ]
+        }
+      ],
+      "Nursing": [
+        {
+          "en": [
+            "Ward nurse",
+            "Monitors patients, documents changes and coordinates handovers."
+          ],
+          "ckb": [
+            "پەرستاری بەش",
+            "نەخۆش چاودێری دەکات و گۆڕان و گواستنەوەی چاودێری تۆمار دەکات."
+          ]
+        },
+        {
+          "en": [
+            "Community nurse",
+            "Supports follow-up and health education outside hospital wards."
+          ],
+          "ckb": [
+            "پەرستاری کۆمەڵگە",
+            "لە دەرەوەی نەخۆشخانە پشتگیریی بەدواداچوون و فێرکاریی تەندروستی دەکات."
+          ]
+        }
+      ],
+      "Nursing (Taq Taq)": [
+        {
+          "en": [
+            "Ward nurse",
+            "Monitors patients, documents changes and coordinates handovers."
+          ],
+          "ckb": [
+            "پەرستاری بەش",
+            "نەخۆش چاودێری دەکات و گۆڕان و گواستنەوەی چاودێری تۆمار دەکات."
+          ]
+        },
+        {
+          "en": [
+            "Community nurse",
+            "Supports follow-up and health education outside hospital wards."
+          ],
+          "ckb": [
+            "پەرستاری کۆمەڵگە",
+            "لە دەرەوەی نەخۆشخانە پشتگیریی بەدواداچوون و فێرکاریی تەندروستی دەکات."
+          ]
+        }
+      ],
+      "Pharmacy": [
+        {
+          "en": [
+            "Community pharmacist",
+            "Reviews prescriptions and explains medicine use to patients."
+          ],
+          "ckb": [
+            "دەرمانسازی کۆمەڵگە",
+            "ڕەچەتە دەپشکنێت و بەکارهێنانی دەرمان ڕوون دەکاتەوە."
+          ]
+        },
+        {
+          "en": [
+            "Hospital pharmacist",
+            "Reviews medicines with the hospital care team."
+          ],
+          "ckb": [
+            "دەرمانسازی نەخۆشخانە",
+            "لەگەڵ تیمی نەخۆشخانە دەرمانەکان دەبینێتەوە."
+          ]
+        },
+        {
+          "en": [
+            "Pharmaceutical quality specialist",
+            "Checks batch documentation against product specifications."
+          ],
+          "ckb": [
+            "پسپۆڕی کوالێتیی دەرمان",
+            "بەڵگەی بەرهەمهێنان بە پێوەری دەرمان دەپشکنێت."
+          ]
+        }
+      ],
+      "Physiotherapy": [
+        {
+          "en": [
+            "Physiotherapist",
+            "Assesses movement and tracks progress toward functional goals."
+          ],
+          "ckb": [
+            "فیزیۆتێراپیست",
+            "جووڵە هەڵدەسەنگێنێت و پێشکەوتن بۆ ئامانجی توانایی بەدواداچوون دەکات."
+          ]
+        },
+        {
+          "en": [
+            "Rehabilitation coordinator",
+            "Coordinates therapy appointments and functional progress reports."
+          ],
+          "ckb": [
+            "هەماهەنگکاری توانابەخشینەوە",
+            "کاتی چارەسەر و ڕاپۆرتی پێشکەوتن ڕێک دەخات."
+          ]
+        }
+      ],
+      "Prosthetics and Orthotics": [
+        {
+          "en": [
+            "Orthotic practitioner",
+            "Assesses support needs and checks how an orthosis fits in use."
+          ],
+          "ckb": [
+            "پسپۆڕی پاڵپشتی ئەندام",
+            "پێویستیی پاڵپشت و گونجانی لە کاتی بەکارهێنان هەڵدەسەنگێنێت."
+          ]
+        },
+        {
+          "en": [
+            "Prosthetic technician",
+            "Fabricates and adjusts components from the clinical team’s specifications."
+          ],
+          "ckb": [
+            "تەکنیککاری ئەندامی دەستکرد",
+            "بەپێی داواکاریی تیم پارچە دروست و ڕێک دەکات."
+          ]
+        }
+      ],
+      "Optometry": [
+        {
+          "en": [
+            "Optometry practitioner",
+            "Assesses vision and identifies when specialist review is needed."
+          ],
+          "ckb": [
+            "پسپۆڕی پێوانەی بینین",
+            "بینین هەڵدەسەنگێنێت و پێویستیی ڕەوانەکردن بۆ پسپۆڕ دیاری دەکات."
+          ]
+        },
+        {
+          "en": [
+            "Optical laboratory technician",
+            "Checks and fits lenses against an optical prescription."
+          ],
+          "ckb": [
+            "تەکنیککاری تاقیگەی بینین",
+            "عدەسە بەپێی ڕەچەتە دەپشکنێت و دەیگونجێنێت."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "departments": [
+      "Medical Radiology Technology",
+      "Radiology"
+    ],
+    "en": [
+      "Radiography team project",
+      "Compare two anonymised teaching images of the same model. Mark a blurred edge and a missing orientation label. Write the quality checks you would discuss with your supervisor."
+    ],
+    "ckb": [
+      "پڕۆژەی تیمی تیشک",
+      "دوو وێنەی فێرکاریی بێناوی هەمان مۆدێل بەراورد بکە. لێوارێکی ناڕوون و نیشانەیەکی ونبووی ئاراستە دیاری بکە. ئەو خاڵانە بنووسە کە لەگەڵ سەرپەرشت باس دەکەیت."
+    ],
+    "careers": [
+      {
+        "en": [
+          "Radiographer",
+          "Positions patients and acquires images under imaging protocols."
+        ],
+        "ckb": [
+          "تیشککار",
+          "بەپێی ڕێنمایی وێنەگرتن نەخۆش دادەنێت و وێنە وەردەگرێت."
+        ]
+      },
+      {
+        "en": [
+          "CT technologist",
+          "Operates CT equipment and checks images for technical quality."
+        ],
+        "ckb": [
+          "تەکنیککاری سی تی",
+          "ئامێری سی تی بەکار دەهێنێت و کوالێتیی وێنە دەپشکنێت."
+        ]
+      },
+      {
+        "en": [
+          "MRI technologist",
+          "Screens patients and runs magnetic resonance imaging examinations."
+        ],
+        "ckb": [
+          "تەکنیککاری ئێم ئار ئای",
+          "پێش وێنەگرتن پشکنین دەکات و ئامێری مەغناتیسی بەکار دەهێنێت."
+        ]
+      },
+      {
+        "en": [
+          "Imaging records specialist",
+          "Links images with the right examination and patient record."
+        ],
+        "ckb": [
+          "پسپۆڕی تۆماری وێنە",
+          "وێنەکان بە پشکنین و تۆماری دروستی نەخۆشەوە دەبەستێتەوە."
+        ]
+      },
+      {
+        "en": [
+          "Imaging quality coordinator",
+          "Reviews technical errors and monitors repeat examination rates."
+        ],
+        "ckb": [
+          "هەماهەنگکاری کوالێتیی وێنە",
+          "هەڵەی تەکنیکی و ڕێژەی دووبارەکردنەوەی پشکنین دەبینێتەوە."
+        ]
+      }
+    ],
+    "follow_up": [
+      "A classmate claims the blur comes from motion. Compare the edge against a labelled reference image and list what the picture alone cannot establish.",
+      "هاوپۆلێک دەڵێت ناڕوونییەکە لە جووڵەوەیە. لێوارەکە بە وێنەی سەرچاوە بەراورد بکە و دیاری بکە کام خاڵ تەنها بە وێنە پشتڕاست ناکرێتەوە."
+    ]
+  },
+  {
+    "departments": [
+      "Biology",
+      "Chemistry",
+      "Environmental Sciences and Health",
+      "Food Quality Control",
+      "Food Science and Technology",
+      "Food Security and Public Health",
+      "Medical Laboratory Technology",
+      "Medical Laboratory Technology (Taq Taq)",
+      "Physics"
+    ],
+    "en": [
+      "Laboratory quality assistant",
+      "Two instruments give different readings for the same reference sample. Plot three repeat measurements from each, check the units and draft a note explaining which result needs a second check."
+    ],
+    "ckb": [
+      "یاریدەدەری کوالێتی تاقیگە",
+      "دوو ئامێر بۆ هەمان نموونە دوو خوێندنەوەی جیاواز دەدەن. سێ پێوانەی هەر یەک بکێشە، یەکەکان بپشکنە و بنووسە کام ئەنجام پێویستی بە پشکنینەوە هەیە."
+    ],
+    "careers": [
+      {
+        "en": [
+          "Laboratory technician",
+          "Records measurements and checks samples and instruments are correctly identified."
+        ],
+        "ckb": [
+          "تەکنیککاری تاقیگە",
+          "پێوانە تۆمار دەکات و ناسنامەی نموونە و ئامێر دەپشکنێت."
+        ]
+      },
+      {
+        "en": [
+          "Quality control analyst",
+          "Compares test results with specifications and investigates variation."
+        ],
+        "ckb": [
+          "شیکارکەری کوالێتی",
+          "ئەنجام بە پێوەر بەراورد دەکات و جیاوازی دەپشکنێت."
+        ]
+      },
+      {
+        "en": [
+          "Research assistant",
+          "Organises observations, calculations and figures for a research team."
+        ],
+        "ckb": [
+          "یاریدەدەری توێژینەوە",
+          "تێبینی و هەژمار و وێنە بۆ تیمی توێژینەوە ڕێک دەخات."
+        ]
+      },
+      {
+        "en": [
+          "Scientific data analyst",
+          "Checks units and uncertainty before interpreting trends in measurements."
+        ],
+        "ckb": [
+          "شیکارکەری داتای زانستی",
+          "پێش لێکدانەوەی ئاراستەکان یەکە و نادڵنیایی دەپشکنێت."
+        ]
+      },
+      {
+        "en": [
+          "Technical applications specialist",
+          "Shows users how to interpret equipment output and documents common problems."
+        ],
+        "ckb": [
+          "پسپۆڕی بەکارهێنانی ئامێر",
+          "لێکدانەوەی ئەنجامی ئامێر فێر دەکات و کێشە باوەکان تۆمار دەکات."
+        ]
+      }
+    ],
+    "follow_up": [
+      "One result is consistently higher, while the other instrument varies widely. Label these patterns on the plot and explain which record you would check first and why.",
+      "یەک ئەنجام بەردەوام بەرزترە و ئەوی تر زۆر دەگۆڕێت. هەردوو نەخشەکە نیشان بدە و بڵێ سەرەتا کام تۆمار و بۆچی دەپشکنیت."
+    ],
+    "specialties": {
+      "Food Security and Public Health": [
+        {
+          "en": [
+            "Health promotion officer",
+            "Plans community outreach and evaluates who the service reached."
+          ],
+          "ckb": [
+            "کارمەندی بەرەوپێشبردنی تەندروستی",
+            "گەیشتن بە کۆمەڵگە دادەڕێژێت و بەشداربووان هەڵدەسەنگێنێت."
+          ]
+        },
+        {
+          "en": [
+            "Public health data officer",
+            "Checks population records and tracks service coverage."
+          ],
+          "ckb": [
+            "کارمەندی داتای تەندروستیی گشتی",
+            "تۆماری دانیشتووان و گەیشتنی خزمەتگوزاری دەپشکنێت."
+          ]
+        }
+      ],
+      "Medical Laboratory Technology": [
+        {
+          "en": [
+            "Medical laboratory technologist",
+            "Checks specimen records, runs approved tests and reports results for clinical review."
+          ],
+          "ckb": [
+            "تەکنەلۆژیستی تاقیگەی پزیشکی",
+            "تۆماری نموونە دەپشکنێت و ئەنجامی پشکنین بۆ هەڵسەنگاندنی کلینیکی تۆمار دەکات."
+          ]
+        }
+      ],
+      "Medical Laboratory Technology (Taq Taq)": [
+        {
+          "en": [
+            "Medical laboratory technologist",
+            "Checks specimen records, runs approved tests and reports results for clinical review."
+          ],
+          "ckb": [
+            "تەکنەلۆژیستی تاقیگەی پزیشکی",
+            "تۆماری نموونە دەپشکنێت و ئەنجامی پشکنین بۆ هەڵسەنگاندنی کلینیکی تۆمار دەکات."
+          ]
+        }
+      ],
+      "Chemistry": [
+        {
+          "en": [
+            "Analytical chemist",
+            "Identifies substances and measures amounts using validated laboratory methods."
+          ],
+          "ckb": [
+            "کیمیازانی شیکاری",
+            "بە ڕێگای پەسەندکراوی تاقیگە ماددە دەناسێتەوە و بڕەکەی دەپێوێت."
+          ]
+        }
+      ],
+      "Food Quality Control": [
+        {
+          "en": [
+            "Food quality officer",
+            "Checks incoming materials, storage records and finished product specifications."
+          ],
+          "ckb": [
+            "کارمەندی کوالێتیی خۆراک",
+            "کەرەستە و تۆماری هەڵگرتن و پێوەری بەرهەمی تەواو دەپشکنێت."
+          ]
+        }
+      ],
+      "Food Science and Technology": [
+        {
+          "en": [
+            "Food quality officer",
+            "Checks incoming materials, storage records and finished product specifications."
+          ],
+          "ckb": [
+            "کارمەندی کوالێتیی خۆراک",
+            "کەرەستە و تۆماری هەڵگرتن و پێوەری بەرهەمی تەواو دەپشکنێت."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "departments": [
+      "Animal Resources",
+      "Fish Health and Production",
+      "Veterinary Medicine",
+      "Veterinary Technology"
+    ],
+    "en": [
+      "Animal health records project",
+      "Plot weekly weights from a fictional herd or stock record. Circle a sudden change, check whether the weighing method changed and list the observations to share with a supervisor."
+    ],
+    "ckb": [
+      "پڕۆژەی تۆماری تەندروستی ئاژەڵ",
+      "کێشی هەفتانەی ئاژەڵەکان لە تۆمارێکی خەیاڵیدا بکێشە. گۆڕانێکی لەناکاو دیاری بکە، بپشکنە ئایا ڕێگای کێشان گۆڕاوە و تێبینییەکانت بۆ سەرپەرشت بنووسە."
+    ],
+    "careers": [
+      {
+        "en": [
+          "Animal care technician",
+          "Observes feeding, growth and behaviour and records changes for the team."
+        ],
+        "ckb": [
+          "تەکنیککاری چاودێریی ئاژەڵ",
+          "خواردن و گەشە و ڕەفتار چاودێری دەکات و گۆڕان تۆمار دەکات."
+        ]
+      },
+      {
+        "en": [
+          "Farm records coordinator",
+          "Tracks stock, feed and health records for a production unit."
+        ],
+        "ckb": [
+          "هەماهەنگکاری تۆماری کێڵگە",
+          "تۆماری ئاژەڵ و خواردن و تەندروستی لە یەکەی بەرهەمهێنان دەپارێزێت."
+        ]
+      },
+      {
+        "en": [
+          "Animal welfare officer",
+          "Checks conditions and documents whether care standards are met."
+        ],
+        "ckb": [
+          "کارمەندی خۆشگوزەرانیی ئاژەڵ",
+          "دۆخی ژیان دەپشکنێت و جێبەجێبوونی پێوەرەکان تۆمار دەکات."
+        ]
+      },
+      {
+        "en": [
+          "Field research assistant",
+          "Collects observations on animal populations and their environment."
+        ],
+        "ckb": [
+          "یاریدەدەری توێژینەوەی مەیدانی",
+          "زانیاریی کۆمەڵەی ئاژەڵ و ژینگە کۆ دەکاتەوە."
+        ]
+      },
+      {
+        "en": [
+          "Production adviser",
+          "Uses growth and resource records to compare management choices."
+        ],
+        "ckb": [
+          "ڕاوێژکاری بەرهەمهێنان",
+          "بە تۆماری گەشە و سەرچاوە بڕیارەکانی بەڕێوەبردن بەراورد دەکات."
+        ]
+      }
+    ],
+    "follow_up": [
+      "The scale was moved that morning. Compare records from before and after the move and flag which animals need another observation before the team interprets the change.",
+      "ترازووەکە ئەو بەیانییە گوازراوەتەوە. تۆماری پێش و دوا بەراورد بکە و دیاری بکە پێش لێکدانەوەی گۆڕان کام ئاژەڵ پێویستی بە تێبینیی دووبارە هەیە."
+    ],
+    "specialties": {
+      "Fish Health and Production": [
+        {
+          "en": [
+            "Aquaculture technician",
+            "Monitors water conditions and growth records in fish production."
+          ],
+          "ckb": [
+            "تەکنیککاری بەخێوکردنی ماسی",
+            "دۆخی ئاو و گەشەی ماسی لە بەرهەمهێنان چاودێری دەکات."
+          ]
+        }
+      ],
+      "Veterinary Medicine": [
+        {
+          "en": [
+            "Veterinarian",
+            "Assesses animal health and advises owners on care after clinical qualification."
+          ],
+          "ckb": [
+            "پزیشکی ئاژەڵ",
+            "دوای شایستەیی کلینیکی تەندروستیی ئاژەڵ دەپشکنێت و ڕاوێژ بە خاوەن دەدات."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "departments": [
+      "Agritourism",
+      "Tour Guide Management",
+      "Tourism Foundation Administration"
+    ],
+    "en": [
+      "Tour planner",
+      "Plan a 90-minute visit with two stops, a shaded rest point and a bus pickup. Walk through the timings and redraw the route for a visitor who cannot use stairs."
+    ],
+    "ckb": [
+      "داڕێژەری گەشت",
+      "گەشتێکی ٩٠ خولەکی بە دوو وێستگە و شوێنێکی پشووی سێبەر و شوێنی وەرگرتنی پاس دابڕێژە. کاتەکان بپشکنە و ڕێگاکە بۆ گەشتیارێک بگۆڕە کە ناتوانێت پلە بەکاربهێنێت."
+    ],
+    "careers": [
+      {
+        "en": [
+          "Tour guide",
+          "Interprets local sites and adjusts a visit to the group’s needs."
+        ],
+        "ckb": [
+          "ڕێبەری گەشت",
+          "شوێنەکان دەناسێنێت و گەشت بە پێویستیی گرووپ دەگونجێنێت."
+        ]
+      },
+      {
+        "en": [
+          "Itinerary planner",
+          "Coordinates travel times, stops, meals and bookings."
+        ],
+        "ckb": [
+          "پلاندانەری گەشت",
+          "کاتی هاتوچۆ و وێستگە و ژەم و حجز ڕێک دەخات."
+        ]
+      },
+      {
+        "en": [
+          "Visitor services officer",
+          "Resolves access questions and helps visitors navigate a site."
+        ],
+        "ckb": [
+          "کارمەندی خزمەتگوزاریی سەردانکەر",
+          "پرسیاری دەستگەیشتن و ڕێدۆزینەوە چارەسەر دەکات."
+        ]
+      },
+      {
+        "en": [
+          "Tour operations coordinator",
+          "Confirms providers and arranges alternatives when plans change."
+        ],
+        "ckb": [
+          "هەماهەنگکاری گەشت",
+          "دابینکەر پشتڕاست دەکاتەوە و لە کاتی گۆڕان جێگرەوە ئامادە دەکات."
+        ]
+      },
+      {
+        "en": [
+          "Destination marketing officer",
+          "Promotes a destination using visitor research and local stories."
+        ],
+        "ckb": [
+          "کارمەندی ناساندنی شوێنی گەشت",
+          "بە توێژینەوە و چیرۆکی ناوخۆ شوێنی گەشت دەناسێنێت."
+        ]
+      }
+    ],
+    "follow_up": [
+      "The second stop closes ten minutes early. Choose what to shorten, keep the rest break and give the driver a revised pickup time with a reason for the change.",
+      "وێستگەی دووەم دە خولەک زووتر دادەخرێت. بەشێک کورت بکەرەوە و پشوو بپارێزە و کاتی نوێ و هۆکارەکە بە شۆفێر بڵێ."
+    ]
+  },
+  {
+    "departments": [
+      "History",
+      "Archaeology",
+      "Geography"
+    ],
+    "en": [
+      "Heritage researcher",
+      "Locate an old market on two maps drawn decades apart. Annotate three changes and write a museum caption distinguishing what the maps show from what still needs an eyewitness account."
+    ],
+    "ckb": [
+      "توێژەری کەلەپوور",
+      "لە دوو نەخشەی دوو سەردەمی جیاوازدا بازاڕێکی کۆن بدۆزەوە. سێ گۆڕان دیاری بکە و بۆ مۆزەخانە بنووسە نەخشەکان چی پیشان دەدەن و بۆ چی پێویست بە گێڕانەوەی شایەت هەیە."
+    ],
+    "careers": [
+      {
+        "en": [
+          "Museum education officer",
+          "Turns evidence about a place or object into exhibits and activities."
+        ],
+        "ckb": [
+          "فێرکاری مۆزەخانە",
+          "بەڵگەی شوێن و شت دەکات بە پێشانگا و چالاکی."
+        ]
+      },
+      {
+        "en": [
+          "Archive assistant",
+          "Catalogues documents and helps researchers locate relevant material."
+        ],
+        "ckb": [
+          "یاریدەدەری ئەرشیف",
+          "بەڵگە پێڕست دەکات و یارمەتیی دۆزینەوەی کەرەستە دەدات."
+        ]
+      },
+      {
+        "en": [
+          "Heritage researcher",
+          "Compares maps, objects and written sources to interpret a site."
+        ],
+        "ckb": [
+          "توێژەری کەلەپوور",
+          "نەخشە و شت و دەق بۆ لێکدانەوەی شوێن بەراورد دەکات."
+        ]
+      },
+      {
+        "en": [
+          "Field survey assistant",
+          "Records site locations, observations and photographs consistently."
+        ],
+        "ckb": [
+          "یاریدەدەری ڕووپێوی",
+          "شوێن و تێبینی و وێنە بە یەک شێواز تۆمار دەکات."
+        ]
+      },
+      {
+        "en": [
+          "Cultural guide",
+          "Explains historical places to visitors with attention to local context."
+        ],
+        "ckb": [
+          "ڕێبەری کەلتووری",
+          "شوێنە مێژووییەکان بە پێی دەوروبەری خۆیان بۆ گەشتیار ڕوون دەکاتەوە."
+        ]
+      }
+    ],
+    "follow_up": [
+      "An interviewee remembers a different street name. Record both names with their dates and decide which wording belongs on the exhibit label and which belongs in the research notes.",
+      "شایەتێک ناوێکی تری شەقامەکەی لەبیرە. هەردوو ناوەکە بە بەروار تۆمار بکە و دیاری بکە کام بۆ تابلۆ و کام بۆ تێبینیی توێژینەوە بێت."
+    ],
+    "specialties": {
+      "Geography": [
+        {
+          "en": [
+            "GIS analyst",
+            "Combines map layers and measurements to answer location-based questions."
+          ],
+          "ckb": [
+            "شیکارکەری زانیاریی جوگرافی",
+            "چینەکانی نەخشە و پێوانە تێکەڵ دەکات بۆ وەڵامی پرسیاری شوێن."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "departments": [
+      "Law",
+      "Legal Administration",
+      "Sharia",
+      "Islamic Studies",
+      "Philosophy"
+    ],
+    "en": [
+      "Research assistant",
+      "Read two short texts that reach different conclusions about the same fictional dispute. Underline the premise each relies on, then write a paragraph explaining which fact would change the argument."
+    ],
+    "ckb": [
+      "یاریدەدەری توێژینەوە",
+      "دوو دەقی کورت بخوێنەوە کە بۆ هەمان ناکۆکیی خەیاڵی دەگەنە دوو ئەنجامی جیاواز. بنەمای هەر یەکەیان دیاری بکە و بنووسە گۆڕینی کام ڕاستی ئارگومێنتەکە دەگۆڕێت."
+    ],
+    "careers": [
+      {
+        "en": [
+          "Research assistant",
+          "Locates primary texts and summarises competing interpretations."
+        ],
+        "ckb": [
+          "یاریدەدەری توێژینەوە",
+          "دەقی بنەڕەتی دەدۆزێتەوە و لێکدانەوە جیاوازەکان پوخت دەکاتەوە."
+        ]
+      },
+      {
+        "en": [
+          "Policy researcher",
+          "Compares arguments and evidence behind proposed rules or policies."
+        ],
+        "ckb": [
+          "توێژەری سیاسەتگذاری",
+          "بەڵگە و ئارگومێنتی پێشنیارەکان بەراورد دەکات."
+        ]
+      },
+      {
+        "en": [
+          "Editorial researcher",
+          "Checks quotations, references and context before a text is published."
+        ],
+        "ckb": [
+          "توێژەری دەستکاریی دەق",
+          "وتە و سەرچاوە و دەوروبەر پێش بڵاوکردنەوە دەپشکنێت."
+        ]
+      },
+      {
+        "en": [
+          "Education programme officer",
+          "Develops discussions and learning resources from specialist texts."
+        ],
+        "ckb": [
+          "کارمەندی بەرنامەی فێرکاری",
+          "لە دەقی پسپۆڕی گفتوگۆ و سەرچاوەی فێرکاری دروست دەکات."
+        ]
+      }
+    ],
+    "follow_up": [
+      "A third text challenges one premise. Revise your conclusion in three sentences and cite the exact line that made you change it.",
+      "دەقی سێیەم بنەمایەک دەخاتە ژێر پرسیار. ئەنجامەکەت بە سێ ڕستە بنووسەوە و ئەو دێڕە دیاری بکە کە ڕات دەگۆڕێت."
+    ],
+    "specialties": {
+      "Philosophy": [
+        {
+          "en": [
+            "Ethics officer",
+            "Examines conflicts of interest and explains how an organisation’s ethical principles apply to a difficult decision."
+          ],
+          "ckb": [
+            "بەرپرسی ڕەوشتی پیشەیی",
+            "ناکۆکیی بەرژەوەندییەکان دەکۆڵێتەوە و ڕوون دەکاتەوە کە چۆن دامەزراوەیەک دەتوانێت لە بڕیارێکی دژواردا بنەما ڕەوشتییەکانی خۆی بەکار بهێنێت."
+          ]
+        }
+      ],
+      "Law": [
+        {
+          "en": [
+            "Lawyer",
+            "After professional admission, represents clients and prepares legal arguments."
+          ],
+          "ckb": [
+            "پارێزەر",
+            "دوای وەرگرتنی مۆڵەتی پیشەیی نوێنەرایەتیی کڕیار دەکات و بەرگریی یاسایی ئامادە دەکات."
+          ]
+        },
+        {
+          "en": [
+            "Legal assistant",
+            "Prepares case files and checks procedural deadlines."
+          ],
+          "ckb": [
+            "یاریدەدەری یاسایی",
+            "فایلی دۆسیە ئامادە دەکات و کاتی ڕێکارەکان دەپشکنێت."
+          ]
+        },
+        {
+          "en": [
+            "Compliance officer",
+            "Reviews organisational procedures against applicable rules."
+          ],
+          "ckb": [
+            "کارمەندی پابەندی",
+            "ڕێکاری دامەزراوە بە یاسا و ڕێنماییەکان بەراورد دەکات."
+          ]
+        }
+      ],
+      "Legal Administration": [
+        {
+          "en": [
+            "Legal assistant",
+            "Prepares case files and checks procedural deadlines."
+          ],
+          "ckb": [
+            "یاریدەدەری یاسایی",
+            "فایلی دۆسیە ئامادە دەکات و کاتی ڕێکارەکان دەپشکنێت."
+          ]
+        },
+        {
+          "en": [
+            "Compliance officer",
+            "Reviews organisational procedures against applicable rules."
+          ],
+          "ckb": [
+            "کارمەندی پابەندی",
+            "ڕێکاری دامەزراوە بە یاسا و ڕێنماییەکان بەراورد دەکات."
+          ]
+        }
+      ],
+      "Sharia": [
+        {
+          "en": [
+            "Islamic studies researcher",
+            "Compares primary texts, commentary and methods of interpretation."
+          ],
+          "ckb": [
+            "توێژەری زانستە ئیسلامییەکان",
+            "دەقی بنەڕەتی و تەفسیر و شێوازەکانی لێکدانەوە بەراورد دەکات."
+          ]
+        }
+      ],
+      "Islamic Studies": [
+        {
+          "en": [
+            "Islamic studies researcher",
+            "Compares primary texts, commentary and methods of interpretation."
+          ],
+          "ckb": [
+            "توێژەری زانستە ئیسلامییەکان",
+            "دەقی بنەڕەتی و تەفسیر و شێوازەکانی لێکدانەوە بەراورد دەکات."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "departments": [
+      "International Relations and Diplomacy",
+      "Political System and Public Policy",
+      "Politics and International Relations",
+      "Protocol and Diplomatic Practice",
+      "Social Sciences",
+      "Social Work",
+      "Sociology",
+      "Psychology"
+    ],
+    "en": [
+      "Community research assistant",
+      "Review five fictional interviews about a bus route change. Code each comment by concern, count recurring concerns and write a briefing that includes one dissenting view."
+    ],
+    "ckb": [
+      "یاریدەدەری توێژینەوەی کۆمەڵگە",
+      "پێنج چاوپێکەوتنی خەیاڵی دەربارەی گۆڕینی هێڵی پاسێک بخوێنەوە. نیگەرانییەکان پۆلێن بکە و بژمێرە، پوختەیەک بنووسە کە بۆچوونێکی جیاوازیش لەخۆ بگرێت."
+    ],
+    "careers": [
+      {
+        "en": [
+          "Community researcher",
+          "Interviews residents and summarises common and minority concerns."
+        ],
+        "ckb": [
+          "توێژەری کۆمەڵگە",
+          "چاوپێکەوتن دەکات و نیگەرانیی باو و کەمینە پوخت دەکاتەوە."
+        ]
+      },
+      {
+        "en": [
+          "Programme coordinator",
+          "Organises community projects, partner meetings and follow-up."
+        ],
+        "ckb": [
+          "هەماهەنگکاری بەرنامە",
+          "پڕۆژە و کۆبوونەوە و بەدواداچوون ڕێک دەخات."
+        ]
+      },
+      {
+        "en": [
+          "Policy assistant",
+          "Prepares short briefs comparing evidence and policy options."
+        ],
+        "ckb": [
+          "یاریدەدەری سیاسەتگذاری",
+          "پوختەی بەڵگە و هەڵبژاردەی سیاسەت ئامادە دەکات."
+        ]
+      },
+      {
+        "en": [
+          "Monitoring and evaluation officer",
+          "Measures whether a programme reached the people it intended to serve."
+        ],
+        "ckb": [
+          "کارمەندی چاودێری و هەڵسەنگاندن",
+          "دەپێوێت بەرنامە گەیشتووەتە ئەو کەسانەی ئامانجی بوون."
+        ]
+      },
+      {
+        "en": [
+          "Community liaison officer",
+          "Connects residents with services and reports unresolved concerns."
+        ],
+        "ckb": [
+          "کارمەندی پەیوەندیی کۆمەڵگە",
+          "خەڵک بە خزمەتگوزاری دەبەستێتەوە و کێشە چارەسەرنەکراوەکان ڕاپۆرت دەکات."
+        ]
+      }
+    ],
+    "follow_up": [
+      "Two residents agree about the route but for opposite reasons. Quote each once and show how one suggested change could help one group while inconveniencing another.",
+      "دوو دانیشتوو هەمان ڕایان هەیە بەڵام هۆکارەکانیان پێچەوانەن. وتەی هەریەک بێنەوە و پیشان بدە گۆڕانێک چۆن بۆ گرووپێک بەسوود و بۆ ئەوی تر سەختە."
+    ],
+    "specialties": {
+      "International Relations and Diplomacy": [
+        {
+          "en": [
+            "Protocol officer",
+            "Prepares official visit programmes and coordinates visiting delegations."
+          ],
+          "ckb": [
+            "کارمەندی پرۆتۆکۆل",
+            "بەرنامەی سەردانی فەرمی ئامادە دەکات و وەفد هەماهەنگ دەکات."
+          ]
+        }
+      ],
+      "Protocol and Diplomatic Practice": [
+        {
+          "en": [
+            "Protocol officer",
+            "Prepares official visit programmes and coordinates visiting delegations."
+          ],
+          "ckb": [
+            "کارمەندی پرۆتۆکۆل",
+            "بەرنامەی سەردانی فەرمی ئامادە دەکات و وەفد هەماهەنگ دەکات."
+          ]
+        }
+      ],
+      "Social Work": [
+        {
+          "en": [
+            "Social worker",
+            "Assesses service needs and coordinates support with families and community agencies."
+          ],
+          "ckb": [
+            "کۆمەڵکار",
+            "پێویستیی خزمەتگوزاری هەڵدەسەنگێنێت و پشتگیری لەگەڵ خێزان و دامەزراوەکان هەماهەنگ دەکات."
+          ]
+        }
+      ],
+      "Psychology": [
+        {
+          "en": [
+            "Psychology research assistant",
+            "Designs surveys and analyses behavioural observations under supervision."
+          ],
+          "ckb": [
+            "یاریدەدەری توێژینەوەی دەروونناسی",
+            "ڕاپرسی دادەڕێژێت و ژێر سەرپەرشتی تێبینیی ڕەفتار لێک دەداتەوە."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "departments": [
+      "Mathematics",
+      "Statistics and Informatics"
+    ],
+    "en": [
+      "Data analyst",
+      "Use two weeks of simulated bus arrivals to compare the mean delay with the median. Remove one exceptionally late trip and explain which measure changes most and why."
+    ],
+    "ckb": [
+      "شیکارکەری داتا",
+      "بە داتای خەیاڵیی دوو هەفتەی گەیشتنی پاس ناوەند و ناوەڕاستی دواکەوتن بەراورد بکە. گەشتێکی زۆر دواخراو لابەرە و بڵێ کام پێوانە زیاتر دەگۆڕێت و بۆچی."
+    ],
+    "careers": [
+      {
+        "en": [
+          "Data analyst",
+          "Cleans records and visualises patterns to answer practical questions."
+        ],
+        "ckb": [
+          "شیکارکەری داتا",
+          "تۆمار پاک دەکاتەوە و نەخشەکان بۆ وەڵامی پرسیار پیشان دەدات."
+        ]
+      },
+      {
+        "en": [
+          "Statistician",
+          "Designs samples and estimates uncertainty around a result."
+        ],
+        "ckb": [
+          "ئامارناس",
+          "نموونە دادەڕێژێت و نادڵنیایی ئەنجام دەخەمڵێنێت."
+        ]
+      },
+      {
+        "en": [
+          "Operations research analyst",
+          "Uses mathematical models to allocate limited time or resources."
+        ],
+        "ckb": [
+          "شیکارکەری توێژینەوەی کارپێکردن",
+          "بە مۆدێلی بیرکاری کات و سەرچاوەی سنووردار دابەش دەکات."
+        ]
+      },
+      {
+        "en": [
+          "Risk analyst",
+          "Models the likelihood and impact of uncertain events."
+        ],
+        "ckb": [
+          "شیکارکەری مەترسی",
+          "ئەگەر و کاریگەریی ڕووداوە نادیارەکان مۆدێل دەکات."
+        ]
+      },
+      {
+        "en": [
+          "Research programmer",
+          "Implements and checks numerical methods used in studies."
+        ],
+        "ckb": [
+          "بەرنامەسازی توێژینەوە",
+          "ڕێگە ژمارەییەکانی توێژینەوە جێبەجێ دەکات و دەپشکنێت."
+        ]
+      }
+    ],
+    "follow_up": [
+      "The transport office needs one number for its noticeboard. Recommend a measure, report the sample size and add one sentence about the unusually late trip.",
+      "فەرمانگەی گواستنەوە یەک ژمارە بۆ تابلۆکەی دەوێت. پێوەرێک هەڵبژێرە و قەبارەی نموونە و ڕستەیەک دەربارەی گەشتە زۆر دواخراوەکە بنووسە."
+    ],
+    "specialties": {
+      "Mathematics": [
+        {
+          "en": [
+            "Mathematical modeller",
+            "Translates a real process into equations and tests its predictions against observations."
+          ],
+          "ckb": [
+            "مۆدێلسازی بیرکاری",
+            "پرۆسەیەک دەکات بە هاوکێشە و پێشبینییەکان بە تێبینی تاقی دەکاتەوە."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "departments": [
+      "Cinema & Theater",
+      "Music",
+      "Plastic Art"
+    ],
+    "en": [
+      "Creative production project",
+      "Tell a one-minute story about arriving at a station. Make two versions with different pacing, ask a classmate where the mood changes and revise that moment for a small audience."
+    ],
+    "ckb": [
+      "پڕۆژەی بەرهەمی هونەری",
+      "چیرۆکێکی یەک خولەکی دەربارەی گەیشتن بە وێستگەیەک بگێڕەوە. دوو وەشان بە ڕیتمی جیاواز دروست بکە. لە هاوپۆلێک بپرسە هەستەکە لە کوێ دەگۆڕێت و ئەو بەشە بۆ بینەران دەستکاری بکە."
+    ],
+    "careers": [
+      {
+        "en": [
+          "Creative producer",
+          "Coordinates people, materials and deadlines for a finished work."
+        ],
+        "ckb": [
+          "بەرهەمهێنەری هونەری",
+          "کەس و کەرەستە و کات بۆ تەواوکردنی بەرهەم ڕێک دەخات."
+        ]
+      },
+      {
+        "en": [
+          "Arts educator",
+          "Designs activities that help learners practise a creative technique."
+        ],
+        "ckb": [
+          "فێرکاری هونەر",
+          "چالاکی بۆ ڕاهێنانی تەکنیکێکی هونەری دادەڕێژێت."
+        ]
+      },
+      {
+        "en": [
+          "Festival coordinator",
+          "Organises rehearsals, bookings and audience access."
+        ],
+        "ckb": [
+          "هەماهەنگکاری فێستیڤاڵ",
+          "پڕۆڤە و حجز و دەستگەیشتنی جەماوەر ڕێک دەخات."
+        ]
+      },
+      {
+        "en": [
+          "Independent artist",
+          "Develops original work, prepares a portfolio and manages commissions."
+        ],
+        "ckb": [
+          "هونەرمەندی سەربەخۆ",
+          "بەرهەمی ڕەسەن و پۆرتفۆلیۆ ئامادە دەکات و داواکاری بەڕێوە دەبات."
+        ]
+      }
+    ],
+    "follow_up": [
+      "Show both versions without titles. Record the moment each viewer noticed the arrival, then alter one sound, image or pause and test whether that moment moves.",
+      "هەردوو وەشانەکە بێ ناونیشان پیشان بدە. کاتی تێگەیشتنی بینەر لە گەیشتن تۆمار بکە و دەنگ یان وێنە یان وەستانێک بگۆڕە و دووبارە تاقی بکەرەوە."
+    ],
+    "specialties": {
+      "Cinema & Theater": [
+        {
+          "en": [
+            "Film editor",
+            "Builds scenes from recorded takes and controls pacing and continuity."
+          ],
+          "ckb": [
+            "مۆنتێر",
+            "تۆمارەکان دەکات بە دیمەن و ڕیتم و بەردەوامی ڕێک دەخات."
+          ]
+        },
+        {
+          "en": [
+            "Stage manager",
+            "Coordinates rehearsals, cues and backstage work."
+          ],
+          "ckb": [
+            "بەڕێوەبەری شانۆ",
+            "پڕۆڤە و نیشانە و کاری پشت شانۆ هەماهەنگ دەکات."
+          ]
+        }
+      ],
+      "Music": [
+        {
+          "en": [
+            "Performer",
+            "Rehearses and interprets repertoire for recordings or live audiences."
+          ],
+          "ckb": [
+            "ژەنیار",
+            "بۆ تۆمارکردن یان جەماوەری ڕاستەوخۆ بەرهەمی مۆسیقی ڕادەهێنێت و پێشکەشی دەکات."
+          ]
+        },
+        {
+          "en": [
+            "Music arranger",
+            "Adapts a piece for particular voices or instruments."
+          ],
+          "ckb": [
+            "ڕێکخەری مۆسیقی",
+            "پارچەی مۆسیقی بۆ دەنگ یان ئامێری دیاریکراو دەگونجێنێت."
+          ]
+        }
+      ],
+      "Plastic Art": [
+        {
+          "en": [
+            "Exhibition artist",
+            "Develops a body of visual work and selects pieces for display."
+          ],
+          "ckb": [
+            "هونەرمەندی پێشانگا",
+            "کۆمەڵە بەرهەمی بینراو دروست دەکات و بۆ پیشاندان هەڵدەبژێرێت."
+          ]
+        },
+        {
+          "en": [
+            "Illustrator",
+            "Turns a brief into images for publications or commissions."
+          ],
+          "ckb": [
+            "وێنەکێش",
+            "داواکاری دەکات بە وێنە بۆ بڵاوکراوە یان کڕیار."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "departments": [
+      "Physical Education",
+      "Physical Education and Sport Sciences"
+    ],
+    "en": [
+      "Sports coach",
+      "Record where ten practice passes land on a court diagram. Identify the most frequent miss, choose one drill and compare the next ten passes with the first set."
+    ],
+    "ckb": [
+      "ڕاهێنەری وەرزش",
+      "شوێنی گەیشتنی دە پاسی ڕاهێنان لەسەر نەخشەی یاریگا دیاری بکە. باوترین هەڵە بدۆزەوە، ڕاهێنانێک هەڵبژێرە و دە پاسی دواتر بە یەکەم دە پاس بەراورد بکە."
+    ],
+    "careers": [
+      {
+        "en": [
+          "Sports coach",
+          "Plans drills and uses observations to improve technique and teamwork."
+        ],
+        "ckb": [
+          "ڕاهێنەری وەرزش",
+          "ڕاهێنان دادەڕێژێت و بە تێبینی تەکنیک و کار بە تیم باشتر دەکات."
+        ]
+      },
+      {
+        "en": [
+          "Physical education teacher",
+          "Builds lessons around movement skills, participation and safety."
+        ],
+        "ckb": [
+          "مامۆستای وەرزش",
+          "وانە بەپێی توانای جووڵە و بەشداری و سەلامەتی دادەڕێژێت."
+        ]
+      },
+      {
+        "en": [
+          "Performance analyst",
+          "Uses match footage and statistics to give athletes feedback."
+        ],
+        "ckb": [
+          "شیکارکەری کاراییی یاریزان",
+          "بە ڤیدیۆ و ئامار تێبینی بە یاریزان دەدات."
+        ]
+      },
+      {
+        "en": [
+          "Recreation coordinator",
+          "Organises accessible activities for schools or community centres."
+        ],
+        "ckb": [
+          "هەماهەنگکاری چالاکی",
+          "چالاکیی بەردەست بۆ قوتابخانە و ناوەندی کۆمەڵگە ڕێک دەخات."
+        ]
+      },
+      {
+        "en": [
+          "Sports event officer",
+          "Manages fixtures, facilities and staffing on competition days."
+        ],
+        "ckb": [
+          "کارمەندی بۆنەی وەرزشی",
+          "خشتەی یاری و شوێن و ستاف لە ڕۆژی پێشبڕکێ بەڕێوە دەبات."
+        ]
+      }
+    ],
+    "follow_up": [
+      "The second set improves near the centre but worsens at the sideline. Split the chart by position and select a follow-up drill based on that difference.",
+      "کۆمەڵەی دووەم لە ناوەڕاست باشتر و لە کەنار خراپترە. هێڵکاری بە شوێن دابەش بکە و ڕاهێنانی داهاتوو بەپێی جیاوازییەکە هەڵبژێرە."
+    ]
+  }
+]

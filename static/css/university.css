@@ -37,11 +37,23 @@
     background: linear-gradient(115deg, rgb(13 25 40 / 87%), rgb(17 31 45 / 69%));
 }
 
+.university-page .train-banner {
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    min-height: clamp(240px, 28vw, 390px);
+    background: linear-gradient(to top, rgb(10 20 31 / 90%), rgb(10 20 31 / 46%) 50%, rgb(10 20 31 / 15%)),
+        url("../images/commute-poster-clean.webp") 74% 48% / cover no-repeat #182533;
+    text-shadow: 0 1px 4px #111b26;
+}
+
+
 .university-page .directory-hero h1 {
     max-width: 18ch;
     margin-bottom: 16px;
     font: 900 clamp(34px, 5.5vw, 72px)/1 "Arial Black", Arial, sans-serif;
     letter-spacing: -.055em;
+    overflow-wrap: break-word;
 }
 
 .university-page .directory-hero p {
@@ -52,6 +64,13 @@
 .university-page .directory-hero p:last-child {
     color: var(--home-cream);
     font-weight: 700;
+}
+
+.university-page .train-banner p { color: var(--home-ink); }
+.university-page .train-banner p.directory-intro {
+    max-width: 65ch;
+    font-weight: 400;
+    line-height: 1.6;
 }
 
 .university-page .content h2 {
@@ -91,3 +110,15 @@
 .university-page .search-form input { background: #172a34; color: var(--home-ink); }
 .university-page .search-form button { background: var(--home-cream); color: var(--home-night); }
 .university-page .card a { color: var(--home-cream); }
+
+.study-guide h3 { margin-block: 1em .35em; }
+.study-guide ul { padding-inline-start: 1.4em; }
+.study-guide li { margin-block: .3em; }
+.study-guide p { max-inline-size: 66ch; line-height: 1.6; }
+.study-term { border-block-end: 1px solid currentColor; padding-block: .25rem; }
+.study-term summary { cursor: pointer; padding-block: .7rem; font-weight: 600; }
+.study-term[open] { padding-block-end: 1rem; }
+.study-term li p { margin-block: .2rem .65rem; }
+.career-paths dt { font-weight: 700; margin-block-start: 1rem; }
+.career-paths dd { margin: .2rem 0; max-inline-size: 66ch; line-height: 1.6; }
+.study-guide > a { display: inline-block; margin-block-start: .75em; }

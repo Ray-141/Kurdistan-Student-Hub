@@ -1,0 +1,5165 @@
+[
+  {
+    "note": [
+      "Read landforms from a map and relate slopes, valleys and drainage patterns to erosion or tectonic movement.",
+      "شێوەی زەوی لە نەخشە بخوێنەوە و لێژی و دۆڵ و ڕێڕەوی ئاو بە داڕمان یان جووڵەی توێژەکانی زەوی ببەستەوە."
+    ],
+    "titles": [
+      "S0302-09 Fundamentals of Morphotectonic",
+      "S0302-15 Morphogenetic Geomorphology",
+      "S0302-23 Applied Geomorphology",
+      "Geomorphology & Mapping"
+    ]
+  },
+  {
+    "note": [
+      "Compare layers in a soil profile to explain how parent material, climate and time affect its formation.",
+      "چینەکانی خاک بەراورد بکە بۆ تێگەیشتن لە کاریگەریی ماددەی بنەڕەتی و کەشوهەوا و کات لەسەر دروستبوونی."
+    ],
+    "titles": [
+      "Soil Genesis and Morphology"
+    ]
+  },
+  {
+    "note": [
+      "Compare body segments, legs and mouthparts in diagrams to identify distinguishing features of insects.",
+      "بەشەکانی جەستە و پێ و بەشەکانی دەم لە وێنەدا بەراورد بکە بۆ ناسینەوەی نیشانە جیاکەرەوەکانی مێروو."
+    ],
+    "titles": [
+      "Insect Structure and Morphology"
+    ]
+  },
+  {
+    "note": [
+      "Examine arguments about existence, identity and change, and test them against a counterexample.",
+      "ئارگومێنتەکانی بوون و ناسنامە و گۆڕان بخوێنە و بە دژەنموونەیەک تاقیان بکەرەوە."
+    ],
+    "titles": [
+      "Metaphysics"
+    ]
+  },
+  {
+    "note": [
+      "Write an objective and constraints as linear equations or inequalities and find the best feasible allocation.",
+      "ئامانج و سنوورەکان بە هاوکێشە یان نایەکسانیی هێڵی بنووسە و باشترین دابەشکردنی شیاو بدۆزەوە."
+    ],
+    "titles": [
+      "Linear Programing"
+    ]
+  },
+  {
+    "note": [
+      "Compare limb alignment, load and fit when reviewing how an artificial limb or support assists movement.",
+      "ڕێکبوون و بار و گونجان بەراورد بکە کاتێک کاری ئەندامی دەستکرد یان پاڵپشت لە ئاسانکردنی جووڵە دەخوێنیت."
+    ],
+    "titles": [
+      "Orthopaedic Shoe Adaptations",
+      "Prosthesis and Orthosis"
+    ]
+  },
+  {
+    "note": [
+      "Enter sample transactions into a digital record system and check how the totals change in a generated report.",
+      "مامەڵەی نموونەیی بخەرە سیستەمی تۆماری دیجیتاڵ و بپشکنە کۆی گشتی لە ڕاپۆرتەکەدا چۆن دەگۆڕێت."
+    ],
+    "titles": [
+      "Computer Accounting 1 Application",
+      "Computer Accounting 2 Application",
+      "Computerized Accounting I",
+      "Computerized Accounting/1",
+      "Computerizing Project Management",
+      "Ready Accounting Software",
+      "محاسبة بالكومبيوتر"
+    ]
+  },
+  {
+    "note": [
+      "Follow ingredients, equipment and staff through a processing facility to identify a capacity or quality problem.",
+      "شوێنی کەرەستە و ئامێر و کارمەندان لە کارگەی خۆراک بگرە بۆ ناسینەوەی کێشەی توانا یان کوالێتی."
+    ],
+    "titles": [
+      "Food Plant Engineering",
+      "Food Plant Management"
+    ]
+  },
+  {
+    "note": [
+      "Compare how teams promote events and measure whether a campaign reaches spectators or sponsors.",
+      "شێوازی بانگەشەی تیمەکان بەراورد بکە و بپێوە ئایا هەڵمەتەکە دەگاتە بینەر یان پاڵپشت."
+    ],
+    "titles": [
+      "Sport Marketing and Media"
+    ]
+  },
+  {
+    "note": [
+      "Plan staffing, facilities and scheduling for a sporting event and check whether activities fit the available resources.",
+      "کارمەند و شوێن و کاتی بۆنەی وەرزشی دابڕێژە و گونجانی چالاکییەکان بە سەرچاوە بەردەستەکان بپشکنە."
+    ],
+    "titles": [
+      "Sports Management and Organization"
+    ]
+  },
+  {
+    "note": [
+      "Compare the costs, benefits and incentives that shape resource use, production and conservation decisions.",
+      "تێچوو و سوود و هاندانەکانی کاریگەر لە بڕیاری بەکارهێنانی سەرچاوە و بەرهەمهێنان و پاراستن بەراورد بکە."
+    ],
+    "titles": [
+      "Agricultural Economics (elective)",
+      "Environmental Economics (elective)",
+      "Fish Economy"
+    ]
+  },
+  {
+    "note": [
+      "Examine where contamination can affect a food product and how hygiene and inspection records support prevention.",
+      "بپشکنە پیسبوون لە کوێ کاریگەری لە بەرهەمی خۆراک دەکات و پاکوخاوێنی و تۆماری پشکنین چۆن یارمەتیی پێشگیری دەدەن."
+    ],
+    "titles": [
+      "Food Biosafety and Quality Control",
+      "Food Hygiene",
+      "Food Safety"
+    ]
+  },
+  {
+    "note": [
+      "Classify receipts and obligations for the organisation in question and reconcile its ledger with supporting documents.",
+      "داهات و پابەندییەکانی دامەزراوەکە پۆلێن بکە و تۆماری ژمێریاری بە بەڵگە پشتگیرەکان بەراورد بکە."
+    ],
+    "titles": [
+      "Government Accounting",
+      "Insurance Companies Accounting",
+      "Insurance compaines accounting/ژمێریاری کۆمپانیاکانی دڵنیایی",
+      "Tourism Accounting",
+      "Tourism Accounting-Morning",
+      "Tourism Foundation Administration - Morning-Tourism Accounting"
+    ]
+  },
+  {
+    "note": [
+      "Trace changes in literary forms across periods and compare texts to explain the influence of historical circumstances.",
+      "گۆڕانی شێوازە ئەدەبییەکان بە درێژایی سەردەمەکان بخوێنە و بە بەراوردی دەق کاریگەریی دۆخی مێژوویی ڕوون بکەرەوە."
+    ],
+    "titles": [
+      "History of Ancient Kurdish Literature",
+      "History of Literature",
+      "Introduction to History of Literature"
+    ]
+  },
+  {
+    "note": [
+      "Compare narrator, plot and character across passages to explain how a story shapes the reader’s expectations.",
+      "گێڕەرەوە و ڕووداو و کەسایەتییەکان لە بڕگەکاندا بەراورد بکە بۆ ڕوونکردنەوەی چاوەڕوانیی خوێنەر."
+    ],
+    "titles": [
+      "Chinese Short Story",
+      "Fiction Interpretation",
+      "Flash Fiction",
+      "Modern Novel",
+      "Post Modern Novel",
+      "Story &Novel",
+      "Victorian Novel",
+      "African American Novel",
+      "Introduction to the German Novel",
+      "Novel",
+      "Novel (elective)",
+      "Post Modern Novel (elective)",
+      "Short Story",
+      "Short Story (elective)",
+      "Story and novel",
+      "The Rise of the Novel (elective)"
+    ]
+  },
+  {
+    "note": [
+      "Analyse scenes as actions for performers, examining how dialogue, entrances and conflict move a story forward.",
+      "دیمەنەکان وەک کردار بۆ ئەکتەر لێک بدەرەوە و بپشکنە دیالۆگ و هاتنەژوورەوە و ناکۆکی چۆن چیرۆکەکە دەبەنە پێشەوە."
+    ],
+    "titles": [
+      "Drama Comedy and Tragedy",
+      "Introduction to Literature: Prose, Poetry and Drama",
+      "Modern Drama",
+      "Post Modern Drama",
+      "Screenwriting Fundamentals",
+      "Drama (elective)",
+      "Dramatic & Journalistic Texts",
+      "Introduction to Drama",
+      "Restoration-Drama",
+      "Shakespearian Drama (elective)",
+      "Verse and Prose Drama"
+    ]
+  },
+  {
+    "note": [
+      "Compare versions of orally transmitted stories, songs or sayings and what their differences reveal about an audience.",
+      "وەشانەکانی چیرۆک و گۆرانی یان پەندی زارەکی بەراورد بکە و بزانە جیاوازییەکان چی لەبارەی جەماوەر دەردەخەن."
+    ],
+    "titles": [
+      "Folk Literature",
+      "Folk literature",
+      "Folklore Literature"
+    ]
+  },
+  {
+    "note": [
+      "Place texts from different languages or traditions side by side to compare a theme, form or literary influence.",
+      "دەقی دوو زمان یان نەریت بخەرە تەنیشت یەکتر بۆ بەراوردی بابەت و شێواز یان کاریگەریی ئەدەبی."
+    ],
+    "titles": [
+      "Comparative Literature",
+      "History of Comparative literature",
+      "Applications of Comparative literature",
+      "Comparative Literature (elective)",
+      "Principle of Comparative Literature"
+    ]
+  },
+  {
+    "note": [
+      "Compare how pronunciation or word choice varies by region, social group and situation.",
+      "گۆڕانی بێژەکردن یان هەڵبژاردنی وشە بەپێی ناوچە و گرووپ و بارودۆخ بەراورد بکە."
+    ],
+    "titles": [
+      "Dialectology",
+      "Sociolinguistics",
+      "Sociolinguistics (elective)",
+      "Sociolinguistics’",
+      "Chinese Sociolinguistics (elective)"
+    ]
+  },
+  {
+    "note": [
+      "Study how words enter a language, build families and change meaning, for example when a technical term becomes everyday speech.",
+      "بپشکنە وشە چۆن دەچێتە ناو زمان، خێزان دروست دەکات و مانا دەگۆڕێت، وەک بوونی زاراوەی تەکنیکی بە وشەی ڕۆژانە."
+    ],
+    "titles": [
+      "Introduction to Linguistics: Morphology & Lexicology",
+      "Lexicology",
+      "Lexicology and Terminology"
+    ]
+  },
+  {
+    "note": [
+      "Study nuclei and radioactive change and interpret decay curves or energy measurements.",
+      "ناوک و گۆڕانی تیشکدەر بخوێنە و هێڵکاریی هەڵوەشانەوە یان پێوانەی وزە لێک بدەرەوە."
+    ],
+    "titles": [
+      "Nuclear Physics I",
+      "Nuclear Physics II",
+      "Principles of Nuclear Physics (2023–2024)"
+    ]
+  },
+  {
+    "note": [
+      "Distinguish immune cells, antibodies and immune memory, then use those ideas to interpret a teaching example.",
+      "خانە بەرگرییەکان و دژەتەن و بیرگەی بەرگری جیا بکەرەوە و بەوان نموونەیەکی فێرکاری لێک بدەرەوە."
+    ],
+    "titles": [
+      "Basic Immunology I",
+      "Immunology",
+      "Immunology II",
+      "Immunology Morning",
+      "Clinical Immunology",
+      "Immunology- Morning",
+      "Immunology-Morning",
+      "Medical Laboratory Technology - Morning-Immunology",
+      "veterinary Immunology"
+    ]
+  },
+  {
+    "note": [
+      "Compare the basic features of viruses with those of cells and examine how viral illness is recognised in published case descriptions.",
+      "تایبەتمەندییە بنەڕەتییەکانی ڤایرۆس و خانە بەراورد بکە و ناسینەوەی نەخۆشیی ڤایرۆسی لە نموونە بڵاوکراوەکان بخوێنە."
+    ],
+    "titles": [
+      "General Virology",
+      "Medical Laboratory Technology - Morning-Virology",
+      "Plant Virology",
+      "Veterinary Virology",
+      "Virology",
+      "Virology-Morning",
+      "Viruses Morning"
+    ]
+  },
+  {
+    "note": [
+      "Compare parasite groups, their hosts and the signs used to tell them apart in teaching images.",
+      "گرووپی مشەخۆر و خانەخوێکانیان و ئەو نیشانانە بەراورد بکە کە لە وێنەی فێرکاریدا جیایان دەکەنەوە."
+    ],
+    "titles": [
+      "Helminthology",
+      "Medical Parasitology",
+      "Parasitology",
+      "Clinical Parasitology",
+      "Diagnostic Parasitology"
+    ]
+  },
+  {
+    "note": [
+      "Relate soil composition, water retention and nutrient availability to observations from different plots.",
+      "پێکهاتەی خاک و هەڵگرتنی ئاو و بەردەستیی ماددە خۆراکییەکان بە تێبینیی پارچە زەوی جیاوازەکان ببەستەوە."
+    ],
+    "titles": [
+      "Principles of Soil Science",
+      "Soil Chemistry",
+      "Soil Fertility and Fertilization Management",
+      "Soil Mineralogy",
+      "Soil Physical Chemistry",
+      "Soil Physics",
+      "Soil Science & Fertility"
+    ]
+  },
+  {
+    "note": [
+      "Use sampled tree measurements to estimate the size and distribution of a stand and report the uncertainty.",
+      "بە پێوانەی نموونەی دارەکان قەبارە و دابەشبوونی دارستان بخەمڵێنە و نادڵنیایییەکە بنووسە."
+    ],
+    "titles": [
+      "Forest Inventory",
+      "Forest Mensuration"
+    ]
+  },
+  {
+    "note": [
+      "Compare establishment and growth of tree stands and evaluate how site choice and management affect long-term health.",
+      "دامەزراندن و گەشەی دارەکان بەراورد بکە و کاریگەریی شوێن و بەڕێوەبردن لەسەر تەندروستیی درێژخایەن هەڵبسەنگێنە."
+    ],
+    "titles": [
+      "Forest Nursery",
+      "Forest Plantation",
+      "Silviculture",
+      "Silviculture and Forest Tourism"
+    ]
+  },
+  {
+    "note": [
+      "Translate a three-dimensional form into scaled views and sections that communicate dimensions and connections.",
+      "شێوەیەکی سێ ڕەهەندی بکە بە دید و بڕگەی پێوانەدار بۆ نیشاندانی ڕەهەند و پەیوەندییەکان."
+    ],
+    "titles": [
+      "Architectural Drawing II",
+      "Architectural Drawing II-Morning",
+      "Engineering Drawing",
+      "Engineering Drawing(CAD)",
+      "Mechanical Drawing (AUTOCAD)",
+      "Mechanical Drawing (SOLIDWORKS)",
+      "Mechanical Drawing and 3D Graphics",
+      "Structural Drawing I",
+      "Structural Drawing I-Morning",
+      "Architectural Drawing II -Morning",
+      "Engineering Drawing & Descriptive Geometry - Core",
+      "Engineering Drawing & Descriptive Geometry - Core PR-S020103",
+      "Engineering Drawing - Core",
+      "Engineering Drawing and CAD Applications - Core",
+      "Highway Engineering Drawings",
+      "Mechanical Drawing and 3D Graphics - Core",
+      "Structural Drawing I - Morning"
+    ]
+  },
+  {
+    "note": [
+      "Choose and caption photographs so they convey an event accurately and give readers enough context.",
+      "وێنە هەڵبژێرە و ژێرنووسی بۆ بنووسە تا ڕووداوێک بە وردی بگەیەنێت و دەوروبەر بۆ خوێنەر ڕوون بکاتەوە."
+    ],
+    "titles": [
+      "Photojournalism",
+      "فۆتۆ جۆرناڵیزم/بەیانیان",
+      "Photojournalism and TV camera (elective)"
+    ]
+  },
+  {
+    "note": [
+      "Follow a claim back to documents and interviews, cross-check the evidence and distinguish findings from allegations.",
+      "شوێنی بانگەشەیەک بگرە تا بەڵگەنامە و چاوپێکەوتن، بەڵگەکان بپشکنە و دۆزینەوە لە تۆمەت جیا بکەرەوە."
+    ],
+    "titles": [
+      "Investigative Journalism"
+    ]
+  },
+  {
+    "note": [
+      "Calculate how interest and time affect the value of a payment or loan and compare repayment schedules.",
+      "کاریگەریی سوود و کات لەسەر بەهای پارەدان یان قەرز هەژمار بکە و خشتەکانی دانەوە بەراورد بکە."
+    ],
+    "titles": [
+      "Financial Mathematics",
+      "بیرکارى دارایی - Financial Mathematics Morning"
+    ]
+  },
+  {
+    "note": [
+      "Convert field distances, angles and levels into coordinates and a scaled plan of a site.",
+      "دووری و گۆشە و بەرزیی مەیدانی بگۆڕە بۆ کۆئۆردینات و نەخشەی پێوانەداری شوێن."
+    ],
+    "titles": [
+      "7121 Engineering Surveying Network - Core",
+      "ENGINEERING SURVEY -2",
+      "Engineering Survey I",
+      "Engineering Surveying",
+      "Plane Surveying",
+      "1112 Engineering Surveying - Core",
+      "Engineering Survey-I",
+      "Plane Surveying - Core PR- S020701"
+    ]
+  },
+  {
+    "note": [
+      "Use pressure, velocity and conservation of mass to explain how a fluid moves through a pipe or channel.",
+      "بە پەستان و خێرایی و پاراستنی بارستایی جووڵەی شلە لە بۆڕی یان کەناڵ ڕوون بکەرەوە."
+    ],
+    "titles": [
+      "1117 Fluid Mechanics - Core",
+      "6116 Fluid Mechanics - Core",
+      "8132 Fluid Mechanics I - Core",
+      "8136 Fluid Mechanics II - Elective (elective)",
+      "Fluid Dynamics",
+      "Fluid Mechanic",
+      "Fluid Mechanics",
+      "Fluid Mechanics & Hydrology",
+      "Fluid Mechanics 2",
+      "Fluid Mechanics I",
+      "Fluid Dynamics - Core",
+      "Fluid Mechanics - Core",
+      "Fluid Mechanics-I",
+      "Introduction to Fluid Mechanics"
+    ]
+  },
+  {
+    "note": [
+      "Trace rainfall through runoff, infiltration and streamflow to estimate how a catchment responds to a storm.",
+      "شوێنی باران لە ڕووتەخت و چوونە ناو خاک و ڕووبار بگرە بۆ خەمڵاندنی وەڵامی حەوزە بە زریان."
+    ],
+    "titles": [
+      "6122 Engineering Hydrology - Core",
+      "6147 Engineering Hydrology II - Elective (elective)",
+      "Hydrology",
+      "Watershed Management",
+      "1125 Engineering Hydrology - Core",
+      "Engineering Hydrology"
+    ]
+  },
+  {
+    "note": [
+      "Compare heat, work and stored energy in a system, for example to explain why an engine cannot convert all heat into motion.",
+      "گەرمی و کار و وزەی هەڵگیراو بەراورد بکە بۆ ڕوونکردنەوەی ئەوەی بۆچی ماتۆڕ ناتوانێت هەموو گەرمی بکات بە جووڵە."
+    ],
+    "titles": [
+      "8133 Engineering Thermodynamics I - Core",
+      "8137 Engineering Thermodynamics II - Elective (elective)",
+      "Heat and Thermodynamics",
+      "Thermodynamics",
+      "Thermodynamics I",
+      "Thermodynamics of Materials",
+      "Thermodynamics - Core",
+      "Thermodynamics II",
+      "Thermodynamics-I"
+    ]
+  },
+  {
+    "note": [
+      "Build rules, feedback and player interactions into a playable prototype and observe where players get stuck.",
+      "یاسا و وەڵام و کارلێکی یاریزان بکە بە نموونەیەکی یاری و ببینە یاریزان لە کوێ تووشی بەربەست دەبێت."
+    ],
+    "titles": [
+      "5140 Game Design and Development - Elective (elective)"
+    ]
+  },
+  {
+    "note": [
+      "Allocate direct and indirect costs to products or services and compare how different allocation methods change a unit cost.",
+      "تێچووی ڕاستەوخۆ و ناڕاستەوخۆ بۆ بەرهەم و خزمەتگوزاری دابەش بکە و کاریگەریی شێوازەکان لەسەر تێچووی یەکە بەراورد بکە."
+    ],
+    "titles": [
+      "Advanced Cost Accounting 1",
+      "Advanced Cost Accounting 2",
+      "Basic of Cost Accounting",
+      "Cost Accounting",
+      "Cost accounting"
+    ]
+  },
+  {
+    "note": [
+      "Examine how medicines are prepared, assessed or supplied, connecting their properties with quality requirements.",
+      "چۆنیەتیی ئامادەکردن و هەڵسەنگاندن یان دابینکردنی دەرمان بخوێنە و تایبەتمەندییەکان بە داواکاریی کوالێتی ببەستەوە."
+    ],
+    "titles": [
+      "Industrial Pharmacy I",
+      "Industrial pharmacy I M",
+      "Advanced Topics in Pharmacy",
+      "Pharmacy Calculations",
+      "Pharmacy Practice",
+      "Social and Administrative Pharmacy"
+    ]
+  },
+  {
+    "note": [
+      "Audit a model’s decisions for unequal errors across groups and explain who should review a disputed outcome.",
+      "هەڵەکانی مۆدێلێک لەنێوان گرووپەکان بەراورد بکە و دیاری بکە کێ دەبێت بڕیارێکی مشتومڕهەڵگر بپشکنێت."
+    ],
+    "titles": [
+      "AI Ethics and Responsible AI"
+    ]
+  },
+  {
+    "note": [
+      "Study layered neural networks that learn representations from examples, as in recognising handwritten digits.",
+      "تۆڕە دەمارییە چەندچینەکان بخوێنە کە لە نموونە فێر دەبن، وەک ناسینەوەی ژمارەی دەستنووس."
+    ],
+    "titles": [
+      "Deep Learning"
+    ]
+  },
+  {
+    "note": [
+      "Organise larger programs into reusable components and compare how alternative implementations handle errors and scale.",
+      "بەرنامەی گەورە بە بەشی دووبارەبەکارهاتوو ڕێک بخە و مامەڵەی جێبەجێکردنە جیاوازەکان لەگەڵ هەڵە و گەورەبوون بەراورد بکە."
+    ],
+    "titles": [
+      "5115 Advance Computer Programming",
+      "Advanced Programming",
+      "Advanced Programming / C++",
+      "5115 Advance Computer Programming ECTS- 5"
+    ]
+  },
+  {
+    "note": [
+      "Use vectors and matrices to transform coordinates or represent many features of a dataset at once.",
+      "بە ڤێکتەر و ماتریس کۆئۆردینات بگۆڕە یان چەند تایبەتمەندیی داتا پێکەوە پیشان بدە."
+    ],
+    "titles": [
+      "Linear Algebra",
+      "Linear Algebra I"
+    ]
+  },
+  {
+    "note": [
+      "Represent measurements numerically and work through the equations used to fit or evaluate an AI model.",
+      "پێوانەکان بە ژمارە بنووسە و ئەو هاوکێشانە بخوێنە کە بۆ گونجاندن یان هەڵسەنگاندنی مۆدێلی زیرەکیی دەستکرد بەکاردێن."
+    ],
+    "titles": [
+      "Engineering Mathematics for AI"
+    ]
+  },
+  {
+    "note": [
+      "Follow an instruction through processor, memory and input or output to explain how a program runs.",
+      "شوێنی فەرمانێک لە پرۆسێسەر و بیرگە و هاتنەژوورەوە یان دەرچوون بگرە بۆ ڕوونکردنەوەی کارکردنی بەرنامە."
+    ],
+    "titles": [
+      "Computer Architecture and Organisation",
+      "5107 Computer Architecture - Elective (elective)"
+    ]
+  },
+  {
+    "note": [
+      "Design screens, manage application state and test what happens when a phone rotates or loses its connection.",
+      "شاشەکان دابڕێژە، دۆخی بەرنامە ڕێک بخە و کاتی سووڕاندنەوەی مۆبایل یان پچڕانی پەیوەندی تاقی بکەرەوە."
+    ],
+    "titles": [
+      "Mobile App Development",
+      "5126 Mobile Application - Elective (elective)"
+    ]
+  },
+  {
+    "note": [
+      "Study how keys and mathematical transformations protect the confidentiality and integrity of stored or transmitted information.",
+      "بپشکنە کلیل و گۆڕانکاریی بیرکاری چۆن نهێنی و دروستیی زانیاریی هەڵگیراو یان نێردراو دەپارێزن."
+    ],
+    "titles": [
+      "Cryptography"
+    ]
+  },
+  {
+    "note": [
+      "Trace how radio waves are transmitted, received or reflected and how distance affects a received signal.",
+      "شوێنی ناردن و وەرگرتن یان ڕەنگدانەوەی شەپۆلی ڕادیۆ بگرە و کاریگەریی دووری لەسەر سیگناڵ بپشکنە."
+    ],
+    "titles": [
+      "Antenna & wave Propagation",
+      "Radar System",
+      "Wireless Communication"
+    ]
+  },
+  {
+    "note": [
+      "Study computing inside a device where the result must arrive before a deadline, such as a temperature controller.",
+      "کۆمپیوتەری ناو ئامێرێک بخوێنە کە دەبێت ئەنجام پێش کاتێکی دیاریکراو بگات، وەک کۆنترۆڵکەری پلەی گەرمی."
+    ],
+    "titles": [
+      "Embedded and Real Time Systems"
+    ]
+  },
+  {
+    "note": [
+      "Follow a physical measurement as a sensor converts it into an electrical signal that a controller can read.",
+      "شوێنی پێوانەیەکی فیزیایی بگرە کاتێک هەستەوەر دەیگۆڕێت بۆ سیگناڵێکی کارەبایی کە کۆنترۆڵکەر دەیخوێنێتەوە."
+    ],
+    "titles": [
+      "Measurements & Transducer",
+      "Sensors ,Transducers& Interfacing"
+    ]
+  },
+  {
+    "note": [
+      "Relate power, control signals and vehicle loads to the motion of a motor or vehicle component.",
+      "وزە و سیگناڵی کۆنترۆڵ و باری ئۆتۆمبێل بە جووڵەی ماتۆڕ یان پارچەکانی ئۆتۆمبێلەوە ببەستە."
+    ],
+    "titles": [
+      "AC Motor Drives",
+      "Automotive Computer Control II",
+      "DC Motor Drives",
+      "Internal Combustion Engines",
+      "Theory of Vehicles I",
+      "Theory of Vehicles II",
+      "Vehicle Technology",
+      "Automotive Computer Control I"
+    ]
+  },
+  {
+    "note": [
+      "Choose component dimensions and materials from expected motion, loads and limits on space.",
+      "ڕەهەند و کەرەستەی پارچە لەسەر بنەمای جووڵە و باری چاوەڕوانکراو و بۆشایی بەردەست هەڵبژێرە."
+    ],
+    "titles": [
+      "Mechanical Design I",
+      "Mechanical Design II"
+    ]
+  },
+  {
+    "note": [
+      "Study how concrete and reinforcing steel share loads and why the position of the reinforcement matters.",
+      "بپشکنە کۆنکرێت و ئاسن چۆن بار دابەش دەکەن و بۆچی شوێنی ئاسنەکە گرنگە."
+    ],
+    "titles": [
+      "1121 Reinforced Concrete - Core",
+      "1135 Design of Reinforced Concrete Structures - Core",
+      "RIENFORCED CONCRETE DESIGN-II",
+      "Reinforced Concrete Fundamentals -2",
+      "Structural Concrete Design",
+      "1140 Design of Reinforced Concrete Bridges - Elective (elective)",
+      "Reinforced Concrete Fundamentals -1",
+      "Reinforced Concrete Structures"
+    ]
+  },
+  {
+    "note": [
+      "Compare route layout, gradients and capacity to explain how infrastructure serves trains, aircraft or road traffic.",
+      "ڕێڕەو و لێژی و توانا بەراورد بکە بۆ ڕوونکردنەوەی خزمەتی ژێرخان بە شەمەندەفەر و فڕۆکە یان هاتوچۆ."
+    ],
+    "titles": [
+      "AIRPORT &RAILWAY ENG.",
+      "Transportation Engineering"
+    ]
+  },
+  {
+    "note": [
+      "Examine the stages of organising an election and how procedures support accessible voting and transparent counts.",
+      "قۆناغەکانی ڕێکخستنی هەڵبژاردن و شێوازەکانی ئاسانکردنی دەنگدان و ژماردنی ڕوون بپشکنە."
+    ],
+    "titles": [
+      "Electoral Management"
+    ]
+  },
+  {
+    "note": [
+      "Compare milestones across stages of life and use age and context when interpreting a developmental observation.",
+      "نیشانەکانی گەشە لە قۆناغەکانی ژیان بەراورد بکە و لە لێکدانەوەی تێبینییەکدا تەمەن و دەوروبەر لەبەرچاو بگرە."
+    ],
+    "titles": [
+      "Growth and development",
+      "Human Growth and Development",
+      "Nursing - Morning-Human growth and development"
+    ]
+  },
+  {
+    "note": [
+      "Study pregnancy and reproductive health through supervised cases, identifying the observations that need clinical review.",
+      "دووگیانی و تەندروستیی زاوزێ بە نموونەی ژێر سەرپەرشتی بخوێنە و تێبینییە پێویستەکان بۆ هەڵسەنگاندنی پزیشکی دیاری بکە."
+    ],
+    "titles": [
+      "Gynecology",
+      "Obstetric complications and emergencies",
+      "Obstetrics I",
+      "Obstetrics2",
+      "Veterinary Obstetrics",
+      "Obstetrics1"
+    ]
+  },
+  {
+    "note": [
+      "Read a balance sheet and income statement together to distinguish profit from cash available to pay bills.",
+      "لیستی داهات و هاوسەنگی پێکەوە بخوێنەوە بۆ جیاکردنەوەی قازانج لە پارەی بەردەست بۆ دانەوەی قەرز."
+    ],
+    "titles": [
+      "Financial Statement Analysis",
+      "Financial statement analyzing"
+    ]
+  },
+  {
+    "note": [
+      "Track output, employment and prices across an economy and interpret changes in national indicators.",
+      "بەرهەم و دامەزراندن و نرخەکان لە ئابووریدا بەدواداچوون بکە و گۆڕانی پێوەرە نیشتمانییەکان لێک بدەرەوە."
+    ],
+    "titles": [
+      "Account of national incomes",
+      "Macroeconomic Principles"
+    ]
+  },
+  {
+    "note": [
+      "Study how households and firms decide what to buy or produce as prices and costs change.",
+      "بپشکنە خێزان و کۆمپانیا بە گۆڕانی نرخ و تێچوو چۆن بڕیاری کڕین یان بەرهەمهێنان دەدەن."
+    ],
+    "titles": [
+      "Microeconomic Principles"
+    ]
+  },
+  {
+    "note": [
+      "Follow deposits, lending and liquidity to see how a bank meets withdrawals while funding borrowers.",
+      "شوێنی سپاردە و قەرز و پارەی بەردەست بگرە بۆ زانینی چۆنیەتیی دابینکردنی خواستی کڕیار و قەرزخواز."
+    ],
+    "titles": [
+      "Bank Management",
+      "Bank Operation Management",
+      "Banking management"
+    ]
+  },
+  {
+    "note": [
+      "Use surveys or observations to find out what customers need and test whether a proposed offer fits.",
+      "بە ڕاپرسی یان تێبینی پێویستیی کڕیار بدۆزەوە و گونجانی پێشنیارێک تاقی بکەرەوە."
+    ],
+    "titles": [
+      "Marketing Research",
+      "Strategic Market Research Morning"
+    ]
+  },
+  {
+    "note": [
+      "Compare online channels using measures such as visits, sign-ups and cost per response.",
+      "کەناڵەکانی ئینتەرنێت بە پێوەری سەردان و ناونووسین و تێچووی هەر وەڵامێک بەراورد بکە."
+    ],
+    "titles": [
+      "Digital Marketing",
+      "E-Marketing",
+      "Digital Marketing (Marketing elective)"
+    ]
+  },
+  {
+    "note": [
+      "Examine how attention, pressure and motivation affect performance in practice and competition.",
+      "بپشکنە سەرنج و فشار و هاندان چۆن کاریگەری لەسەر ئاستی یاریزان لە ڕاهێنان و پێشبڕکێدا دەکەن."
+    ],
+    "titles": [
+      "Sport Psychology",
+      "Sports Psychology"
+    ]
+  },
+  {
+    "note": [
+      "Compare the body’s responses to different levels of exercise using measures such as breathing or recovery time.",
+      "وەڵامی جەستە بە ئاستی جیاوازی ڕاهێنان بە پێوەری وەک هەناسە و کاتی گەڕانەوە بەراورد بکە."
+    ],
+    "titles": [
+      "Physical Fitness",
+      "Sport Physiology"
+    ]
+  },
+  {
+    "note": [
+      "Compare edible fats by composition, texture and stability and relate those properties to food processing.",
+      "چەورییە خواردنییەکان بە پێکهاتە و دەستپێوە و جێگیری بەراورد بکە و بە پرۆسەکردنی خۆراکەوە بیانبەستە."
+    ],
+    "titles": [
+      "Fats and Oils Technology"
+    ]
+  },
+  {
+    "note": [
+      "Study how digital collections are indexed, searched and made accessible to readers.",
+      "بپشکنە کۆمەڵە دیجیتاڵییەکان چۆن پێڕست دەکرێن و بە گەڕان دەدۆزرێنەوە و دەگەنە خوێنەر."
+    ],
+    "titles": [
+      "Electronic Library"
+    ]
+  },
+  {
+    "note": [
+      "Identify the sound patterns of a language and how a change in sound distinguishes words or marks a grammatical contrast.",
+      "نەخشە دەنگییەکانی زمان بناسەوە و بپشکنە گۆڕانی دەنگ چۆن وشە یان جیاوازیی ڕێزمانی دیاری دەکات."
+    ],
+    "titles": [
+      "English Phonology",
+      "Introduction to Linguistics: Phonetics & Phonology",
+      "Phonology",
+      "Modren Phonology Methods",
+      "Modren Phonology Methods (elective)",
+      "Persian Phonology",
+      "Phonology [ Phonology (elective)"
+    ]
+  },
+  {
+    "note": [
+      "Break a word into roots and affixes and compare how different forms express tense, number or meaning.",
+      "وشە دابەش بکە بۆ ڕەگ و گیرەک و بەراورد بکە چۆن شێوەکان کات و ژمارە یان مانا دەردەبڕن."
+    ],
+    "titles": [
+      "Advanced Morphology",
+      "English Morphology",
+      "Introduction to Morphology",
+      "Morphological Units",
+      "Morphology",
+      "Principles of Morphology",
+      "Variety of Morphology",
+      "Coursebook on Morphological Units",
+      "Morphology (Conjugation and Type of Verb)",
+      "Principles of morphology"
+    ]
+  },
+  {
+    "note": [
+      "Build an interpretation of a text and support it with the narrator’s choices, recurring images or specific lines.",
+      "لێکدانەوەی دەقێک دابڕێژە و بە بڕیارەکانی گێڕەرەوە و وێنەی دووبارە و دێڕی دیاریکراو پشتگیری بکە."
+    ],
+    "titles": [
+      "Classical Literary Criticism",
+      "Classical Literary Criticism (elective)",
+      "Introduction to Literary Criticism",
+      "Kurdish Literary Criticism",
+      "Literary Criticism",
+      "Literary text",
+      "Literary texts",
+      "Modern Literary Criticism",
+      "Modern literary Criticism",
+      "Translation of Literary Text (elective)",
+      "literary criticism",
+      "Analysis of Literary Texts",
+      "Classical Literary Criticism (Evolution and Related Topic)",
+      "Literary Text Analysis",
+      "Literary Text Analysis (elective)"
+    ]
+  },
+  {
+    "note": [
+      "Compare readings of a Quranic passage using its wording, context and recognised commentary.",
+      "لێکدانەوەکانی بڕگەیەکی قورئان بە وشە و دەوروبەر و تەفسیری ناسراو بەراورد بکە."
+    ],
+    "titles": [
+      "Quranic interpretation"
+    ]
+  },
+  {
+    "note": [
+      "Follow a digital payment from initiation to confirmation and examine authentication, records and settlement.",
+      "شوێنی پارەدانی دیجیتاڵ لە دەستپێک تا پشتڕاستکردنەوە بگرە و ناساندن و تۆمار و یەکلاکردنەوە بپشکنە."
+    ],
+    "titles": [
+      "Electronic Banking"
+    ]
+  },
+  {
+    "note": [
+      "Model how light travels, bends or forms an image, for example when it passes through a lens.",
+      "ڕێڕەو و چەمانەوەی ڕووناکی و دروستبوونی وێنە مۆدێل بکە، وەک کاتێک بە عدەسەیەکدا تێدەپەڕێت."
+    ],
+    "titles": [
+      "Geometrical Optics",
+      "Medical Optics (2023–2024)",
+      "Wave Optics"
+    ]
+  },
+  {
+    "note": [
+      "Study the molecules and reactions that let cells obtain energy, build structures and regulate their activity.",
+      "ئەو مۆلیکول و کارلێکانە بخوێنە کە ڕێگە بە خانە دەدەن وزە وەربگرێت و پێکهاتە دروست بکات و چالاکی ڕێک بخات."
+    ],
+    "titles": [
+      "Biochemistry",
+      "Biochemistry I",
+      "Biochemistry II",
+      "Basic Biochemistry",
+      "Clinical biochemistry"
+    ]
+  },
+  {
+    "note": [
+      "Identify plant parts or groups from visible structures and link differences to growth and reproduction.",
+      "بە پێکهاتە دیارەکان بەش یان گرووپی ڕووەک بناسەوە و جیاوازییەکان بە گەشە و زاوزێوە ببەستە."
+    ],
+    "titles": [
+      "Botany I",
+      "Botany II",
+      "Ethnobotany",
+      "General Botany",
+      "Plant Anatomy",
+      "Plant Taxonomy",
+      "Botany and plant physiology"
+    ]
+  },
+  {
+    "note": [
+      "Compare fish anatomy and identifying features to classify species and relate their form to habitat.",
+      "پێکهاتە و نیشانە ناسێنەرەکانی ماسی بەراورد بکە بۆ پۆلێنکردن و بەستنەوەی شێوە بە ژینگە."
+    ],
+    "titles": [
+      "Fish Taxonomy",
+      "Principles of Ichthyology"
+    ]
+  },
+  {
+    "note": [
+      "Interpret teaching examples of measurements in blood or other body fluids and examine how sample quality affects results.",
+      "نموونەی فێرکاریی پێوانەکانی خوێن یان شلەکانی تر لێک بدەرەوە و کاریگەریی کوالێتیی نموونە بپشکنە."
+    ],
+    "titles": [
+      "Clinical Chemistry 1",
+      "Clinical Chemistry I",
+      "Clinical Chemistry I Mor",
+      "Clinical Chemistry II",
+      "Clinical chemistry1 - Morning",
+      "Clinical Chemistry 1-Morning",
+      "Medical Laboratory Technology - Morning-Clinical chemistry 1"
+    ]
+  },
+  {
+    "note": [
+      "Use supervised case discussions to connect anatomical findings, patient needs and the reasoning behind surgical care.",
+      "لە گفتوگۆی ژێر سەرپەرشتی پەیوەندیی دۆزینەوە جەستەییەکان و پێویستیی نەخۆش و هۆکاری چاودێریی نەشتەرگەری بخوێنە."
+    ],
+    "titles": [
+      "Large animal surgery",
+      "Medical-Surgical Physiotherapy",
+      "Physiotherapy for Surgical condition",
+      "Small animal surgery",
+      "Surgery",
+      "Surgical internal medicine",
+      "Veterinary Orthopedic Surgery and Diagnostic Image",
+      "General Veterinary Surgery",
+      "Medicine & Surgery",
+      "Oral Surgery"
+    ]
+  },
+  {
+    "note": [
+      "Identify likely pollutant sources from site records and compare their potential effects on nearby water or soil.",
+      "لە تۆماری شوێنەکە سەرچاوە ئەگەرییەکانی پیسبوون بناسەوە و کاریگەرییان لەسەر ئاو یان خاک بەراورد بکە."
+    ],
+    "titles": [
+      "Petroleum Wastewater",
+      "Soil & Water Pollution",
+      "Soil Pollution",
+      "Water Pollution",
+      "Petroleum / Chemical Analysis - Morning-Petroleum Wastewater"
+    ]
+  },
+  {
+    "note": [
+      "Use reservoir pressure and production data to model how underground fluids move and how output changes over time.",
+      "بە داتای پەستان و بەرهەمهێنان جووڵەی شلەی ژێرزەوی و گۆڕانی بەرهەم لەگەڵ کات مۆدێل بکە."
+    ],
+    "titles": [
+      "Reservoir engineering"
+    ]
+  },
+  {
+    "note": [
+      "Identify competing duties in a case and explain a decision in terms of its effect on the people involved.",
+      "ئەرکە ناکۆکەکان لە نموونەیەکدا بناسەوە و بڕیارەکە بە کاریگەریی لەسەر کەسانی پەیوەندیدار ڕوون بکەرەوە."
+    ],
+    "titles": [
+      "BUSINESS ETHICS Morning",
+      "Business Ethics",
+      "Business Ethics and Sustainability (HRM elective)",
+      "Classical Ethics",
+      "Construction Safety and Engineering Ethics",
+      "Ethics",
+      "Ethics & Media Law",
+      "Ethics in patient care",
+      "Marketing Ethics",
+      "Media Law & Ethics",
+      "Modern Ethics",
+      "Professional Ethics",
+      "Professional ethics",
+      "ئیتیكی رۆژنامەوانیی/بەیانیان",
+      "رەوشت",
+      "Ethics and professionalism in physiotherapy",
+      "Ethics in Finance (elective)",
+      "Law and Ethics in Social Work",
+      "Medical Ethics SM2",
+      "Work ethics"
+    ]
+  },
+  {
+    "note": [
+      "Objects keep related data and behaviour together. A Book object can record who borrowed it and handle its return.",
+      "ئۆبجێکت داتا و کردارە پەیوەندیدارەکان کۆ دەکاتەوە. ئۆبجێکتی کتێب دەتوانێت ناوی خوازەر تۆمار بکات و کتێبەکە بگەڕێنێتەوە."
+    ],
+    "titles": [
+      "5106 Introduction to OOP",
+      "5112 Object-Oriented Programming - Elective prerequisite (elective)",
+      "Conflict and cooperation",
+      "Information Technology - Morning-Object Oriented Programming",
+      "Introduction to Problem Solving and Object Oriented Programming",
+      "5106 Introduction to OOP ECTS- 5",
+      "Object Oriented Programming-Morning"
+    ]
+  },
+  {
+    "note": [
+      "Learn how tables, keys and queries connect records, for example a loan to a library member.",
+      "خشتە و کلیل و پرسیار بۆ بەستنەوەی تۆمارەکان بەکاربهێنە، بۆ نموونە بەستنەوەی خواستنی کتێب بە ئەندامێک."
+    ],
+    "titles": [
+      "5113 Database Design - Core prerequisite",
+      "Database -M",
+      "Database Concepts",
+      "Database Design",
+      "Database Management System",
+      "Database Management System -Morning",
+      "Database Management Systems",
+      "Database systems",
+      "Database-Morning",
+      "5110 Database Principles - Core",
+      "5142 Advanced Database - Elective (elective)",
+      "Database Management System-Morning",
+      "Databases & Network",
+      "Information Technology - Morning-Database Concepts",
+      "S0302-20/21 Spatial Databases / Spatial Phenomena (elective)"
+    ]
+  },
+  {
+    "note": [
+      "Build and organise pages, links and forms so a visitor can find information or complete a task online.",
+      "پەڕە و بەستەر و فۆڕم ڕێک بخە تا سەردانکەر بتوانێت زانیاری بدۆزێتەوە یان کارێک بە ئینتەرنێت تەواو بکات."
+    ],
+    "titles": [
+      "5116 Web Design - Core",
+      "5131 Web Application - Elective (elective)",
+      "Information Technology - Morning-Web Programming",
+      "Web Design",
+      "Web Development-Morning",
+      "Web technologies",
+      "Websites Management",
+      "ادارة المواقع الالكترونية _ Websites Management",
+      "5127 Web Programming - Elective (elective)",
+      "AI Web Systems and MLOps",
+      "Web Designs",
+      "Web Programming -Morning"
+    ]
+  },
+  {
+    "note": [
+      "Trace how devices address and forward data so a message reaches the right computer.",
+      "بەدوای ناونیشان و گواستنەوەی داتادا بڕۆ بۆ ئەوەی پەیام بگاتە کۆمپیوتەری دروست."
+    ],
+    "titles": [
+      "5151 Network Switching and Routing II - Elective (elective)",
+      "Computer Network 2",
+      "Computer Network II -Morning",
+      "Computer Networks II",
+      "Computer Networks and Security",
+      "Computer Networks ll",
+      "Computer networks",
+      "Network Switching and Routing",
+      "Principle of Computer Networks",
+      "5150 Network Switching and Routing - Elective (elective)",
+      "Computer Networks",
+      "Computer Networks I",
+      "Computer Networks1",
+      "Information Technology - Morning-Computer Networks2"
+    ]
+  },
+  {
+    "note": [
+      "Split work across connected computers and consider what happens when one service stops responding.",
+      "کار لەنێوان کۆمپیوتەرە پەیوەستەکان دابەش بکە و بزانە کاتێک خزمەتگوزارییەک دەوەستێت چی ڕوو دەدات."
+    ],
+    "titles": [
+      "DevOps & Cloud Computing",
+      "Distributed Systems and Cloud Computing",
+      "Grid and Cloud Computing"
+    ]
+  },
+  {
+    "note": [
+      "Study how a computer allocates memory, files and processor time to programs and users.",
+      "بزانە کۆمپیوتەر چۆن بیرگە و فایل و کاتی پرۆسێسەر بۆ بەرنامە و بەکارهێنەر دابەش دەکات."
+    ],
+    "titles": [
+      "Operating System",
+      "Operating Systems",
+      "5146 Operating Systems - Elective (elective)",
+      "System Administration"
+    ]
+  },
+  {
+    "note": [
+      "Study how a system makes decisions from inputs. Compare its answers on new examples with the answers you expect.",
+      "بزانە سیستەم چۆن بە داتای هاتوو بڕیار دەدات. وەڵامەکانی بۆ نموونەی نوێ بە ئەنجامی چاوەڕوانکراو بەراورد بکە."
+    ],
+    "titles": [
+      "5121 Artificial Intelligence - Core",
+      "Applied machine learning",
+      "Artificial Intelligence",
+      "Artificial Intelligence (AI)",
+      "Artificial Intelligence (AI) - Base",
+      "Artificial Intelligence (AI) in Business",
+      "Artificial Intelligence (elective)",
+      "Intelligent and embedded systems",
+      "Introduction to Artificial Intelligence",
+      "Introduction to Artificial Intelligence - Base",
+      "5159 Introduction to Machine Learning - Elective (elective)",
+      "Applications of Artificial Intelligence in Arabic (elective)",
+      "Artificial Intelligence / AI",
+      "Artificial intelligence",
+      "Media & Artificial Intelligence"
+    ]
+  },
+  {
+    "note": [
+      "Connect software to sensors and devices, for example to display a room’s temperature over time.",
+      "نەرمەکاڵا بە هەستەوەر و ئامێرەکانەوە ببەستە بۆ نموونە بۆ نیشاندانی گۆڕانی پلەی گەرمیی ژوورێک."
+    ],
+    "titles": [
+      "5122 Embedded Software Systems - Core",
+      "Information Technology - Morning-internet of things",
+      "Internet of Things Fundamentals",
+      "Internet of Things Fundamentals-Morning"
+    ]
+  },
+  {
+    "note": [
+      "Examine how access controls, careful data handling and updates protect users and their information.",
+      "بپشکنە چۆن کۆنترۆڵی دەسەڵات و پاراستنی داتا و نوێکردنەوە زانیاریی بەکارهێنەر دەپارێزن."
+    ],
+    "titles": [
+      "Cyber Security",
+      "Data and Cyber Security",
+      "Secure Software Development",
+      "AI and Cyber Security Law"
+    ]
+  },
+  {
+    "note": [
+      "Use simple logical operations to trace how a computer represents information and performs calculations.",
+      "بە کردارە لۆژیکییە سادەکان شوێنی نوێنەرایەتیی داتا و هەژمارکردن لە کۆمپیوتەردا بکەوە."
+    ],
+    "titles": [
+      "Computer Fundamentals & Digital Logic",
+      "Computer Fundamentals and Digital Logic",
+      "Digital Logic Design",
+      "Logic Gates"
+    ]
+  },
+  {
+    "note": [
+      "Break a feature into instructions, implement it and test that it behaves correctly with different inputs.",
+      "تایبەتمەندییەک بکە بە چەند فەرمانێک، جێبەجێی بکە و بە داتای جیاواز تاقی بکەرەوە."
+    ],
+    "titles": [
+      "5109 Software Engineering Principles - Core",
+      "5114 Software Design and Modeling - Core",
+      "5117 Software Maintenance and Quality Assurance - Core",
+      "5118 Software Maintenance and Quality Assurance - Core",
+      "7112 Programming Language C++ - Elective (elective)",
+      "Advanced Programing / C++",
+      "Computer programming",
+      "Fundamental of Programming II",
+      "Microcontroller Programming",
+      "Program Design",
+      "Programming Fundamentals I",
+      "Software Design and Modeling",
+      "Software Engineering Principles",
+      "5125 Mobile Programming - Elective (elective)",
+      "6114 Computer Programming - Core",
+      "8157 Engineering Programming II - Elective (elective)",
+      "Advanced Programing / C++ -Morning",
+      "Electrical Network Programming",
+      "Fundamental of Programming",
+      "Fundamental of Programming - Core",
+      "Principle of Programming",
+      "Programming Algorithms - Core",
+      "Programming Principles - Core prerequisite",
+      "Software Design and Architecture",
+      "Software Engineering Foundation - Core",
+      "Software Engineering Project I (Planning & Design)",
+      "Software Engineering Project II (Implementation & Delivery)",
+      "Software Engineering and Analysis",
+      "Visual Programming"
+    ]
+  },
+  {
+    "note": [
+      "Practise everyday digital tasks such as organising files and using a spreadsheet to calculate totals.",
+      "کاری ڕۆژانەی دیجیتاڵ ڕابێنە، وەک ڕێکخستنی فایل و کۆکردنەوەی ژمارەکان لە خشتەی ئەلیکترۆنی."
+    ],
+    "titles": [
+      "Advanced Computer-M",
+      "Computer",
+      "Computer Advanced",
+      "Computer Advanced - MORNING",
+      "Computer Advanced-Morning",
+      "Computer Application",
+      "Computer Application (Elective)",
+      "Computer Application-AUTOCAD",
+      "Computer Application-Matlab",
+      "Computer Applications Techniques (ETAB ,Safe, &MS.Project)",
+      "Computer Applications-AUTOCAD",
+      "Computer Essential 1",
+      "Computer Essential/1",
+      "Computer Essentials",
+      "Computer Essentials-Morning",
+      "Computer Skill",
+      "Computer Skills",
+      "Computer Skills - Base",
+      "Computer Skills - First Year - First Semster",
+      "Computer application-Excel",
+      "Computer essentials",
+      "Computer skills",
+      "Computer skills (excel)",
+      "Computer-Skills",
+      "Computer-Skills-Course-Book-Society_2026-2027",
+      "ICDL-2",
+      "computer",
+      "بنةماكانى كومبيوتةر",
+      "1152 Computer Application - Elective (elective)",
+      "4109 Computer Application (3D Max) - Elective (elective)",
+      "6132 Computer Applications in Water Resource Engineering - Elective (elective)",
+      "6168 Computer Applications in Structural Engineering - Elective (elective)",
+      "Business Administration - Morning-كۆمپیوته‌ر/Computer Advanced",
+      "COMPUTER ESSENTIALS - DENTAL TECHNOLOGY",
+      "Computer Application (CAD)",
+      "Computer Application I (AutoCAD) - Core",
+      "Computer Application in Soil and Water",
+      "Computer Application2",
+      "Computer Application3",
+      "Computer Applications",
+      "Computer Essential",
+      "Computer Essentials (Technical Medical Radiology)",
+      "Computer Skills ECTS- 3",
+      "Computer application",
+      "Computer essential",
+      "Computer-Skills-3-ECTS-Base-3"
+    ]
+  },
+  {
+    "note": [
+      "Clean a table of records, look for patterns and use a chart to explain what the numbers show.",
+      "خشتەی تۆمارەکان پاک بکەرەوە، نەخش لە ژمارەکان بدۆزەوە و بە هێڵکاری ڕوونیان بکەرەوە."
+    ],
+    "titles": [
+      "Business Intelligence",
+      "Data Processing",
+      "Data Science and Visualization",
+      "Data science",
+      "7123 Data Processing - Elective (elective)"
+    ]
+  },
+  {
+    "note": [
+      "Represent words as data so a computer can classify a message or search a collection of documents.",
+      "وشەکان بکە بە داتا تا کۆمپیوتەر بتوانێت پەیام پۆلێن بکات یان لە بەڵگەنامەکاندا بگەڕێت."
+    ],
+    "titles": [
+      "Natural Language Processing"
+    ]
+  },
+  {
+    "note": [
+      "Use sample data to estimate patterns or test a claim. Check how uncertainty affects the conclusion.",
+      "بە نموونەی داتا نەخش بدۆزەوە یان گریمانەیەک بپشکنە. کاریگەریی نادڵنیایی لەسەر ئەنجامەکە دیاری بکە."
+    ],
+    "titles": [
+      "Applied Regression Analysis",
+      "Applied Statistics",
+      "Biostatistics and research methodology",
+      "Descriptive Social Statistics",
+      "Econometrics",
+      "Econometrics Economic problem",
+      "Economic application SPSS2",
+      "Economic for Statistics",
+      "Educational Statistics",
+      "Inferential Social Statistics",
+      "Management Statistics",
+      "Mathematical Statistics",
+      "Multivariate",
+      "Multivariate with SPSS",
+      "Principle of Statistics",
+      "Principles of Statistics",
+      "Psychological Statistics",
+      "Quantitative Methods in Business",
+      "Quantitative and Qualitative Research",
+      "Quantitative methods",
+      "Quantity Methods",
+      "Regression Analysis",
+      "Research Skills II: Qualitative and Quantitative Methods",
+      "S0302-16 Statistical Geography",
+      "SPSS",
+      "Sampling techniques",
+      "Statistical Inference",
+      "Statistical Methods",
+      "Statistical survey",
+      "Statistics",
+      "Statistics Principles",
+      "Testing Hypothesis",
+      "5160 Statistical Models and Methods - Elective (elective)",
+      "Applied Biostatistics",
+      "Applied Statistics (elective)",
+      "Biostatistics in medical field",
+      "ENGINEERING STATISTICS",
+      "Economic application SPSS1",
+      "Engineering Statistics",
+      "Engineering Statistics - Core",
+      "Financial Econometrics",
+      "Marketing Statistics",
+      "Processing Econometrics Problems",
+      "Quantitative Methods (elective)",
+      "S0302-25 Quantitative & Qualitative Data Analysis",
+      "Spss Program",
+      "Statistics and Political Polling"
+    ]
+  },
+  {
+    "note": [
+      "Describe possible outcomes and their likelihood, such as how often a queue exceeds a given length.",
+      "ئەنجامە ئەگەرییەکان و ئەگەری ڕوودانیان دیاری بکە، وەک ئەگەری درێژبوونەوەی ڕیزێک."
+    ],
+    "titles": [
+      "Introduction to Probability",
+      "Probability Distributions",
+      "Probability Theory",
+      "5156 Probability Models and Methods - Elective (elective)",
+      "Probability models"
+    ]
+  },
+  {
+    "note": [
+      "Use rates of change to model how a quantity grows or falls, for example how tank level changes over time.",
+      "بە ڕێژەی گۆڕان زیاد و کەمبوونی بڕێک مۆدێل بکە، وەک گۆڕانی ئاستی ئاوی تانک."
+    ],
+    "titles": [
+      "Calculus",
+      "Calculus 2",
+      "Calculus I",
+      "Calculus II",
+      "Calculus ll",
+      "Mathematics(Calculus1)",
+      "Ordinary Differential Equations I",
+      "Differential Equations"
+    ]
+  },
+  {
+    "note": [
+      "Represent linked quantities with vectors and matrices and solve related equations together.",
+      "بڕە پەیوەندیدارەکان بە ڤێکتەر و ماتریس بنووسە و هاوکێشە پەیوەندیدارەکان پێکەوە چارەسەر بکە."
+    ],
+    "titles": [
+      "1155 Matrix and Finite Element Analysis of Structures - Elective (elective)",
+      "Finite Element Methods -ANSYS"
+    ]
+  },
+  {
+    "note": [
+      "Express a problem in numbers or equations, solve for an unknown and check whether the result makes sense.",
+      "کێشەیەک بە ژمارە یان هاوکێشە بنووسە، نەزانراوەکە بدۆزەوە و گونجاوی ئەنجامەکە بپشکنە."
+    ],
+    "titles": [
+      "0109 Mathematics III - Core",
+      "108 Mathematics II - Core PR-107",
+      "109 Mathematics III - Core",
+      "109 Mathematics III - Core PR-108",
+      "111 Engineering Analysis - Core",
+      "Advanced Mathematics",
+      "Advanced mathematics",
+      "ENGINEERING ANALYSIS & NUMERICAL Methods",
+      "Engineering Analysis",
+      "Engineering Mathematics",
+      "Engineering Mathematics II",
+      "General Mathematics 1",
+      "General Mathematics 2",
+      "Math IV",
+      "Mathematic l",
+      "Mathematical Economics (elective)",
+      "Mathematical Logic",
+      "Mathematics",
+      "Mathematics I",
+      "Mathematics II",
+      "Mathematics III",
+      "Mathematics for Economics",
+      "Mathematics for Economists",
+      "Mathematics-I",
+      "Mathmatics",
+      "Principle of Mathematics",
+      "Principles of Mathmatics",
+      "Pure and applied mathematics",
+      "0111 Engineering Analysis - Core",
+      "110 Engineering Mathematics-IV (Math IV) - Core",
+      "110 Mathematics IIII - Core",
+      "110 Mathematics IV - Core",
+      "7132 Engineering Analysis - Core",
+      "7136 Advanced Mathematics - Elective (elective)",
+      "Applied Engineering Analysis - Core",
+      "Applied Mathematics",
+      "Discrete Mathematics - Core",
+      "Engineering Mathematics I",
+      "Financial mathematic",
+      "Math IV - Core",
+      "Mathematical Analysis",
+      "Mathematics - Core",
+      "Mathematics -1",
+      "Mathematics -2",
+      "Mathematics I - Core",
+      "Mathematics II - Core",
+      "Mathematics II - Core PR- S020702",
+      "Mathematics II - Core PR-S020101",
+      "Mathematics II - Core PR-S020801"
+    ]
+  },
+  {
+    "note": [
+      "Choose a question, select evidence and plan a comparison that can answer it fairly.",
+      "پرسیارێک و بەڵگەی گونجاو هەڵبژێرە و بەراوردێکی دادپەروەرانە بۆ وەڵامدانەوە دابڕێژە."
+    ],
+    "titles": [
+      "Applied Research Methods",
+      "Design and Social Research Methodology",
+      "Experimental Design",
+      "Experimental Design and Analysis",
+      "Research Methodology (elective)",
+      "اصول البحث العلمي",
+      "اصول البحث العلمي_ Scientific Research Methods",
+      "میتۆدی توێژینەوە/بەیانیان",
+      "Legal Research Methodology",
+      "Research Methodology - Base",
+      "Research Methodology and Evidence based physiotherapy",
+      "Research Skills I: Foundations of Social Science Inquiry",
+      "Research methodology",
+      "Scientific Research Methodology"
+    ]
+  },
+  {
+    "note": [
+      "Carry one question or design from proposal to a finished report or prototype, then defend your choices with evidence.",
+      "پرسیار یان دیزاینێک لە پێشنیارەوە بگەیەنە ڕاپۆرت یان نموونەی کۆتایی و بڕیارەکانت بە بەڵگە ڕوون بکەرەوە."
+    ],
+    "titles": [
+      "1129 Project - Core",
+      "4143 Architecture Thesis Report - Core",
+      "4148 Project - Core",
+      "5124 Final Engineering Project - Core",
+      "6133 Engineering Projects - Core",
+      "8145 Graduation Project - Core",
+      "Engineering Project",
+      "Graduation Project",
+      "Graduation Project I (AI-focused)",
+      "Graduation Project II (AI-focused)",
+      "Graduation Project in English",
+      "Graduation Research Project",
+      "Recearch Project",
+      "Research Project",
+      "Research Project II",
+      "Research_Project",
+      "پرۆژەی توێژینەوە",
+      "Applied Engineering Project",
+      "Engineering Project - Base",
+      "GRADUATION PROJECT",
+      "Graduation Project II",
+      "Graduation Projects",
+      "Graduation project",
+      "Research Project II (elective)",
+      "Research project"
+    ]
+  },
+  {
+    "note": [
+      "Apply classroom skills in supervised work and document a task, the feedback and what you changed.",
+      "لە کاری ژێر سەرپەرشتیدا تواناکانت بەکاربهێنە و کارەکە و تێبینی و گۆڕانەکان تۆمار بکە."
+    ],
+    "titles": [
+      "1130 Internship - Core",
+      "4149 Internship - Core",
+      "5123 Internship - Core",
+      "6134 Internship - Core",
+      "8146 Internship - Core",
+      "Engineering Internship",
+      "Internship",
+      "Practicum",
+      "Practicum/internship",
+      "Social Work Practicum in Social Institutions",
+      "Teaching Observation & Practicum",
+      "Teaching Practicum-Internship",
+      "Translation Internship",
+      "course training Morning",
+      "ڕاهێنانی پیشەیی",
+      "Engineering Internship - Base",
+      "INTERNSHIP TRAINING (Summer Training)",
+      "Internship (Teaching Practice)",
+      "Internship (elective)",
+      "Internship Translation",
+      "Internship and Fieldwork in Political and Civic Institutions",
+      "Media Internship",
+      "Social Work Practicum in Public and Private Schools"
+    ]
+  },
+  {
+    "note": [
+      "Practise finding reliable sources, organising study notes and supporting a written argument with references.",
+      "دۆزینەوەی سەرچاوەی باوەڕپێکراو و ڕێکخستنی تێبینی و بەڵگەهێنانەوە بۆ نووسین ڕابێنە."
+    ],
+    "titles": [
+      "Academic Skills",
+      "Academic Skills - Base",
+      "Academic and Employability Skills",
+      "Academic skills",
+      "Academic Skill",
+      "Academic Skills ECTS- 3"
+    ]
+  },
+  {
+    "note": [
+      "Explore Kurdish history, culture and society through sources such as texts, places and traditions.",
+      "مێژوو و کەلتوور و کۆمەڵگەی کوردی بە دەق و شوێن و نەریتەکان بناسە."
+    ],
+    "titles": [
+      "Kurdish Studies",
+      "Kurdish Studies - Base",
+      "Kurdish studies",
+      "Kurdology",
+      "Kurdology & Human Rights",
+      "Kurdology & Human Rights-Morning",
+      "Kurdology and Human Rights",
+      "Kurdology-",
+      "kurdology",
+      "کوردۆلۆجي",
+      "KURDOLOGY",
+      "Kurdology TMR",
+      "Kurdology – Kurds in International Relations"
+    ]
+  },
+  {
+    "note": [
+      "Use English to read material, discuss ideas and explain information in the setting named by the course.",
+      "بە ئینگلیزی دەق بخوێنەوە، گفتوگۆ بکە و زانیاریی بوارەکە ڕوون بکەرەوە."
+    ],
+    "titles": [
+      "English For International Tourism",
+      "English For International Tourism-Morning",
+      "English Language",
+      "English Language II",
+      "English Language II - MLT Department",
+      "English Language II - PT Department",
+      "English Skills",
+      "English Skills /2",
+      "English Skills I",
+      "English Skills I-Morning",
+      "English Skills II",
+      "English Skills-2",
+      "English Skills-2-",
+      "English Skills-I",
+      "English Skills/1",
+      "English for Academic Communication",
+      "English for Academic Purposes",
+      "English for Academic purpose/1",
+      "English for Sales & Purchasing Morning",
+      "English for Specific Purpose",
+      "English for Specific Purpose - Base",
+      "English for Specific Purposes",
+      "English for Specific Purposes - Base",
+      "English for University Students",
+      "English for University Students (GEUS)",
+      "English for University Students - Base",
+      "English for University students",
+      "English for specific Purpose",
+      "English for specific porpose",
+      "English for specific purpose",
+      "English skills",
+      "EnglishSkills II Morning",
+      "General English for University Students",
+      "Listening &Reading of English Language 2026 - 2027",
+      "Technical English PT",
+      "University English & Academic Literacy Development I",
+      "University English & Academic Literacy Development II",
+      "Academic English Language I",
+      "Academic English Language II",
+      "Academic English for Law",
+      "ENGLISH SKILL",
+      "English For Specific Purpose",
+      "English For Specific Purposes",
+      "English For University Students",
+      "English Language I",
+      "English Language for Business",
+      "English Language for Business/1 -Morning",
+      "English Language for Professional and Digital Communication",
+      "English Skills 1",
+      "English Skills-1",
+      "English Skills1",
+      "English Skills2",
+      "English for Literary Purposes (elective)",
+      "English for Special Purposes (elective)",
+      "English for Specific Purpose – Citizen Journalism (elective)",
+      "English for Specific Studies",
+      "English for Translators (elective)",
+      "English for University student",
+      "English for specific Purpose - Base",
+      "English language II",
+      "General English Language I",
+      "General English Language II",
+      "TECHNICAL ENGLISH /1 Morning",
+      "Technical English MLT",
+      "Technical English TMR",
+      "The History of the English Language (elective)",
+      "Tourism Foundation Administration - Morning-English For International Tourism/1"
+    ]
+  },
+  {
+    "note": [
+      "Compare how sounds are made and patterned in speech. Listen for a sound change that distinguishes two words.",
+      "دروستبوون و ڕێکخستنی دەنگ لە قسەدا بەراورد بکە. گوێ لە گۆڕانێک بگرە کە دوو وشە جیا دەکاتەوە."
+    ],
+    "titles": [
+      "English Phonetics",
+      "Persian Phonetics",
+      "Pronunciation"
+    ]
+  },
+  {
+    "note": [
+      "Analyse how words fit into sentences and how changing their order or form changes the reading.",
+      "بپشکنە چۆن وشەکان ڕستە دروست دەکەن و گۆڕینی ڕیز یان شێوەیان چۆن مانا دەگۆڕێت."
+    ],
+    "titles": [
+      "Advanced English Grammar",
+      "Advanced Grammar",
+      "Applied Grammar",
+      "Attribution in Grammar",
+      "Basic Grammar",
+      "Basics of Syntax",
+      "Comparative Grammar",
+      "Contextual Grammar Morning",
+      "English Composition & Academic Grammar",
+      "English Syntax",
+      "Fundamentals of Syntax",
+      "Generative Syntax",
+      "German Grammar",
+      "Grammar",
+      "Grammar in Context",
+      "Grammar in Dialog",
+      "Grammar in writing",
+      "In Arabic Syntax Transcribers",
+      "Intermediate Grammar",
+      "Introduction To Syntax",
+      "Introduction to German Grammar",
+      "Introduction to Grammar",
+      "Introduction to Language Structure",
+      "Introduction to Syntax",
+      "Introductory English Grammar",
+      "New Syntax",
+      "Pivot of Arabic Syntax",
+      "Practical Grammar",
+      "Syntax",
+      "Syntax & Semantics",
+      "Syntax (Adverbials, Identification, Genitives)",
+      "Syntax (Alternation in Arabic Grammar)",
+      "Syntax (Objects and Exception)",
+      "Syntax (Subject and its Substitute)",
+      "Syntax (Syntactic Appositives)",
+      "Syntax (Vocative, Accusative and Jussive of the Present Tense, Number)",
+      "Syntax (elective)",
+      "The Complement in Arabic Grammar",
+      "The principles of Grammar",
+      "040124 Syntax",
+      "Advance Syntax",
+      "Basic Chinese Grammar (elective)",
+      "Basic English Grammar",
+      "English Grammar",
+      "Grammar Schools",
+      "Grammar Terms (elective)",
+      "Introduction to Syntax (elective)",
+      "Language Structure (elective)",
+      "Practical Chinese Grammar (elective)",
+      "Principles of Syntax (Parts of Speech – Definiteness and Indefiniteness)",
+      "an introduction to Syntax (Types of indefiniteness and subject predict)"
+    ]
+  },
+  {
+    "note": [
+      "Examine the parts and meanings of words so you can recognise unfamiliar expressions and use terms precisely.",
+      "بەش و مانای وشەکان بناسە تا دەستەواژەی نوێ تێبگەیت و زاراوە بە وردی بەکاربهێنیت."
+    ],
+    "titles": [
+      "Medical Terminology",
+      "Medical and Radiology Terminology",
+      "Morphological Variations /li>",
+      "Vocabulary",
+      "Vocabulary & Reading & Comprehension",
+      "Vocabulary & Reading and Writing Skills",
+      "Advanced Vocabulary (elective)",
+      "Anatomy & medical terminology",
+      "English Reading and Vocabulary Development (elective)",
+      "Legal Terminology",
+      "Morphological Variations",
+      "Reading Comprehension & Vocabulary",
+      "Terminology",
+      "Vocabulary (elective)",
+      "Vocabulary and Comprehension",
+      "• Basic Vocabulary"
+    ]
+  },
+  {
+    "note": [
+      "Compare what an expression means with what a speaker communicates in a particular context.",
+      "مانای دەستەواژەیەک بەو مەبەستە بەراورد بکە کە قسەکەر لە دۆخێکی تایبەتدا دەیگەیەنێت."
+    ],
+    "titles": [
+      "Chinese Semantics",
+      "Pragmatics",
+      "Principles of Semantics in Arabic Rhetoric",
+      "Semantics",
+      "Semantics (elective)",
+      "Semantics and Translation",
+      "Semantics in Arabic Rhetoric (Predication Relations, Conjunction and Separation, Restrictive Style)",
+      "Fundamentals of Semantics",
+      "Introduction to Pragmatics (elective)",
+      "Pragmatics and Translation"
+    ]
+  },
+  {
+    "note": [
+      "Carry meaning between languages, comparing alternative wording for tone, accuracy and audience.",
+      "مانا لە نێوان زمانەکان بگوازەوە و وشە جیاوازەکان بەپێی دەنگ و وردی و جەماوەر بەراورد بکە."
+    ],
+    "titles": [
+      "Applied Translation English- Kurdish",
+      "Basic Translation (English to Kurdish)",
+      "English - Third Language Translation Competence",
+      "Interpreting",
+      "Introduction to Translation",
+      "Introduction to Translation (Written)",
+      "Journalistic Translation",
+      "Principle of Translation",
+      "Principles of Translation",
+      "Specialized Translation",
+      "Theories of Translation",
+      "Third Language Specialized Translation (Kurdish- Arabic)",
+      "Third Language Translation in Practice",
+      "Translation",
+      "Translation Studies",
+      "Translation from English to Kurdish",
+      "Translation from Kurdish to English",
+      "Translation in Practice",
+      "Translation of Scientific & Technical Text (elective)",
+      "Translation of specific Texts",
+      "Translation: Theory & Practice",
+      "Audiovisual Translation (elective)",
+      "Conference Interpreting (elective)",
+      "Consecutive Interpreting",
+      "Court Interpreting (elective)",
+      "English German Interpreting Skills (elective)",
+      "English German Translation Practice (elective)",
+      "Essay Writing for Translation",
+      "General principles of Translation (elective)",
+      "INTERPRETING, Morning Class",
+      "Introduction to Interpreting (elective)",
+      "Literary Translation",
+      "Media Translation",
+      "Political Translation (elective)",
+      "Principles and Practice of Interpreting (elective)",
+      "Text Analysis in Translation",
+      "Translation & Media",
+      "Translation (elective)",
+      "Translation Technologies and Tools (elective)",
+      "Translation and Culture (elective)",
+      "Translation and Technology (elective)",
+      "Translation from Chinese to English (elective)",
+      "Translation from English to Chinese (elective)",
+      "Translation of Formal Text",
+      "Translation of Simple Texts"
+    ]
+  },
+  {
+    "note": [
+      "Study patterns in language and compare real examples to explain how speakers use or change them.",
+      "نەخشەکانی زمان بخوێنە و نموونەی ڕاستەقینە بەراورد بکە بۆ تێگەیشتن لە بەکارهێنان و گۆڕانیان."
+    ],
+    "titles": [
+      "Applied Linguistics",
+      "General Linguistics",
+      "Introduction to Linguistics",
+      "Linguistic Text Analysis",
+      "Linguistic for Business Communications",
+      "Linguistics",
+      "Linguistics Schools",
+      "Linguistics'",
+      "North Kurdish Dialect",
+      "Philology",
+      "linguistics",
+      "Applied Linguistics (elective)",
+      "Comparative Linguistics",
+      "Goran Dialect",
+      "Introduction to Chinese Linguistics (elective)",
+      "Introduction to General Linguistics (elective)",
+      "Introduction to Linguistic (elective)",
+      "Kurdish Dialects",
+      "Linguistic & Literary Terms",
+      "Linguistic Exegesis of the Qur’an (elective)",
+      "Linguistic Interpretation",
+      "Linguistic Politically and Linguistic Planning (elective)",
+      "Linguistic Text Analysis (elective)",
+      "Linguistic Theories",
+      "Linguistics (Theories and Linguistic Methodologies) (elective)",
+      "Psycholinguistics (elective)",
+      "South Kurdish Dialect (elective)",
+      "psychological linguistics"
+    ]
+  },
+  {
+    "note": [
+      "Identify choices such as repetition and metaphor and explain their effect on a listener or reader.",
+      "دووبارەکردنەوە و خواستنەوە بناسە و کاریگەرییان لەسەر گوێگر یان خوێنەر ڕوون بکەرەوە."
+    ],
+    "titles": [
+      "Badi science in Arabic rhetoric",
+      "Eloquence and Figures of Speech",
+      "Introduction to Rhetoric",
+      "Knowledge of rhetoric in Arabic rhetoric",
+      "Rhetoric",
+      "Stylistic",
+      "The Science of Meanings in Rhetoric",
+      "Rhetorical Structures and Their Styles",
+      "Rhetoric’s",
+      "Style and Stylistics (elective)",
+      "Stylistics (elective)"
+    ]
+  },
+  {
+    "note": [
+      "Read verse closely and connect its imagery, sound and rhythm to a particular interpretation.",
+      "شیعر بە وردی بخوێنەوە و وێنە و دەنگ و ڕیتم بە لێکدانەوەیەکەوە ببەستە."
+    ],
+    "titles": [
+      "Abbasid Poetry",
+      "Approaching Poetry",
+      "Historical Background to German Poetry",
+      "Modern Literature (Poetry and Prose in Modern and Contemporary Literature)",
+      "Modern and Contemporary Arabic poetry",
+      "New Poetry Harmony",
+      "Poetry of Pre-Islamic Literature",
+      "Poetry of pre-Islamic literature",
+      "Post Modern American Poetry (elective)",
+      "Pre-Islam Poetry",
+      "Pre-Islamic Poetry",
+      "Prosody and Rhyme",
+      "Renaissance Poetry",
+      "Andalusian poetry",
+      "Classical Poetry (elective)",
+      "Modern Poetry",
+      "Modern Poetry (elective)",
+      "Neo-Classical Poetry (elective)",
+      "Poetry (elective)",
+      "Poetry Harmony",
+      "Prosody",
+      "Prosody (Foot and Meter)",
+      "Prosody and Rhythm",
+      "Trends in Contemporary Persian Poetry (elective)"
+    ]
+  },
+  {
+    "note": [
+      "Read a passage closely and use details of voice, structure and context to support an interpretation.",
+      "بڕگەیەک بە وردی بخوێنەوە و بە دەنگ و پێکهاتە و دەوروبەری دەق لێکدانەوەکەت پشتگیری بکە."
+    ],
+    "titles": [
+      "Abbasid Literature",
+      "African American Literature (elective)",
+      "Andalusian Literature",
+      "Arabic language and literature",
+      "Children's Literature",
+      "Classical Chinese Literature",
+      "Contemporary English Literature",
+      "English Literature I",
+      "English Literature II",
+      "Introduction to English Prose",
+      "Introduction to Literature",
+      "Introduction to Modern Turkish Literature",
+      "Introduction to literature",
+      "Introduction to old Turkish Literature",
+      "Islamic Literature",
+      "Islamic Literature (elective)",
+      "Kurdish literature",
+      "Literary Schools",
+      "Literature",
+      "Literature Text",
+      "Literature Text Practical",
+      "Modern & Contemporary prose",
+      "Modern Chinese Literature",
+      "Modern Literature and its Schools",
+      "New Kurdish Literature",
+      "New and Modern Kurdish Literature",
+      "Old Literature Middle Kurdish",
+      "Old Turkish Literature",
+      "Practical Criticism",
+      "Pre-Islamic Prose",
+      "Prose of pre-Islamic literature",
+      "Schools of Literature",
+      "Syriac Literature 1",
+      "Texts of literature",
+      "Theoretical Criticism",
+      "Theoretical Literature",
+      "Umayyad Literature",
+      "Youth Literature",
+      "philosophy of literature",
+      "Abbasid Prose",
+      "Andalusian Prose",
+      "Children's Literature (elective)",
+      "Children`s Literature (elective)",
+      "Children’s Literature (elective)",
+      "Contemporary Literature (elective)",
+      "Dissertation I: Proposal, Literature Review and Research Design",
+      "Drug Information and Literature Evaluation",
+      "Educational & Lyrical Literature (elective)",
+      "Introduction to English Literature (elective)",
+      "Introduction to Kurdish Language & Literature",
+      "Literary Genera",
+      "Literary Genre",
+      "Literary Genres (elective)",
+      "Literary Schools (elective)",
+      "Literary Trends",
+      "Literary-Criticism",
+      "Literature Modern (elective)",
+      "Literature Theory (elective)",
+      "Modern Criticism (Its Theoretical and Applied Aspects)",
+      "Mystical Literature (elective)",
+      "Old Literature North Kurdish",
+      "Persian Language and Literature (elective)",
+      "Persian language and literature",
+      "Pre-Islam Prose",
+      "Sufi Literature (elective)",
+      "Umayyad Literature (elective)",
+      "World Literature (elective)",
+      "[Applied Studies in Comparative Arabic Literature (elective)",
+      "childern's literature (elective)",
+      "kurdish contemporary literature (elective)"
+    ]
+  },
+  {
+    "note": [
+      "Practise understanding a speaker or text, restating the message and responding in your own words.",
+      "تێگەیشتن لە قسە یان دەق ڕابێنە، پەیامەکە بە وشەی خۆت بگێڕەوە و وەڵام بدەوە."
+    ],
+    "titles": [
+      "Academic Listening & Speaking I",
+      "Academic Listening & Speaking II",
+      "Academic Speaking and Listening Skills",
+      "Advanced Academic Speaking and Listening Skills",
+      "Advanced Conversation",
+      "Advanced Speaking",
+      "Argumentative Conversation",
+      "Comprehensive Chinese",
+      "Conversation",
+      "Elementary Conversation",
+      "English Comprehension",
+      "English Reading and Language Skills",
+      "General Chinese Comprehension",
+      "Intermediate Conversation",
+      "Kurdish language Skills",
+      "Language Skills & Listening and Conversation",
+      "Listening &Reading of Arabic Language",
+      "Listening and Comprehension Skills",
+      "Listening and Speaking",
+      "Listening and Speaking Skills",
+      "Oral Expression",
+      "Practical Comprehensive Chinese",
+      "Reading Comprehension",
+      "Reading and Conversation",
+      "Text Comprehension",
+      "Writing &Speaking of Arabic Language",
+      "Academic Debate & Public Speaking",
+      "Advanced Persian Conversation",
+      "Basic Listening & Speaking Skills",
+      "Chinese Comprehension",
+      "Chinese Conversation (elective)",
+      "Comprehension (elective)",
+      "Comprehension and Expression",
+      "Conversation (elective)",
+      "Developing Comprehension and Writing Skills",
+      "Developing Third Language Skills",
+      "English conversational (elective)",
+      "Expression and Comprehension",
+      "Film Listening Practice (elective)",
+      "Fluent conversational skill",
+      "Intermediate Speaking and Listening Skills",
+      "Introduction to Comprehensive Chinese",
+      "Introduction to Speaking Skills",
+      "Language Skills Reading and Writing",
+      "Picture-Based Speaking (elective)",
+      "Speaking"
+    ]
+  },
+  {
+    "note": [
+      "Organise ideas into clear passages and revise wording for the purpose and audience.",
+      "بیرۆکەکان لە بڕگەی ڕووندا ڕێک بخە و بەپێی مەبەست و خوێنەر وشەکان دەستکاری بکە."
+    ],
+    "titles": [
+      "Academic Writing",
+      "Academic Writing in Social Work",
+      "Academic writing",
+      "Academic_Reading_Skills_Subject_",
+      "Advanced Academic Reading and Writing Skills",
+      "Basic Persian Writing",
+      "Chinese Reading Skills",
+      "Composition",
+      "Extensive Chinese Reading",
+      "Media Writing (Reports - interviews)",
+      "Media Writing (Reports – Interviews)",
+      "Professional Business Writing Morning",
+      "Reading and Writing",
+      "Writing",
+      "Writing & Spelling",
+      "Written Expression Methods",
+      "Academic Reading and Writing (elective)",
+      "Academic Writing Skill",
+      "Academic Writing and Critical Thinking",
+      "Advanced Reading Skill",
+      "Advanced Writing (elective)",
+      "Advanced Writing Skills (elective)",
+      "Basics of Writing (elective)",
+      "Chinese Composition",
+      "Communication Skills and Advanced Persian Writing (elective)",
+      "Dissertation II: Research, Writing, Submission and Viva",
+      "Economic readings in English",
+      "English Composition I",
+      "English Composition II",
+      "English Reading and Writing",
+      "Essay Writing",
+      "Essay Writing (elective)",
+      "Intensive Chinese Reading (elective)",
+      "Introduction to Writing",
+      "Newspaper & Magazine Reading",
+      "Paragraph and Essay Writing in English (elective)",
+      "Principle of Writing & Editing",
+      "Professional Writing: Principles & Practice",
+      "Reading",
+      "Reading and Writing Skills",
+      "Reading and Writing Strategies (elective)",
+      "Spelling and Writing Practices",
+      "Writing and Receiving (elective)"
+    ]
+  },
+  {
+    "note": [
+      "Design a learning activity and use a learner’s response to decide what to explain or practise next.",
+      "چالاکییەکی فێرکاری دابڕێژە و بە وەڵامی فێرخواز دیاری بکە دواتر چی ڕوون بکەیتەوە یان ڕاهێنانی لەسەر بکەیت."
+    ],
+    "titles": [
+      "Age Appropriate Teaching and Classroom Management",
+      "Classroom Management",
+      "Curriculum design",
+      "Diversity Education",
+      "ELT Theories",
+      "ESL Syllabus Design & Material Development",
+      "ESL Teaching Methodologies & Classroom Management",
+      "Education",
+      "Educational Psychology",
+      "Educational guidance",
+      "Educational sciences",
+      "Foundations of Education",
+      "Introduction to TESOL",
+      "Learning Theories",
+      "Media Education",
+      "Modern Curriculum movements",
+      "Motor Education",
+      "Philosophy of contemporary education",
+      "Preschool education",
+      "Principles of Teaching Methods",
+      "Social studies teaching methods",
+      "Sociology of Education",
+      "Supporting learners with disabilities",
+      "Syllabus Design",
+      "Teaching Arabic in secondary schools",
+      "Teaching Kurdish in schools",
+      "Teaching Methods",
+      "Teaching and learning",
+      "Teaching pupils with exceptional learning needs",
+      "Art Education",
+      "Classroom Observation",
+      "Educational Counseling",
+      "Educational Diversity",
+      "Educational Diversity (elective)",
+      "Educational Technology",
+      "General principles of Teaching (elective)",
+      "Introduction to Special Education",
+      "Language Teaching Methods (elective)",
+      "Micro-Teaching",
+      "Modern Technologies in Language Education",
+      "Observation (Practice Education)",
+      "Practical teaching",
+      "Religious Education",
+      "School Curriculum 1",
+      "School Curriculum 2",
+      "Second Language Teaching (elective)",
+      "Special Education",
+      "Syllabus",
+      "Teaching Methods & Viewing",
+      "Teaching Methods &Viewing",
+      "Teaching Methods and Viewing",
+      "Teaching methods & viewing",
+      "The principle of educational philosophy (elective)"
+    ]
+  },
+  {
+    "note": [
+      "Explore how thoughts, emotions and surroundings shape behaviour, using observations to compare explanations.",
+      "بە تێبینی بەراورد بکە چۆن بیر و هەست و دەوروبەر ڕەفتار پێک دەهێنن."
+    ],
+    "titles": [
+      "Abnormal Psychology",
+      "Classical Theories of Personality",
+      "Counselling in Social Work",
+      "Developmental Psychology",
+      "Emotion and Motivation",
+      "Experimental Psychology",
+      "Family Counselling",
+      "Family Therapy",
+      "General Psychology",
+      "General psychology",
+      "Maternal nursing and Mental health",
+      "Mental health and wellbeing",
+      "Modern Theories of Personality",
+      "Psychological Approaches",
+      "Psychological Text",
+      "Psychological Texts in English",
+      "Psychological counseling",
+      "Social Psychology",
+      "Child Psychology",
+      "Developmental psychology",
+      "Mental Health",
+      "Positive Psychology",
+      "Psychological Counseling",
+      "Psychological Counselling",
+      "Psychology of Communication (elective)"
+    ]
+  },
+  {
+    "note": [
+      "Compare how groups and institutions shape everyday life using interviews, observations or historical examples.",
+      "بە چاوپێکەوتن و تێبینی یان نموونەی مێژوویی بپشکنە گرووپ و دامەزراوەکان چۆن ژیانی ڕۆژانە پێک دەهێنن."
+    ],
+    "titles": [
+      "Anthropology",
+      "Cinema Sociology (elective)",
+      "Classical Social Theories",
+      "Contemporary Social Theories",
+      "Gender",
+      "Gender Studies",
+      "Introduction to Anthropology",
+      "Introduction to Sociology",
+      "Mobility and Social Movement",
+      "Philosophy of Sociology",
+      "Political Sociology",
+      "Political Sociology: Power, Class and Social Movements",
+      "Social Thought",
+      "Society and Crime",
+      "Society and Identity",
+      "Sociology",
+      "Sociology of Communication (elective)",
+      "Sociology of Consultative",
+      "Sociology of Knowledge",
+      "Sociology of Tribe and Nation (elective)",
+      "Sociology of Urbanization",
+      "Environmental Sociology (elective)",
+      "General Sociology",
+      "History and Society (elective)",
+      "Medical Sociology (elective)",
+      "Political Theory II: Justice, Rights and the Good Society",
+      "Society and Culture (elective)",
+      "Sociology of Cyberspace (elective)",
+      "Sociology of Economy (elective)",
+      "Sociology of Family (elective)",
+      "Sociology of Globalization (elective)",
+      "Sociology of Group",
+      "Sociology of Inequality (elective)",
+      "Sociology of Language (elective)",
+      "Sociology of Law (elective)",
+      "Sociology of Migration (elective)",
+      "Sociology of Population (elective)",
+      "Sociology of Postmodernism (elective)",
+      "Sociology of Religion (elective)",
+      "Sociology of War (elective)",
+      "Sociology of Youth (elective)",
+      "Sociology of the Body (elective)"
+    ]
+  },
+  {
+    "note": [
+      "Examine a person’s or group’s needs and how a service can document, coordinate and review support.",
+      "پێداویستیی کەس یان گرووپێک بپشکنە و بزانە خزمەتگوزارییەک چۆن پشتگیری تۆمار و هەماهەنگ و هەڵدەسەنگێنێت."
+    ],
+    "titles": [
+      "Autism and Social Work",
+      "Case Management",
+      "Casework Skills",
+      "Child and Family Social Work",
+      "Clinical Social Work",
+      "Concepts in Social Work",
+      "S030414SocialWorkwithGroups",
+      "Social Work Practice Models and Approaches",
+      "Social Work Theories",
+      "Welfare Organizations",
+      "Administrative and Documentation skills in Social Work",
+      "Approaches to Social Work",
+      "Criminal rehabilitation in Social Work (elective)",
+      "Human Rights and Social Work (elective)",
+      "Introduction to Social Work",
+      "Practical Social Work",
+      "Safeguarding Children and Adults in Social Work (elective)",
+      "School Social Work (elective)",
+      "Social Policy and Social Work",
+      "Social Work with Disadvantaged and Marginalized Groups (elective)",
+      "Social Work with Immigrants and Refugees (elective)",
+      "Social Work with Older Adults",
+      "Social work and Reform in Social Institutions (elective)",
+      "Special Needs and Social Work (elective)"
+    ]
+  },
+  {
+    "note": [
+      "Follow energy as heat or work and use an energy balance to explain changes in temperature or efficiency.",
+      "بەدوای وزەدا بڕۆ کاتێک وەک گەرمی یان کار دەگوازرێتەوە و بە هاوسەنگیی وزە گۆڕانی گەرمی یان کارایی ڕوون بکەرەوە."
+    ],
+    "titles": [
+      "8140 Heat Transfer - Core",
+      "Energy conversion",
+      "Heat Transfer 2",
+      "Heat and Mass Transfer",
+      "8147 Heat Transfer Applications - Elective (elective)",
+      "Heat Transfer",
+      "Heat Transfer - Core",
+      "Heat Transfer-I"
+    ]
+  },
+  {
+    "note": [
+      "Trace how cooling equipment carries heat from one space to another and what sets its cooling load.",
+      "بپشکنە ئامێری ساردکردنەوە چۆن گەرمی لە شوێنێکەوە دەگوازێتەوە و چی باری ساردکردنەوە دیاری دەکات."
+    ],
+    "titles": [
+      "Air Conditioning Engineering - Elective (elective)",
+      "REFRIGERATION AND AIR CONDITIONING",
+      "Refrigeration Systems - Elective (elective)",
+      "Refrigeration and Air Conditioning",
+      "Transportation Climate Control",
+      "Refrigeration",
+      "Refrigeration and AC Design"
+    ]
+  },
+  {
+    "note": [
+      "Use flow, pressure or rainfall measurements to explain where water moves and how a water system handles demand.",
+      "بە پێوانەی ڕەوت و پەستان یان باران ڕێڕەوی ئاو و توانای سیستەمی ئاو بۆ دابینکردنی داواکاری ڕوون بکەرەوە."
+    ],
+    "titles": [
+      "1126 Water Supply Engineering - Core",
+      "1133 Hydraulic Structures - Elective (elective)",
+      "6120 Engineering Hydraulics - Core",
+      "6127 Water Supply and Sewerage + Lab - Core",
+      "6128 Design of Hydraulic Structures - Core",
+      "Hydraulic & Pneumatic systems",
+      "Introduction to Water Resources Engineering",
+      "Irrigation Engineering System",
+      "Irrigation System Management",
+      "Smart Irrigation System",
+      "Water Resources Management",
+      "Water Supply and Sewerage",
+      "1151 Irrigation Engineering - Elective (elective)",
+      "6138 Micro Irrigation Systems - Elective (elective)",
+      "6170 Irrigation and Drainage Engineering - Elective (elective)",
+      "Applied Hydraulics - Elective (elective)",
+      "Hydraulic Structures Design",
+      "Introduction to Water Resources Engineering - Core"
+    ]
+  },
+  {
+    "note": [
+      "Study how a dam stores water and how inflow, ground conditions and operating limits affect its design.",
+      "لێک بدەرەوە بەنداو چۆن ئاو کۆ دەکاتەوە و هاتنی ئاو و دۆخی زەوی چۆن دیزاینەکە دیاری دەکەن."
+    ],
+    "titles": [
+      "6129 Dam Engineering - Elective (elective)",
+      "6142 Design of Earth Dams - Elective (elective)",
+      "6145 Reservoir Planning, Design and Operation - Elective (elective)"
+    ]
+  },
+  {
+    "note": [
+      "Examine how concrete carries loads and how mix, curing or reinforcement influence its performance.",
+      "بپشکنە کۆنکرێت چۆن بار هەڵدەگرێت و تێکەڵە و چاودێری و ئاسن چۆن کاریگەری لەسەر بەهێزییەکەی هەیە."
+    ],
+    "titles": [
+      "6124 Design of Concrete Structures - Core",
+      "Advanced Concrete Technology",
+      "Concrete Technology-Morning",
+      "1113 Concrete Technology -Core",
+      "6154 Concrete Technology - Elective (elective)",
+      "CONCRETE TECHNOLOGY",
+      "Concrete Technology - Core"
+    ]
+  },
+  {
+    "note": [
+      "Draw the forces on a component and work out how it moves, remains balanced or deforms under load.",
+      "هێزەکان لەسەر پارچەیەک بکێشە و بزانە لە ژێر باردا چۆن دەجووڵێت، هاوسەنگ دەبێت یان شێوە دەگۆڕێت."
+    ],
+    "titles": [
+      "1116 Mechanics of Materials - Core",
+      "1122 Structural Analysis - Core",
+      "1136 Steel Design - Elective (elective)",
+      "4110 Engineering Mechanics - Core",
+      "6112 Mechanics of Materials - Core",
+      "Analytical Mechanics",
+      "Classical Mechanics",
+      "ENGINEERING MECHANICS-2",
+      "Engineering Mechanics",
+      "Engineering Mechanics I",
+      "Engineering Mechanics and Strength of Materials",
+      "Engineering Mechanics – Statics",
+      "Engineering Mechanics-2",
+      "Engineering Mechanics-Dynamics",
+      "Engineering Mechanics-STATICS",
+      "Engineering Mechanics-Statics",
+      "STRENGTH OF MATERIALS -2",
+      "Solid Mechanics",
+      "Statics",
+      "Steel Design",
+      "Steel Structures",
+      "Strength of Materials",
+      "Strength of Materials -1",
+      "Strength of Materials -2",
+      "Strength of Materials I",
+      "Structural Analysis",
+      "Structural Analysis-1",
+      "Structural Analysis-2",
+      "Structural Steel Design",
+      "Theoretical Mechanics",
+      "4129 Steel Design - Elective (elective)",
+      "Engineering Mechanics I - Core",
+      "Engineering Mechanics II",
+      "Engineering Mechanics II - Core PR-S020102",
+      "Engineering Mechanics II - Core PR-S020601",
+      "Engineering Mechanics and Strength of Materials - Core",
+      "Engineering Mechanics-1",
+      "Engineering Mechanics-I",
+      "Statics - Core",
+      "Strength of Materials - Core",
+      "Strength of Materials-I"
+    ]
+  },
+  {
+    "note": [
+      "Examine how soil carries a structure and estimate how settlement or groundwater could affect its foundations.",
+      "بپشکنە خاک چۆن بینا هەڵدەگرێت و نیشتنەوە یان ئاوی ژێرزەوی چۆن کاریگەری لەسەر بناغە هەیە."
+    ],
+    "titles": [
+      "1123 Soil Mechanics -Core",
+      "1134 Foundation Engineering - Core",
+      "1144 Ground Improvement Techniques - Elective (elective)",
+      "FOUNDATION Analysis &DESIGN",
+      "Foundation & Piles Engineering",
+      "Foundation Analysis & Design",
+      "Geotechnical Engineering I",
+      "SOIL MECHANICS",
+      "Soil Mechanics",
+      "Soil Mechanics-1",
+      "6123 Soil Mechanics - Core",
+      "6160 Foundation Engineering - Elective (elective)",
+      "Soil Mechanics -2",
+      "soil mechanics"
+    ]
+  },
+  {
+    "note": [
+      "Read dimensions from a drawing, calculate material quantities and turn them into an estimate of cost.",
+      "ڕەهەندەکان لە نەخشە بخوێنەوە، بڕی کەرەستەکان هەژمار بکە و تێچوو بخەمڵێنە."
+    ],
+    "titles": [
+      "4144 Specification and Estimation - Core",
+      "7133 Quantity Surveying - Elective (elective)",
+      "Estimation",
+      "Estimation -Morning",
+      "Estimation Theory",
+      "Estimation-Morning",
+      "QUANTITY Surveying &ESTIMATION",
+      "Quantity Survey & Estimation",
+      "Quantity Surveying",
+      "1149 Quantity Surveying and Estimation - Elective (elective)"
+    ]
+  },
+  {
+    "note": [
+      "Relate measured positions to a map. Use coordinates, imagery or elevations to locate and compare features.",
+      "پێوانەکانی شوێن بە نەخشەوە ببەستە. بە کۆئۆردینات و وێنە یان بەرزی، دیاردەکان دیاری و بەراورد بکە."
+    ],
+    "titles": [
+      "4130 Survey - Elective (elective)",
+      "6117 Surveying Engineering - Core",
+      "7114 Eng. Surveying - Core",
+      "7116 Map Projections - Core",
+      "7125 Cartography - Core",
+      "7128 Construction Surveying & CAD - Core",
+      "7129 Photogrammetry - Core",
+      "7130 Global Geodesy - Core",
+      "7137 GNSS - Core",
+      "7142 Remote Sensing - Core",
+      "7148 Digital Mapping - Core",
+      "Cartography & GIS",
+      "Digital Mapping & Drone Application",
+      "GIS & RS in AgriTourism",
+      "GIS for Resource Management",
+      "Geodesy Surveying(GNSS/GPS)",
+      "Land Surveying",
+      "Photogrammetry",
+      "Plane & Applied Surveying -1",
+      "Plane & Applied Surveying I",
+      "Remote Sensing",
+      "Remote sensing in Agriculture",
+      "S0302-24 Remote Sensing",
+      "Surveying",
+      "Surveying I",
+      "Surveying I-Morning",
+      "Surveying II",
+      "Surveying l",
+      "6156 Hydrological Modeling Using GIS - Elective (elective)",
+      "7122 Cadastral Surveying - Elective (elective)",
+      "7143 Hydrographic Survey - Elective (elective)",
+      "7144 Applications of GIS - Elective (elective)",
+      "7149 Advanced Photogrammetry - Elective (elective)",
+      "7154 UAV Photogrammetry - Elective (elective)",
+      "Construction Surveying",
+      "Fundamental of Surveying",
+      "Plane & Applied Surveying -2",
+      "S0302-37/38 Land use Application using GIS (elective)",
+      "S0302-37/38 Thematic maps using / Management of economic projects using GIS (elective)"
+    ]
+  },
+  {
+    "note": [
+      "Study how transport infrastructure carries vehicles and loads, using site conditions to compare design choices.",
+      "لێک بدەرەوە ژێرخانی گواستنەوە چۆن بار و هاتوچۆ هەڵدەگرێت و بە دۆخی شوێنەکە هەڵبژاردەکانی دیزاین بەراورد بکە."
+    ],
+    "titles": [
+      "1124 Highway Engineering - Core",
+      "Airport & Railway Engineering",
+      "Asphalt",
+      "Asphalt Technology",
+      "Bridge Design",
+      "Highway Engineering",
+      "Road Construction Equipment",
+      "Road Construction--",
+      "Traffic Engineering",
+      "1127 Traffic Engineering - Core",
+      "7127 Highway Engineering - Elective (elective)",
+      "HIGHWAY Inspection & SAFETY",
+      "Highway Geometric Design & Planning",
+      "Transportation &TRAFFIC ENGINEERING."
+    ]
+  },
+  {
+    "note": [
+      "Turn an object or layout into a scaled drawing that another person can read and measure.",
+      "شت یان ڕێکخستنێک بکە بە نەخشەی پێوانەدار کە کەسێکی تر بتوانێت بیخوێنێتەوە و بیپێوێت."
+    ],
+    "titles": [
+      "3D Drawing",
+      "3D Drawing - Morning",
+      "4119 Architectural Presentation and Perspective - Elective (elective)",
+      "CAD Road Drawing I",
+      "CAD Techniques",
+      "CAD Techniques(Civil3D)",
+      "Electrical CAD",
+      "Engineering and Electrical Drawing",
+      "Freehand Drawings",
+      "Portrait and Model Drawing",
+      "1137 Civil Drawing- CAD - Elective (elective)",
+      "3D Drawing-Morning",
+      "4123 Working Drawing - Core",
+      "4128 Detailed Design Drawings - Elective (elective)",
+      "Computer Appication (Autocad)",
+      "ENGINEERING DRWAING BY AUTOCAD",
+      "Freehand Drawings - Core"
+    ]
+  },
+  {
+    "note": [
+      "Compare layouts for a site and explain how space, access and surroundings influence a design.",
+      "نەخشەی جیاواز بۆ شوێنێک بەراورد بکە و کاریگەریی بۆشایی و دەستگەیشتن و دەوروبەر ڕوون بکەرەوە."
+    ],
+    "titles": [
+      "4108 Architecture Design (3) - Core",
+      "4114 Architecture Design (4) - Core",
+      "4120 Architecture Design (5) - Core",
+      "4127 City Planning - Elective (elective)",
+      "4132 Architecture Design (7) - Core",
+      "4133 Interior Design - Core",
+      "4138 Landscape - Core",
+      "4139 Islamic Architecture - Elective (elective)",
+      "4140 Philosophy of Architecture - Elective (elective)",
+      "4142 Urban Design - Core",
+      "Architectural Design Studio",
+      "Architecture Design I",
+      "Design Studio I",
+      "Design Studio III",
+      "Introduction to Landscape Architecture",
+      "Principles of Landscape Design",
+      "Regionalplanning (elective)",
+      "4116 Ancient History of Architecture - Elective (elective)",
+      "4122 History of Architecture (Middle Ages) - Elective (elective)",
+      "4126 Architecture Design (6) - Core",
+      "4135 Theory of Architecture - Core",
+      "4137 Architecture Design (8) - Core",
+      "Architecture Design (1) - Core",
+      "Architecture Design (2) - Core",
+      "Art and Architecture - Core"
+    ]
+  },
+  {
+    "note": [
+      "Compare materials and building methods against loads, site conditions and the requirements of a drawing.",
+      "کەرەستە و شێوازەکانی بیناسازی بە بار و دۆخی شوێن و داواکاریی نەخشەکە بەراورد بکە."
+    ],
+    "titles": [
+      "1110 Construction Materials - Core",
+      "4112 Building Construction - Elective (elective)",
+      "4141 Building Technology - Elective (elective)",
+      "4150 Life Safety in Buildings - Elective (elective)",
+      "7146 Basic Civil Engineering - Elective (elective)",
+      "Advance Materials in Building",
+      "Building Codes",
+      "Building Information Modelling (Revit)",
+      "Building Materials & Construction",
+      "Building Systems",
+      "CONSTRUCTION MATERIALS",
+      "Collection Building",
+      "Construction Materials",
+      "Construction Regulations and Standards",
+      "Construction Techniques II",
+      "Engineering Services - Morning",
+      "Material Testing",
+      "Materials Selection",
+      "Methods of Construction & Equipment",
+      "Sustainable Building Systems",
+      "1115 Building Construction - Core",
+      "1132 Construction Planning & Scheduling - Elective (elective)",
+      "1148 Sustainability in Civil Engineering - Elective (elective)",
+      "1150 Concrete Construction Engineering - Elective (elective)",
+      "4118 Building Physics - Elective (elective)",
+      "4153 BUILDING Regulation - Elective (elective)",
+      "6131 Construction Methods and Estimation - Core",
+      "7140 Building Materials and Construction - Elective (elective)",
+      "Building Codes-Morning",
+      "Building Construction Techniques & Equipements",
+      "Building Materials & Construction - Core",
+      "Building Third Language Mastery",
+      "Constitutionalism and State-Building",
+      "Construction Management",
+      "Construction Materials - Core",
+      "Construction Technology I-Morning",
+      "Engineering Services-Morning",
+      "Introduction to Civil Engineering - Core",
+      "Water Harvesting and Pond Construction (elective)",
+      "Youth Leadership and Peace Building"
+    ]
+  },
+  {
+    "note": [
+      "Trace power through a machine and relate component operation to speed, load or efficiency.",
+      "شوێنی گواستنەوەی وزە لە ئامێرێکدا بگرە و کارکردنی پارچەکان بە خێرایی و بار یان کاراییەوە ببەستە."
+    ],
+    "titles": [
+      "AC electrical Machines",
+      "Auto Transmission",
+      "Brake System",
+      "Electric Machines",
+      "Electrical Machines",
+      "Electrical Vehicles",
+      "Engin Performance l",
+      "Engine Technology I",
+      "Machine Design II",
+      "Machine Design-I",
+      "Manual Transmission",
+      "DC electrical Machines",
+      "Electrical Machines - Core"
+    ]
+  },
+  {
+    "note": [
+      "Use a circuit diagram to relate voltage, current and component behaviour to the output of a device.",
+      "بە نەخشەی بازنە پەیوەندیی ڤۆڵتی و کارەبا و ڕەفتاری پارچەکان بە ئەنجامی ئامێرەکەوە بدۆزەوە."
+    ],
+    "titles": [
+      "Automotive Electricity and Electronics",
+      "Circuit Analysis I",
+      "Circuit Analysis II",
+      "ELECTRONICS",
+      "Electrical Circuits I",
+      "Electrical Engineering",
+      "Electrical Installations",
+      "Electrical Installations & Protection systems",
+      "Electrical Networks",
+      "Electricity and Magnetism",
+      "Electromagnetic Theory I",
+      "Electromagnetic Theory II",
+      "Electronic Circuits",
+      "Electronics",
+      "Electronics I",
+      "Electronics II",
+      "Foundation of Electricity",
+      "Fundamental of Electric Circuit",
+      "Hydroelectric Energy",
+      "Logic Circuits",
+      "Physical Electronics",
+      "Power Electronics",
+      "Power Electronics I",
+      "Power Electronics II",
+      "Principles of Electronic Circuit",
+      "Programmable Logic Controller II",
+      "Programmable Logic Controller PLC1",
+      "Semiconductor Physics",
+      "Transportation Electronics",
+      "AC electrical Circuits",
+      "Advanced Electronic",
+      "Electrical Network Protection",
+      "Electrical Technology - Core",
+      "Electronic Trading (elective)",
+      "Electronic Workshop",
+      "Fundamental of Electrical Circuit - Core",
+      "Printed Circuit Board"
+    ]
+  },
+  {
+    "note": [
+      "Compare a measured output with a target and study how feedback corrects the difference.",
+      "دەرئەنجامی پێوانەکراو بە ئامانج بەراورد بکە و بپشکنە چۆن گەڕاندنەوەی زانیاری جیاوازییەکە ڕاست دەکاتەوە."
+    ],
+    "titles": [
+      "8117 Process Dynamics and Control II - Core",
+      "Advance Control System",
+      "Control Engineering",
+      "Control System",
+      "Control Systems",
+      "Fundamental Control System",
+      "Measurement Process Control I",
+      "Measurement Process Control ll",
+      "8114 Process Dynamics and Control I - Core",
+      "Control Engineering - Core"
+    ]
+  },
+  {
+    "note": [
+      "Use measurements and a physical model to predict an observable change, then compare prediction with observation.",
+      "بە پێوانە و مۆدێلێکی فیزیایی گۆڕانێک پێشبینی بکە و بە تێبینی بەراوردی بکە."
+    ],
+    "titles": [
+      "Atomic Physics",
+      "BIO-PHYSICS",
+      "Basic Radiation Physics",
+      "Biophysics",
+      "Fundamental of Medical physics",
+      "Fundamentals of Radio-physics I",
+      "General Physics TMR",
+      "General Physics for Chemistry",
+      "Instrumentation Physics",
+      "Modern Physics",
+      "Optic Physics",
+      "Physics",
+      "Physics of computed tomography II",
+      "Properties of Matter",
+      "Sound and Wave Motion",
+      "Theory of Vibration",
+      "7119 Physics for Engineering - Elective (elective)",
+      "Astrophysics",
+      "Geophysics",
+      "Laser Physics",
+      "Medical Physics",
+      "Plasma Physics",
+      "Solid State Physics I",
+      "Solid State Physics II",
+      "Theory of Vibration - Core"
+    ]
+  },
+  {
+    "note": [
+      "Trace how geological or processing data describe an energy resource and inform decisions about its use.",
+      "بپشکنە چۆن داتای زەویناسی یان پرۆسەکردن سەرچاوەی وزە دەناسێنێت و بڕیاردان بۆ بەکارهێنانی ئاسان دەکات."
+    ],
+    "titles": [
+      "8108 Natural Gas Processing - Elective (elective)",
+      "8112 Petroleum Secondary Processing Technology - Elective (elective)",
+      "8113 Petrochemical Unit Process - Core",
+      "Crude Oil Refinery",
+      "Introduction to Oil and Gas Industry",
+      "Oil, Energy and Resource Politics: Comparative Perspectives",
+      "Petrochemical_Industry_coursebook",
+      "Petroleum / Chemical Analysis - Morning-Instrumental analysis",
+      "Petroleum / Chemical Analysis - Morning-Oil & Gas Technology",
+      "Petroleum / Chemical Analysis - Morning-Organic chemistry/2",
+      "Petroleum Chemistry",
+      "Petroleum Geology",
+      "Petroleum Industry Equipment",
+      "Well Logging",
+      "8104 Petroleum and Natural Gas Properties - Elective (elective)",
+      "8106 Petroleum Refinery - Core",
+      "Oil Accounting (elective)",
+      "Petroleum / Chemical Analysis - Morning-polymer chemistry"
+    ]
+  },
+  {
+    "note": [
+      "Relate molecular structure to chemical behaviour. Compare how changing one part of a molecule changes its properties.",
+      "پێکهاتەی مۆلیکول بە ڕەفتاری کیمیاییەوە ببەستە و کاریگەریی گۆڕینی بەشێک لەسەر تایبەتمەندییەکان بەراورد بکە."
+    ],
+    "titles": [
+      "Basic Organic Chemistry - 2026-2027-V2",
+      "Medicinal Chemistry KARZAN-Course_Book_Template_2026-2027",
+      "Methods_Properties_Polymerization_coursebook",
+      "Organic Chemistry",
+      "Organic Identification Dr.Rostam ,1st semester,2026-2027",
+      "Organic Reaction Mechanisms",
+      "Organic-Chemistry I",
+      "Organic-Chemistry II -Second semester",
+      "Pharmaceutical Chemistry",
+      "Pharmaceutical Chemistry I",
+      "Pharmaceutical chemistry I M",
+      "Polymer Chemistry",
+      "8134 Organic Chemistry - Elective (elective)",
+      "Organic Chemistry - Core"
+    ]
+  },
+  {
+    "note": [
+      "Use chemical properties and measurements to identify substances, estimate amounts or explain changes in a sample.",
+      "بە تایبەتمەندی و پێوانەی کیمیایی ماددەکان بناسەوە، بڕ بخەمڵێنە یان گۆڕانی نموونە ڕوون بکەرەوە."
+    ],
+    "titles": [
+      "8103 Chemical Process Calculation II - Core",
+      "8109 Chemical Reactor Design II - Core",
+      "Analytical Chemistry",
+      "Analytical chemistry",
+      "BIO-CHEMISTRY",
+      "Chemical equilibrium2 Ropak",
+      "Coordination chemistry Muhammad-Course_Book_Template_2026-2027",
+      "Electrochemistry Ropak- Course_Book_Template-2026-2027",
+      "Environmental Chemistry",
+      "Food Chemistry",
+      "General Chemistry",
+      "General Chemistry First",
+      "Gravimetric analysis Diyar Coursebook2",
+      "Instrumental Analysis",
+      "Molecular Spectroscopy",
+      "Oxidation – Reduction Ruction",
+      "Periodic table and stoichiometry",
+      "Principle of Analytical Chemistry Hunar-Course_Book_Template_2026-2027",
+      "Safety and Chemical Hazards",
+      "Safety and chemical hazards",
+      "Theoretical Analytical Chemistry",
+      "Volumetric Analysis",
+      "volumetric analysis",
+      "8102 Chemical Process Calculations I - Core",
+      "8107 Chemical Reactor Design I - Core",
+      "8135 Physical Chemistry - Elective (elective)",
+      "8139 Industrial Chemistry - Elective (elective)",
+      "General Chemistry - Core",
+      "General chemistry",
+      "Introduction to Chemical Engineering - Core",
+      "Water Quality and Aquatic Chemistry"
+    ]
+  },
+  {
+    "note": [
+      "Identify structures in diagrams or teaching images and relate their location and shape to their function.",
+      "پێکهاتەکان لە نەخشە یان وێنەی فێرکاریدا بناسەوە و شوێن و شێوەیان بە کارەکانیانەوە ببەستە."
+    ],
+    "titles": [
+      "Anatomy",
+      "Anatomy & Physiology",
+      "Anatomy & Physiology of the Eye",
+      "Anatomy II",
+      "Anatomy III",
+      "Anatomy IV",
+      "Anatomy and Physiology",
+      "Anatomy and physiology",
+      "Comparative Anatomy of Chordates",
+      "Embryology",
+      "General Anatomy",
+      "Histology",
+      "Human Anatomy I",
+      "Human structure and function",
+      "MAXILLO-FACIAL ANATOMY",
+      "Maxillo-Facial Anatomy",
+      "Muscular Anatomy",
+      "Neural and visceral anatomy",
+      "Radiographic anatomy",
+      "Radiological anatomy of Head, Neck and spine",
+      "Radiological anatomy of Thorax & Abdomen",
+      "Skeleton Anatomy",
+      "Systemic Histology and Embryology",
+      "radiographic anatomy",
+      "visceral anatomy",
+      "Anatomy I",
+      "Basic Histology4 2sec",
+      "Basic-Histology4-2sec-1",
+      "Embryology (elective)",
+      "Morbid anatomy and Forensic Medicine",
+      "Physiology and Anatomy",
+      "Radiological Anatomy of upper & lower limb",
+      "Systemic Anatomy"
+    ]
+  },
+  {
+    "note": [
+      "Trace processes that keep a living organism functioning, such as transport, energy use or regulation.",
+      "شوێنی ئەو پرۆسانە بگرە کە بوونەوەر زیندوو ڕادەگرن، وەک گواستنەوە و بەکارهێنانی وزە و ڕێکخستن."
+    ],
+    "titles": [
+      "Animal Physiology",
+      "Basic Animal Physiology",
+      "Fish Physiology",
+      "General physiology",
+      "Human Physiology",
+      "Introduction to Plant Physiology",
+      "Metabolism",
+      "Physiology",
+      "Plant Physiology",
+      "Tree Physiology",
+      "Animal physiology",
+      "Behavioral Physiology",
+      "General physiology second",
+      "Microbial Physiology",
+      "Nutrition and Metabolism",
+      "Pathophysiology",
+      "Reproductive Physiology & Artificial Insemination",
+      "Systemic Physiology"
+    ]
+  },
+  {
+    "note": [
+      "Study how substances affect the body and why effects depend on exposure and biological context.",
+      "بپشکنە ماددەکان چۆن کاریگەری لە جەستە دەکەن و بۆچی ئەنجامەکان بە بەرکەوتن و دۆخی جەستەوە بەستراون."
+    ],
+    "titles": [
+      "Clinical Pharmacology and Toxicology",
+      "Food Toxic",
+      "General Pharmacology",
+      "Nursing - Morning-pharmacology",
+      "Pharmacology",
+      "Pharmacology and Toxicology I",
+      "Pharmacology-Morning",
+      "Pharmacology-Nursing",
+      "Toxicology (Elective)",
+      "Pharmacology I"
+    ]
+  },
+  {
+    "note": [
+      "Compare medicine dosage forms such as tablets and liquids and the properties needed to keep a product consistent.",
+      "شێوەکانی دەرمان وەک حەب و شلە و تایبەتمەندییەکانی پاراستنی یەکسانیی بەرهەم بەراورد بکە."
+    ],
+    "titles": [
+      "Pharmaceutics",
+      "Pharmaceutics II",
+      "Pharmaceutics II M"
+    ]
+  },
+  {
+    "note": [
+      "Identify groups of microorganisms or parasites in teaching materials and compare their relationships with hosts and environments.",
+      "لە کەرەستەی فێرکاریدا گرووپی وردەزیندەوەر یان مشەخۆر بناسەوە و پەیوەندییان بە خانەخوێ و ژینگە بەراورد بکە."
+    ],
+    "titles": [
+      "Basic Microbiology",
+      "Clinical Bacteriology",
+      "Food Microbiology",
+      "General Microbiology",
+      "Infectious & Zoonotic Diseases 4rth",
+      "Infectious Poultry Diseases 4rth",
+      "Medical Bacteriology",
+      "Medical Laboratory Technology - Morning-Medical Microbiology 1",
+      "Medical Microbiology",
+      "Medical Microbiology- I Morning",
+      "Medical Microbiology- Morning",
+      "Microbiology",
+      "Mycology",
+      "Phyto-bacteriology",
+      "Systematic Bacteriology and Mycology",
+      "Bacteriology",
+      "Diagnostic Bacteriology 2026-2027",
+      "Diagnostic Microbiology",
+      "Industrial Microbiology (elective)",
+      "Infectious diseases & Epidemiology",
+      "Medical Microbiology I",
+      "Non-infectious Poultry disease",
+      "Soil Microbiology",
+      "Water Microbiology (elective)"
+    ]
+  },
+  {
+    "note": [
+      "Study how health risks are recognised and how evidence is used to assess protection or prevention.",
+      "بپشکنە چۆن مەترسییە تەندروستییەکان دەناسرێنەوە و چۆن بەڵگە بۆ هەڵسەنگاندنی پاراستن یان پێشگیری بەکاردێت."
+    ],
+    "titles": [
+      "Community Health I",
+      "Community Health Nursing",
+      "Community Health Nursing-Morning",
+      "Community Health/2",
+      "Community health Nursing",
+      "Community health nursing",
+      "Community health nursing - Midwifery",
+      "Epidemiology",
+      "Health Inspection",
+      "Infection Control",
+      "Infection control-Morning",
+      "Nursing - Morning-Community health nursing",
+      "Primary Health Care",
+      "Public Health",
+      "Community Health",
+      "Community Health/1",
+      "Infection control",
+      "Public Health and Epidemiology"
+    ]
+  },
+  {
+    "note": [
+      "Study blood cells and blood disorders by comparing labelled teaching slides and reference results.",
+      "خانەکانی خوێن و نەخۆشییەکانیان بە بەراوردکردنی سلایدی فێرکاری و ئەنجامی سەرچاوە بخوێنە."
+    ],
+    "titles": [
+      "Basic Hematology",
+      "Hematology",
+      "Hematology I",
+      "Hematology II",
+      "Hematopathology",
+      "Medical Laboratory Technology - Morning-Hematopathology",
+      "Clinical Hematology",
+      "Hematology Morning",
+      "Hematopathology- Morning",
+      "Hematopathology-Morning"
+    ]
+  },
+  {
+    "note": [
+      "Connect inherited information and cell structures to observable traits and biological functions.",
+      "زانیاریی بۆماوەیی و پێکهاتەی خانە بە تایبەتمەندییە دیارەکان و کارە زیندەییەکانەوە ببەستە."
+    ],
+    "titles": [
+      "Animal Genetics",
+      "Cell Biology",
+      "Cell Molecular Biology",
+      "Genetics",
+      "Molecular Biology",
+      "Molecular Genetic",
+      "Plant Genetics",
+      "Genetic Disorders",
+      "Human Genetics",
+      "Introduction to Molecular Biology",
+      "Microbial Genetics"
+    ]
+  },
+  {
+    "note": [
+      "Use supervised case material to connect a person’s needs with assessment, care goals and a clear handover to the team.",
+      "بە نموونەی ژێر سەرپەرشتی، پێداویستییەکانی کەسێک بە هەڵسەنگاندن و ئامانجی چاودێری و گواستنەوەی زانیاری بۆ تیم ببەستەوە."
+    ],
+    "titles": [
+      "Adult Nursing",
+      "Adult Nursing 1",
+      "Anesthesia I",
+      "Anesthesia Instruments Techno",
+      "Cardiopulmonary Physiotherapy",
+      "Computer Science (Physiotherapy)",
+      "Fundamentals of Nursing",
+      "Fundamentals of Nursing & 1st aids",
+      "Intensive Care",
+      "Internal medicine",
+      "Manual Therapy",
+      "Manual therapy",
+      "Maternity Nursing",
+      "Maternity Nursing Morning",
+      "Maternity Nursing-Morning",
+      "Medical Condition Rehabilitation",
+      "Musculoskeletal Physiotherapy",
+      "Neurological Physiotherapy",
+      "Newborn Science",
+      "Newborn and Nursing Care",
+      "Newborn and nursing care",
+      "Nursing & First Aid",
+      "Pediatric Physical therapy",
+      "Pediatrics",
+      "Physical Therapy intervention II",
+      "Physiotherapy for Geriatric and Women",
+      "Sport Injuries and Rehabilitation",
+      "Therapeutic Exercise",
+      "پەرستارى تەندروستى کۆمەڵ",
+      "4145 Conservation & Rehabilitation - Elective (elective)",
+      "Adult Nursing 1-Morning",
+      "Adult nursing 1",
+      "Fundamentals of nursing",
+      "Fundamentals of physiotherapy",
+      "Neuromuscular Physiotherapy",
+      "Nursing & First aid",
+      "Nursing - Morning-Adult Nursing 1",
+      "Nursing - Morning-Maternity Nursing",
+      "Physical Therapy intervention I",
+      "Sport injury rehabilitation"
+    ]
+  },
+  {
+    "note": [
+      "Study how medical images are formed and labelled, and how image quality and safety affect their interpretation.",
+      "دروستکردن و نیشانەکردنی وێنە پزیشکییەکان و کاریگەریی کوالێتی و سەلامەتی لەسەر لێکدانەوەیان بخوێنە."
+    ],
+    "titles": [
+      "FUNDEMENTAL OF RADIOLOGY",
+      "Fundamental of radiation protection",
+      "Introduction to Radiology",
+      "Principles of Radiographic Imaging",
+      "Radiographic Imaging",
+      "Radiographic Positioning for Upper Limb",
+      "Radiographic technique & Procedures",
+      "Radiological Equipment Techniques I",
+      "Special radiological procedures",
+      "Radiation Protection",
+      "Radiographic positioning for Head, Neck & Spine",
+      "Radiographic positioning for Lower Limbs",
+      "Radiographic positioning for upper Limb",
+      "Radiological Equipment Techniques II",
+      "Special radiological procedures II",
+      "Special radiological procedures of the Head, Breast and Respiratory system III",
+      "Technics of radiographic equipment’s"
+    ]
+  },
+  {
+    "note": [
+      "Study how an assistive device fits a person’s movement needs and how to assess fit and function.",
+      "بپشکنە ئامێری یارمەتیدەر چۆن لەگەڵ پێداویستیی جووڵە دەگونجێت و گونجان و کارەکەی چۆن هەڵدەسەنگێنرێت."
+    ],
+    "titles": [
+      "Wheelchair Service Provision"
+    ]
+  },
+  {
+    "note": [
+      "Relate oral structures and patient needs to dental assessment, preventive care or restoration in teaching cases.",
+      "لە نموونەی فێرکاری پێکهاتەی دەم و پێداویستیی نەخۆش بە هەڵسەنگاندن و پێشگیری یان چاکسازیی ددان ببەستەوە."
+    ],
+    "titles": [
+      "Case-based learning in dentistry",
+      "Clinical Prosthodontics",
+      "Dental Prevention"
+    ]
+  },
+  {
+    "note": [
+      "Compare nutrient needs with the composition of a diet and explain how an imbalance could affect growth or health.",
+      "پێویستی بە ماددە خۆراکییەکان بە پێکهاتەی خۆراک بەراورد بکە و کاریگەریی ناهاوسەنگی لەسەر گەشە یان تەندروستی ڕوون بکەرەوە."
+    ],
+    "titles": [
+      "Aquatic Feed and Feeding",
+      "Feed and Feeding Technology",
+      "Fish Nutrition",
+      "Human Nutrition",
+      "Nutrition",
+      "Plant Nutrition",
+      "خۆراک پێدانى کۆمەلى",
+      "Animal nutrition 2Sec",
+      "Community nutrition",
+      "Health and Sports Nutrition",
+      "Plant Nutrition (elective)"
+    ]
+  },
+  {
+    "note": [
+      "Study how organisms, land use and environmental conditions interact, comparing evidence from two sites or time periods.",
+      "پەیوەندیی زیندەوەر و بەکارهێنانی زەوی و دۆخی ژینگە بە بەراوردی بەڵگەی دوو شوێن یان دوو سەردەم بخوێنە."
+    ],
+    "titles": [
+      "4134 Environment and Sustainability - Core",
+      "7153 Environmental Engineering - Elective (elective)",
+      "Agricultural Biodiversity",
+      "Ecology",
+      "Environmental Art",
+      "Environmental Politics",
+      "Environmental Pollution",
+      "Environmental impact assessment",
+      "Environmental pollution",
+      "Fish Ecology",
+      "Food Sustainability and Waste Management",
+      "Forest Conservation",
+      "Forest Ecology",
+      "Health Safety & Environment",
+      "Horticulture Plant Ecology",
+      "Insect Ecology",
+      "Pollution",
+      "S0302-34 Environmental problems",
+      "Wildlife Management",
+      "Wilidlife & Zoo Management",
+      "1131 Environmental Engineering - Core",
+      "6118 Environmental Engineering - Core",
+      "Ecology & Pollution",
+      "Environment Health",
+      "Environmental Engineering - Core",
+      "Environmental Science",
+      "Environmental management (elective)",
+      "Human Behavior in the Social Environment (elective)",
+      "Invertebrate Ecology",
+      "S0302-13/14 Environmental Problems / Geography of Environment (elective)",
+      "Water and Soil Conservation"
+    ]
+  },
+  {
+    "note": [
+      "Use maps and field observations to explain spatial patterns and changes in the physical or human landscape.",
+      "بە نەخشە و تێبینیی مەیدانی دابەشبوونی دیاردەکان و گۆڕانکاریی دیمەنی سروشتی یان مرۆیی ڕوون بکەرەوە."
+    ],
+    "titles": [
+      "AgriTourism Meteorology Management",
+      "Ductile Structural Geology (Theory)",
+      "ENGINEERING GEOLOGY",
+      "Engineering Geology",
+      "General Geology",
+      "Geography",
+      "Geography of Kurdistan",
+      "Geography of Weather and Climate",
+      "GeographyofSouthAmerica (elective)",
+      "Geology",
+      "Migration, Climate and Human Security",
+      "Principles of Human Geography",
+      "Principles of Physical Geography",
+      "S0302-01 Geography of Weather and Climate",
+      "S0302-08 Applied Climatology",
+      "S0302-10 Geography of Surface Water",
+      "S0302-29 Climate Changes",
+      "S0302-33 Energy Geography",
+      "S0302-33 Geography of Agriculture",
+      "/S0302-32 Entrepreneurship Skills / Biogeography (elective)",
+      "20751 Engineering Geology",
+      "Agro-Meteorology (elective)",
+      "Biogeography",
+      "Engineering Geology - Core",
+      "Foundations of political geography",
+      "Meteorology",
+      "S0302-02 Principles of Physical Geography",
+      "S0302-04 Geography of the Old World",
+      "S0302-06 Principles of Human Geography",
+      "S0302-07 Geography of the New World",
+      "S0302-11 Geography of Population",
+      "S0302-18 Geography of Kurdistan Region",
+      "S0302-19 Geography of Ground Water",
+      "S0302-27/ Geography of Transport / Career Development Skills (elective)",
+      "S0302-30 Geography of Tourism",
+      "S0302-37/38 Geography of North America (elective)"
+    ]
+  },
+  {
+    "note": [
+      "Compare growing conditions and field observations to explain how plants or soils differ and how land can be managed.",
+      "مەرجەکانی گەشە و تێبینیی مەیدانی بەراورد بکە بۆ ڕوونکردنەوەی جیاوازیی ڕووەک و خاک و بەڕێوەبردنی زەوی."
+    ],
+    "titles": [
+      "Dendrology",
+      "Field Crop Pests and Diseases",
+      "Floral Design",
+      "Forage Crops and Pastures",
+      "Forest Engineering",
+      "Forest Insects and Diseases",
+      "Forest Management",
+      "Forest Soil",
+      "Forest Utilization",
+      "Horticulture Insects and Diseases",
+      "Non-Insect Agricultural Pests",
+      "Principles of Field Crops",
+      "Principles of Forest Science",
+      "Principles of Plant Pathology",
+      "Principles of Plant Protection",
+      "Rangelands Management",
+      "Seed Science and Technology",
+      "Soil Reclamation",
+      "Soil Survey and Classification",
+      "Urban forests",
+      "Vegetable Production",
+      "Wood Industries",
+      "Wood Science and Technology",
+      "Agricultural Accounting (elective)",
+      "Agricultural Machinery",
+      "Agricultural Soil Engineering (elective)",
+      "Plant Insects",
+      "Plant Molecular Techniques",
+      "Principles of Plant Production",
+      "Soil Biotechnology (elective)",
+      "Soil Dynamics",
+      "Soil Erosion Management",
+      "Soil Management",
+      "Soil and Water Analysis (elective)",
+      "Soil and Water Remediation"
+    ]
+  },
+  {
+    "note": [
+      "Compare animal structures, life cycles or care needs and use observations to explain differences between species or groups.",
+      "پێکهاتە و خولی ژیان یان پێویستیی چاودێریی ئاژەڵ بەراورد بکە و بە تێبینی جیاوازیی نێوان جۆرەکان ڕوون بکەرەوە."
+    ],
+    "titles": [
+      "Animal Hygiene",
+      "Animal Production Machinery",
+      "Animals Systematic Medicine",
+      "Apiculture",
+      "Aquarium Fish",
+      "Aquatic Fauna and Flora",
+      "Beef Cattle Production",
+      "Entomology",
+      "Fish Breeding and Biotechnology",
+      "Fish Diseases and Immunity",
+      "Fish Farm Management",
+      "Fish Parasites",
+      "Fish Technology",
+      "Fish culture",
+      "General Zoology",
+      "General Zoology I",
+      "General Zoology II",
+      "Hatcheries and Artificial reproduction",
+      "Invertebrate",
+      "Invertebrates",
+      "Medical and Veterinary Entomology",
+      "Poultry Management Technology",
+      "Poultry Production",
+      "Principles of Animal Production",
+      "Principles of Entomology",
+      "Protozoology and Arthropodology",
+      "Veterinary Clinic I",
+      "Veterinary Medicine I",
+      "Wild Bird Diseases",
+      "Zoology I",
+      "Zoology II",
+      "Animal Husbandry& Managements",
+      "Animal Physical examination",
+      "BasicVeterinaryClinic",
+      "Biosecurity in the Poultry project",
+      "Fish diseases",
+      "Fishers and Aquarium management",
+      "Forensic Entomology",
+      "Medical Insects",
+      "Protozoology",
+      "Specialized Veterinary Rotation Clinic",
+      "Systemic veterinary Pathology",
+      "Venomous Invertebrates",
+      "Veterinary Clinic",
+      "Wild Animal Medicine",
+      "poultry Husbandry and management 2Sec"
+    ]
+  },
+  {
+    "note": [
+      "Trace a food product from raw ingredients to storage and compare how processing affects its quality and shelf life.",
+      "شوێنی بەرهەمێکی خۆراکی لە کەرەستەی خاوەوە تا هەڵگرتن بگرە و کاریگەریی پرۆسەکردن لەسەر کوالێتی و ماوەی مانەوە بەراورد بکە."
+    ],
+    "titles": [
+      "Bakery and Confectionary Technology",
+      "Cheese and Fermented Dairy Products",
+      "E-1:FoodNanoscience (elective)",
+      "Food Additives and Preservation",
+      "Food Analysis and Instrumentation",
+      "Food Biotechnology",
+      "Food Packaging",
+      "Food Processing 2",
+      "Fruits and Vegetables Processing",
+      "Meat Technology",
+      "Principles of Dairy Science",
+      "Principles of Food Sciences",
+      "Milk Hygiene & Food Technology",
+      "Principles of Food Science"
+    ]
+  },
+  {
+    "note": [
+      "Observe a movement or match, identify a technique or rule that affects the outcome and apply it in practice.",
+      "جووڵە یان یارییەک ببینە، تەکنیک یان یاسایەک کە ئەنجام دەگۆڕێت بناسەوە و لە ڕاهێناندا بەکاری بهێنە."
+    ],
+    "titles": [
+      "Basketball Law",
+      "Basketball Skills",
+      "Football Skills",
+      "Futsal",
+      "Handball \"Law\"",
+      "Heptathlon and Decathlon",
+      "Ping-Pong& Badminton",
+      "Principles of Sports Training",
+      "Sport Training",
+      "Sports Training Science",
+      "Swimming",
+      "Track & Field",
+      "Volleyball \"Law\"",
+      "Volleyball Skills",
+      "Advance Swimming",
+      "Badminton",
+      "Basketball \"Tactics\"",
+      "Decathlon and Heptathlon",
+      "Football \"Law\"",
+      "Football \"Tactics\"",
+      "Handball \"Tactics\"",
+      "Handball Skills",
+      "Sport Management",
+      "Sport Mangement",
+      "Sport Tourism",
+      "Sport for Special Needs",
+      "Volleyball \"Tactics\"",
+      "Volleyball(Plans and training) A",
+      "Volleyball(Plans and training) B"
+    ]
+  },
+  {
+    "note": [
+      "Separate direct and shared costs, then calculate what it costs to make one unit or deliver one service.",
+      "تێچووی ڕاستەوخۆ و هاوبەش جیا بکەرەوە و تێچووی یەک بەرهەم یان خزمەتگوزاری هەژمار بکە."
+    ],
+    "titles": [
+      "cost"
+    ]
+  },
+  {
+    "note": [
+      "Trace a reported figure back to supporting records and document whether the evidence supports it.",
+      "ژمارەیەکی ڕاپۆرتکراو بگەڕێنەوە سەر تۆمارە بنەڕەتییەکان و گونجانی بەڵگە تۆمار بکە."
+    ],
+    "titles": [
+      "Auditing",
+      "Auditing & Assurance",
+      "التدقيق المعياري",
+      "التدقيق و الرقابة",
+      "Control & Audit",
+      "International Auditing Standards"
+    ]
+  },
+  {
+    "note": [
+      "Record transactions and follow how they change accounts and financial statements, for example after a credit sale.",
+      "مامەڵەکان تۆمار بکە و بپشکنە چۆن هەژمار و لیستە داراییەکان دەگۆڕن، وەک فرۆشتنی بە قەرز."
+    ],
+    "titles": [
+      "Accounting Theory 1",
+      "Accounting for Marketers",
+      "Accounting for partnerships",
+      "Accounting in English 1",
+      "Accounting in English 2",
+      "Accounting principles in English",
+      "Corporate Accounting",
+      "Fundamentals of Accounting",
+      "Governmental accounting/2",
+      "Intermediate Accounting",
+      "Intermediate Accounting 1",
+      "Intermediate Accounting 2",
+      "Intermediate accounting Morning - ژمێریارى ناوەڕاست",
+      "International Accounting Standards",
+      "Managerial Accounting",
+      "Managerial Accounting 1",
+      "Managerial Accounting 2",
+      "Principles of Accounting",
+      "Principles of Accounting 1",
+      "Principles of Accounting 2",
+      "Specialized Accounting",
+      "Specialized Accounting - Morning",
+      "Unifide Accounting System 1",
+      "Unifide Accounting System 2",
+      "Unified Accounting System/1",
+      "Uniform Accounting System",
+      "advance financial accounting /2",
+      "specialized accounting /2",
+      "المحاسبة الدولية",
+      "بنةماكانى زميريارى /1",
+      "مبادئ المحاسبة/2",
+      "محاسبة الحكومية",
+      "محاسبة النفط",
+      "نظام محاسبي موحد",
+      "Accounting Information System",
+      "Accounting Pnnciples",
+      "Accounting Theory 2",
+      "Accounting for Banking",
+      "Governmental Accounting",
+      "Governmental accounting (elective)",
+      "Intermediate accounting",
+      "International Accounting",
+      "Management accounting",
+      "Principle of Accounting",
+      "Tax Accounting",
+      "Tax Accounting (elective)",
+      "banking Accounting (elective)"
+    ]
+  },
+  {
+    "note": [
+      "Compare uncertain losses and examine how cover, limits and risk controls distribute their financial impact.",
+      "زیانە ئەگەرییەکان بەراورد بکە و بپشکنە بیمە و سنوور و کۆنترۆڵی مەترسی چۆن کاریگەریی دارایییان دابەش دەکەن."
+    ],
+    "titles": [
+      "Deposit Insurance",
+      "Financial Risk Management",
+      "Insurance Marketing",
+      "Insurance marketing/بە بازارکردنی دڵنیایی",
+      "Liability Insurance",
+      "Liability insurance/ دڵنیایی بەرپرسیاریەتی",
+      "Risk Management",
+      "Risk Management in Banking",
+      "Risk management and insurance",
+      "Bio risk Management",
+      "Business insurance law/یاسا دڵنیایی بۆ کارەکان",
+      "Financial risk management",
+      "Principles of Insurance (elective)",
+      "Risk and insurance management (elective)"
+    ]
+  },
+  {
+    "note": [
+      "Follow how money moves between customers and financial institutions and where costs and risks arise.",
+      "شوێنی جووڵەی پارە لەنێوان کڕیار و دامەزراوەی دارایی بگرە و سەرچاوەی تێچوو و مەترسی دیاری بکە."
+    ],
+    "titles": [
+      "Commercial and Investment Banking",
+      "Digital Finance",
+      "Economics of banking",
+      "International Banking",
+      "Introduction to Banking Systems",
+      "Introduction to Finance and FinTech",
+      "Islamic Banking and Finance",
+      "Anti Money Laundry and Compliance in Banks (elective)",
+      "Banking Legislation",
+      "Blood Bank"
+    ]
+  },
+  {
+    "note": [
+      "Compare the timing, cost and risk of money decisions, such as paying now or financing a purchase over time.",
+      "کات و تێچوو و مەترسیی بڕیاری دارایی بەراورد بکە، وەک پارەدانی ئێستا یان کڕین بە قیست."
+    ],
+    "titles": [
+      "Circular Economy and Sustainable Finance",
+      "Financial Crises",
+      "Financial Management",
+      "Financial Management for Marketers",
+      "Financial Service Marketing",
+      "Financial management 1",
+      "Financial management 2",
+      "International Economics and Finance",
+      "International Finance",
+      "Principles of Corporate Finance",
+      "Principles of Finance",
+      "Public Finance",
+      "Behavioral Finance (elective)",
+      "Corporate Finance",
+      "Financial Derivatives",
+      "Financial Development & Financial Inclusion (elective)",
+      "Financial Management (elective)",
+      "Financial Management- کارگێری دارایی",
+      "Financial Markets",
+      "Financial Modeling (elective)",
+      "Financial management",
+      "Microfinance (elective)",
+      "Public Finance and Tax Legislation",
+      "Public finance (elective)",
+      "Real Estate Finance (elective)"
+    ]
+  },
+  {
+    "note": [
+      "Study how scarce resources, prices and incentives affect choices. Compare who gains and who pays when conditions change.",
+      "بپشکنە کەمیی سەرچاوە و نرخ و هاندان چۆن بڕیار دەگۆڕن و کێ سوود وەردەگرێت یان تێچوو دەدات."
+    ],
+    "titles": [
+      "Development Economics",
+      "Economic Feasibility Study",
+      "Economic Principles",
+      "Economics of Media",
+      "Economics of Money",
+      "Economy Principles مبادئ علم الاقتصاد",
+      "Energy Economics (elective)",
+      "Engineering Economics",
+      "Engineering Management & Economy",
+      "General Economy",
+      "General Economy-M",
+      "Global Political Economy and Development",
+      "International Economics",
+      "Political Economy: Classical and Contemporary Approaches",
+      "Principle of Economics",
+      "Principles of Economic 1",
+      "Principles of Economic 2",
+      "Principles of Economics",
+      "Principles of Economics 2",
+      "Principles of Economics I",
+      "Principles of Economics for Politics and International Relations",
+      "1118 Management and Economy - Core",
+      "7139 Engineering Economics - Elective (elective)",
+      "An Introduction to the Study of Economic Science",
+      "Comparative Economic Systems",
+      "Engineering Economic",
+      "Industrial Economics (elective)",
+      "International political Economy",
+      "Islamic Economics (elective)",
+      "Labor Economics (elective)",
+      "Managerial economic",
+      "Pharmacoeconomics",
+      "Principles of Economics 1",
+      "Service Economics (elective)",
+      "The History of economic Thought",
+      "Tourism Economics",
+      "poverty Economics (elective)"
+    ]
+  },
+  {
+    "note": [
+      "Study an audience and compare how price, positioning or a message affects the decision to buy.",
+      "جەماوەرێک بناسە و بەراورد بکە نرخ و شێوازی ناساندن یان پەیام چۆن بڕیاری کڕین دەگۆڕێت."
+    ],
+    "titles": [
+      "ARABIC FOR MARKETING PURPOSE Morning",
+      "Advertising & Marketing",
+      "B2B Marketing",
+      "BRANDING AND PRODUCT DESIGN Morning",
+      "Brand Management",
+      "Business Administration - Morning-\"كارگێری بازارگه‌ری/ Marketing Management \"",
+      "Customer Behaviors",
+      "Energy Marketing",
+      "Entrepreneurial Marketing Morning",
+      "International Marketing",
+      "International Marketing-Morning",
+      "Marketing Applications",
+      "Marketing Content Creation",
+      "Marketing Entrepreneurship",
+      "Marketing Management",
+      "Marketing Management 1",
+      "Marketing Management-Morning",
+      "Marketing Management/2",
+      "Marketing Mix",
+      "Marketing management 1",
+      "Marketing management 2",
+      "Media Marketing and Advertising (elective)",
+      "Pricing Strategy Morning",
+      "Promotion Management",
+      "SERVICE MARKETING Morning",
+      "Sales Management Morning",
+      "Tourism Foundation Administration - Morning-Tourism Marketing",
+      "Tourism Marketing",
+      "1ادارة التسويق _Marketing Management 1",
+      "AI in Marketing",
+      "Advertising",
+      "Agribusiness and Resource Marketing",
+      "Biomarketing (elective)",
+      "Consumer Behaviour (Marketing elective)",
+      "E- MARKETING Morning",
+      "Global Marketing",
+      "INTERNATIONAL MARKETING Morning",
+      "International Marketing (Marketing elective)",
+      "Marketing Information System Morning",
+      "Marketing Management (elective)",
+      "Marketing Management-M",
+      "Marketing Negotiations (elective)",
+      "Personal Branding (elective)",
+      "Pharmaceutical Marketing and Management",
+      "Principles of Marketing (elective)",
+      "Principles of Marketing language (elective)",
+      "Promotion Management - Morning",
+      "Relationship Marketing (Marketing elective)",
+      "Sales Management (elective)",
+      "Sales Management and Personal Selling (Marketing elective)",
+      "Service Marketing",
+      "Strategic Marketing (Marketing elective)",
+      "Tourism Marketing Morning",
+      "Tourism Marketing-Morning"
+    ]
+  },
+  {
+    "note": [
+      "Examine how hiring, feedback and workplace relationships affect people’s work and the performance of a team.",
+      "بپشکنە دامەزراندن و ڕاوبۆچوون و پەیوەندییەکانی شوێنی کار چۆن کارکردنی تاک و تیم دەگۆڕن."
+    ],
+    "titles": [
+      "Employment Relations (HRM elective)",
+      "HUMAN RESOURCE MANAGEMENT Morning",
+      "Human Resource Development (HRM elective)",
+      "Human Resource Management",
+      "Human Resources Information Systems",
+      "Human Resources Management",
+      "Human Resourse Managment-Morning",
+      "Human resources Management 1",
+      "Human resources Management 2",
+      "International HRM (HRM elective)",
+      "Organization Behavior",
+      "Organizational behavior",
+      "People and Work Culture",
+      "Performance Management (HRM elective)",
+      "Talent Management",
+      "Business Administration - Morning-\"كارگێری سامانه‌ مرۆییه‌كان/ Human Resources Management \"",
+      "Development and Human Resources (elective)",
+      "Human Resources Management-M",
+      "Human Resources Management-Morning",
+      "Human resource Management"
+    ]
+  },
+  {
+    "note": [
+      "Test a business idea against a customer need, estimate costs and identify what evidence would justify a trial.",
+      "بیرۆکەی بازرگانی بە پێویستیی کڕیار تاقی بکەرەوە، تێچوو بخەمڵێنە و بەڵگەی پێویست بۆ دەستپێکردن دیاری بکە."
+    ],
+    "titles": [
+      "Enterpreneurship skills Development (elective)",
+      "Entrepreneurship Skills Development (elective)",
+      "Entrepreneurship and E-Business",
+      "Entrepreneurship and Innovation",
+      "Entrepreneurship-Skills-Development-3-Elective (elective)",
+      "Small project management",
+      "Enterpreneurship Skills Development (elective)",
+      "Entrepreneurship & Micro Project",
+      "Entrepreneurship Development Skill - Elective (elective)",
+      "Entrepreneurship Development Skills (elective)",
+      "Entrepreneurship Development skills",
+      "Entrepreneurship Skill Development",
+      "Entrepreneurship Skill Development (elective)",
+      "Entrepreneurship Skill Development - Elective (elective)",
+      "Entrepreneurship Skills (elective)",
+      "Entrepreneurship Skills Development",
+      "Entrepreneurship skills Development (elective)",
+      "Entrepreneurship skills development",
+      "Entrepreneurship skills development (elective)"
+    ]
+  },
+  {
+    "note": [
+      "Set a goal, allocate people and resources and choose a measure that shows whether the plan worked.",
+      "ئامانج دیاری بکە، کەس و سەرچاوە دابەش بکە و پێوەرێک بۆ هەڵسەنگاندنی سەرکەوتنی پلانەکە هەڵبژێرە."
+    ],
+    "titles": [
+      "7138 Engineering Management - Core",
+      "Business Administration - Morning-\"سكرتاریه‌ت و كارگێری نووسینگه‌/ Secretary & Office Management \"",
+      "Business Administration - Morning-\"یاسای بازرگانی/ Commercial Law \"",
+      "Business Administration Principles Morning",
+      "Crsis & Time Management",
+      "Industrial Management and Quality Control",
+      "Leadership Skills Morning",
+      "Leadership and Change Management",
+      "Leadership skills کارامەیی سەرکردایەتى بەیانیان",
+      "Organization Theory",
+      "Organization theory",
+      "Principle of Management",
+      "Principles of Business Administration 1",
+      "Principles of Managment1",
+      "Principles of business administration 1",
+      "Principles of business administration 2",
+      "Strategic Management",
+      "Strategic operation",
+      "Strategic planning",
+      "Time Management",
+      "الادارة الاستراتيجية _ Strategic Management",
+      "بنةماكانى كاركيرى كار",
+      "4147 Project Management - Elective (elective)",
+      "7152 Project Management - Elective (elective)",
+      "Crisis and time management (elective)",
+      "Engineering Management",
+      "Principles of Management 2",
+      "Principles of business management in English"
+    ]
+  },
+  {
+    "note": [
+      "Organise appointments, records and correspondence so someone else can find a decision and act on it.",
+      "کات و تۆمار و نامەکان ڕێک بخە تا کەسێکی تر بڕیارێک بدۆزێتەوە و جێبەجێی بکات."
+    ],
+    "titles": [
+      "Administrative and business correspondence",
+      "Managerial Correspondence",
+      "Secretary & Office Management",
+      "Secretary & Office Management-Morning",
+      "Secretary and Office Management",
+      "سكرتاريةت و بةريوةبردنى ئؤفيس /morning/ بةيانيان",
+      "Secretarial and office management (elective)"
+    ]
+  },
+  {
+    "note": [
+      "Trace a product through purchasing, production and delivery, looking for delays, waste or bottlenecks.",
+      "شوێنی بەرهەم لە کڕینەوە تا دروستکردن و گەیاندن بگرە و دواکەوتن و بەفیڕۆدان و بەربەست بدۆزەوە."
+    ],
+    "titles": [
+      "INTERNATIONAL SUPPLY CHAIN MANGEMENT Morning",
+      "Managing Operations and Services in Industry 4.0",
+      "Manufacturing Processes",
+      "Materials management",
+      "Production Engineering",
+      "Additive Manufacturing - Elective (elective)",
+      "Manufacturing Process - Core",
+      "Material Management",
+      "Production Engineering - Core"
+    ]
+  },
+  {
+    "note": [
+      "Read a legal rule alongside a fictional case and identify which facts affect the parties’ rights or duties.",
+      "یاسایەک لەگەڵ نموونەی خەیاڵی بخوێنەوە و ئەو ڕاستییانە دیاری بکە کە ماف و ئەرکی لایەنەکان دەگۆڕن."
+    ],
+    "titles": [
+      "Administrative Law",
+      "Business law یاسای کارگێڕی بەیانیان",
+      "Civil Contracts",
+      "Civil Contracts-Morning",
+      "Civil Procedure Law",
+      "Civil Procedure Law I",
+      "Civil Service Laws",
+      "Commercial Law",
+      "Commercial Law of Iraq",
+      "Companies Law",
+      "Constitutional Law",
+      "Constitutional Law I",
+      "History of Law",
+      "Human Rights Law",
+      "Introduction to Law",
+      "Introduction to the Study of Law",
+      "Iraqi Labour Law (HRM elective)",
+      "Legal Administration-Morning-Civil Contracts",
+      "Legal Administration-Morning-Personal Status Law- (Marriage& Divorce))",
+      "Personal Status Law (Marriage & Divorce)",
+      "Personal Status Law (Marriage & Divorce) -Morning",
+      "Sale Contracts Rule-M",
+      "قانون تجارى",
+      "یاسای بازرگانى _ Commercial Law Morning",
+      "Administrative Law -Morning",
+      "Administrative Law I",
+      "Administrative Law II",
+      "Administrative Law – Administrative Actions and the Principle of Legality",
+      "Administrative Law – General Principles",
+      "Business Law",
+      "Civil Law III – Civil Contracts",
+      "Civil Law III: Civil Contracts I",
+      "Civil Law III: Civil Contracts II",
+      "Civil Procedure Law -Morning",
+      "Civil Procedure Law/1",
+      "Civil Procedure and Evidence",
+      "Commercial Law I",
+      "Commercial Law II",
+      "Commercial Law-Morning",
+      "Commercial law (elective)",
+      "Companies law (elective)",
+      "Constitutional Law II",
+      "Constitutional Law – Theory of the Constitution",
+      "Constitutional Law – Theory of the State and Political Systems",
+      "Introduction to Law I",
+      "Introduction to Law II",
+      "Introduction to law Study",
+      "Legal Administration-Morning-Administrative Law",
+      "Legal Administration-Morning-Civil Procedure Law",
+      "Personal Status Law I",
+      "Personal Status Law II",
+      "Personal Status Law – Inheritance and Wills",
+      "Personal Status Law – Marriage and Divorce",
+      "introduction to Law"
+    ]
+  },
+  {
+    "note": [
+      "Compare the interests of states or organisations and how they communicate, negotiate or reach agreements.",
+      "بەرژەوەندیی دەوڵەت یان ڕێکخراوەکان و شێوازی پەیوەندی و دانوستان و ڕێککەوتنیان بەراورد بکە."
+    ],
+    "titles": [
+      "African States Foreign Policy",
+      "Consular Relation",
+      "Contemporary theories of International Relations",
+      "Diplomatic Debates",
+      "Diplomatic Debates-Morning",
+      "Diplomatic relationsFoundation & Principle",
+      "Foreign Policy",
+      "Foreign Policy Analysis",
+      "Foreign Policy of Gulf States",
+      "History of International Relation",
+      "International Law and Organisations",
+      "International Organizations",
+      "International Organizations-M",
+      "International Organizations-Morning",
+      "International Relations Theories",
+      "Introduction to International Relations",
+      "Introduction to Political Science and International Relations",
+      "Legal Administration-Morning-International Organizations",
+      "Negotiation and Conflict Resolution Morning",
+      "Protocol of Public Relations Management-Morning",
+      "The Art of Negotiation",
+      "Foreign Policy in East Asia",
+      "Foreign Policy of European Union",
+      "Foreign policy of Iraq",
+      "International Organizations and Humanitarian Law",
+      "Kurdistan Region in International Relations",
+      "Para diplomacy",
+      "Private International Law",
+      "Public International Law",
+      "Public International Law I",
+      "Public International Law II",
+      "Sources of International and Diplomatic Obligations.-Morning",
+      "The Art of Negotiation-Morning",
+      "introduction to International Relations"
+    ]
+  },
+  {
+    "note": [
+      "Compare who holds authority, how decisions are made and how different groups experience the outcome.",
+      "بەراورد بکە دەسەڵات لای کێیە، بڕیار چۆن دەدرێت و ئەنجامەکان چۆن کاریگەری لە گرووپەکان دەکەن."
+    ],
+    "titles": [
+      "An Introduction to Political Science",
+      "Ancient Greek Political Thought",
+      "Ancient-Medival Political Thought",
+      "Comparative Political Systems",
+      "Comparative Politics: Institutions and Actors",
+      "Contemporary Isssu in global Politics",
+      "Contemporary Politics Seminar: Kurdistan, Iraq and the Middle East",
+      "Digital Politics, Media and Public Opinion",
+      "Introduction to Political Parties",
+      "Introduction to Political Science",
+      "Introduction to Political Theory",
+      "Kurdish Politics in Regional and Global Context",
+      "Kurdistan Political Studies",
+      "Local Councils Organization and Working Principles",
+      "Local Governments and Political Development",
+      "Medieval Political Thought",
+      "Nationalism, Identity and the Nation-State",
+      "Political Ideologies",
+      "Political Systems: Theory and Principles",
+      "Political Theory I: From Hobbes to Marx",
+      "Politics and Public Policy in the Kurdistan Region",
+      "Politics of Iraq: Federalism, Institutions and Governance",
+      "Politics of the Middle East: Authoritarianism, Political Islam and Democratisation",
+      "Principles of Political Party Organization in the Kurdistan Region",
+      "Roman Political Thought",
+      "Security Studies: War, Peace and Conflict Resolution",
+      "Geopolitics",
+      "Geopolitics (elective)",
+      "Hydro-politics",
+      "Introduction to political science",
+      "Local Governments",
+      "Media and Politics (elective)",
+      "Methodology in Political Sciences",
+      "Models of Political Systems in Asia",
+      "Models of Political Systems in Europe",
+      "Modern & Contemporary Political Thought",
+      "Modern Political Thought",
+      "Political Analysis",
+      "Political Development",
+      "Political Institutions - Second Year - Third Semester",
+      "Political Media and Public Opinion",
+      "Political Philosophy",
+      "Political System of Iraq and the Kurdistan Region",
+      "Political and government in Islam - Third Year - Fiftm Semester",
+      "Public Policy Analysis and Evaluation",
+      "Public Policy Formulation and Implementation",
+      "political system"
+    ]
+  },
+  {
+    "note": [
+      "Plan a message for a specific audience and evaluate whether it was understood and trusted.",
+      "پەیامێک بۆ جەماوەرێکی دیاریکراو دابڕێژە و تێگەیشتن و متمانەی وەرگران هەڵبسەنگێنە."
+    ],
+    "titles": [
+      "Introduction to Public Relations",
+      "Media Campaign",
+      "Media Campaigns",
+      "Public Relations",
+      "Public Relations-Morning",
+      "هەڵمەتی میدیایی/بەیانیان",
+      "پەیوەندیە گشتیەكان/بەیانیان"
+    ]
+  },
+  {
+    "note": [
+      "Examine how a report or story is produced and edited and how choices of source, image and wording affect its audience.",
+      "شێوازی بەرهەمهێنان و دەستکاریکردنی ڕاپۆرت یان چیرۆک و کاریگەریی سەرچاوە و وێنە و وشە لەسەر جەماوەر بپشکنە."
+    ],
+    "titles": [
+      "Design new Media",
+      "Digital Media",
+      "Introduction to Islamic Media",
+      "Media Arts",
+      "Media Discourse",
+      "Media Language (elective)",
+      "Media Language - بەیانیان",
+      "Media Literacy",
+      "Media Principles",
+      "Media and Crisis Management (elective)",
+      "Media planning",
+      "Mobile Journalism (MOJO)",
+      "New Media Theories",
+      "News",
+      "Radio and TV techniques",
+      "S030535 International Media",
+      "S0504 Principles of Media",
+      "Specialized Media",
+      "TV Editing",
+      "TV Production (elective)",
+      "The Language of the Media (elective)",
+      "دیجیتاڵ میدیا/بەیانیان",
+      "دیمانە/بەیانیان",
+      "سۆسۆلۆجیای میدیا/بەیانیان",
+      "میدیای تایبەتمەند/بەیانیان",
+      "Journalism (elective)",
+      "Journalistic & Digital Media Design",
+      "Language Mediation (elective)",
+      "Media Management",
+      "Media Reporter (elective)",
+      "Media Text in English",
+      "Media and Public Opinion",
+      "Media and Public Opinion 1",
+      "Media critics (elective)",
+      "Media speaksperson (elective)",
+      "Multimedia Processing",
+      "Multimedia Processing -Morning",
+      "Principles of Media language (elective)",
+      "Radio and TV producers"
+    ]
+  },
+  {
+    "note": [
+      "Identify duties and competing interests in a case, then justify a responsible decision.",
+      "ئەرک و بەرژەوەندییە ناکۆکەکان لە نموونەیەکدا دیاری بکە و هۆکاری بڕیارێکی بەرپرسیارانە بخەرە ڕوو."
+    ],
+    "titles": [
+      "Business Ethic ئيتيكى كارەكان بەیانیان",
+      "Corporate Social and Ethical Responsibility",
+      "Professional Standards",
+      "Ethical Hacking"
+    ]
+  },
+  {
+    "note": [
+      "Reconstruct an argument from its premises and test whether its conclusion follows, using an objection or counterexample.",
+      "بنەما و ئەنجامەکانی ئارگومێنتێک بخەرە ڕوو و بە ناڕەزایی یان دژەنموونە هەڵیسەنگێنە."
+    ],
+    "titles": [
+      "Contemporary Philosophy",
+      "Critical Thinking",
+      "Critical thinking and problem solving",
+      "Epistemology",
+      "Greek philosophy after Socrates",
+      "Islamic Philosophy 1",
+      "Islamic philosophy 2",
+      "Medieval Philosophy",
+      "Modern philosophy” Renaissance to john Locke",
+      "Mysticism",
+      "Philosophical concepts",
+      "Philosophical contemporary school",
+      "Philosophy of history and civilization",
+      "Philosophy of science",
+      "Philosophy of technology",
+      "Pre philosophy",
+      "Analytical Philosophy",
+      "English Study Skills & Critical Thinking",
+      "Envirolmental Philosophy",
+      "Fundamentals of Mysticism and Sufism (elective)",
+      "History of Philosophy",
+      "Philosophical consultation",
+      "Philosophical pedagogy",
+      "Philosophy of Religion",
+      "Philosophy of Right",
+      "Philosophy of language",
+      "Postmodern Philosophy",
+      "Text and philosophical debate",
+      "Work and Management Philosophy"
+    ]
+  },
+  {
+    "note": [
+      "Compare texts and interpretations in Islamic scholarship, examining the evidence and reasoning behind a position.",
+      "دەق و لێکدانەوەکان لە زانستە ئیسلامییەکاندا بەراورد بکە و بەڵگە و هۆکاری ڕایەک بپشکنە."
+    ],
+    "titles": [
+      "Hadith",
+      "Introduction to Islamic Sciences",
+      "Introduction to Study Sharia",
+      "Islamic thought",
+      "Jurisprudence",
+      "Jurisprudence of Zakat and Fasting",
+      "Science of Al-Kalam",
+      "Sciences of the Holy Quran",
+      "Islamic Jurisprudence",
+      "Principles of Islamic Jurisprudence and its Rules",
+      "Quranic expression (elective)"
+    ]
+  },
+  {
+    "note": [
+      "Compare sources from a period, place events in sequence and assess what surviving evidence can tell us.",
+      "سەرچاوەکانی سەردەمێک بەراورد بکە، ڕووداوەکان ڕیز بکە و ئەو زانیارییانە هەڵبسەنگێنە کە بەڵگە ماوەکان دەیانخەنە ڕوو."
+    ],
+    "titles": [
+      "Ancient Arts",
+      "Ancient History of Kurdistan",
+      "Ancient History of Mesopotamia",
+      "History",
+      "History of English and World Englishes",
+      "History of Kurdistan",
+      "Introduction to Archaeology",
+      "Introduction to History",
+      "Modern History of the Kurds and Iraq, Nineteenth Century–Present",
+      "Modern History of the Middle East, 1800–Present",
+      "History of Kurdish Language",
+      "History of Persian Language (elective)"
+    ]
+  },
+  {
+    "note": [
+      "Plan the visitor experience by coordinating routes, services, timing and the needs of different guests.",
+      "بە هەماهەنگکردنی ڕێڕەو و خزمەتگوزاری و کات و پێویستیی میوانەکان ئەزموونی سەردان دابڕێژە."
+    ],
+    "titles": [
+      "AgriTourism Policy",
+      "Agro Tourism",
+      "Agro-Festival Tourism",
+      "Ceremony Management",
+      "Ceremony Management-Morning",
+      "Eco - Tourism",
+      "Eco-Tourism",
+      "Ecotourism",
+      "French Tourism",
+      "Heritage AgriTourism",
+      "Hospitality Management in AgriTourism",
+      "Hotel Management",
+      "Mountaineering Tourism",
+      "Organic Farming in AgriTourism",
+      "Sustainable Tourism Development",
+      "Sustainable Tourism Development-Morning",
+      "Tour Guide I",
+      "Tourism Foundation Administration - Morning-Hotel Management",
+      "Tourism Management",
+      "Tourism and Hospitality Management",
+      "Hotel Management-Morning",
+      "Hotel Management/ Morning- Erbil",
+      "Tourism English Text",
+      "Tourism Foundation Administration - Morning-پەرپیدانی گاشتوگوزاری بەردەوام",
+      "Tourism organizations management (elective)"
+    ]
+  },
+  {
+    "note": [
+      "Examine the rights people hold and use a case to identify barriers to exercising them.",
+      "مافەکانی مرۆڤ بناسە و بە نموونەیەک بەربەستەکانی بەکارهێنانیان دیاری بکە."
+    ],
+    "titles": [
+      "Human Rights"
+    ]
+  },
+  {
+    "note": [
+      "Connect written notes and rhythm to what you hear or play, and compare timing and pitch in a short phrase.",
+      "نۆتە و ڕیتم بە گوێگرتن یان ژەنینەوە ببەستە و کات و بەرزیی دەنگ لە بڕگەیەکی کورتدا بەراورد بکە."
+    ],
+    "titles": [
+      "Main Instrument 1",
+      "Music Theory 1",
+      "Solfege 1"
+    ]
+  },
+  {
+    "note": [
+      "Identify a hazard or quality requirement, inspect a sample record and document what needs checking.",
+      "مەترسی یان پێداویستیی کوالێتی دیاری بکە، تۆمارێکی نموونەیی بپشکنە و خاڵەکانی پێویست بە پشکنین بنووسە."
+    ],
+    "titles": [
+      "Biosafety and Laboratory Techniques",
+      "Industrial Engineering & Quality Control",
+      "Occupational Health & Safety",
+      "Occupational Health and Safety",
+      "Quality control Hunar-Course_Book_Template_2026-2027 - Copy",
+      "Safety Management",
+      "Biosafety and Biosecurity",
+      "Laboratory Bio Safety Management",
+      "Occupational Safety",
+      "Quality Control",
+      "Safety Management - Core"
+    ]
+  },
+  {
+    "note": [
+      "Plan a practical contribution and record the skills, responsibilities and feedback you can demonstrate afterwards.",
+      "بەشدارییەکی کرداری دابڕێژە و تواناکان و بەرپرسیارێتی و تێبینییەکان تۆمار بکە بۆ ئەوەی دواتر پیشانیان بدەیت."
+    ],
+    "titles": [
+      "Career Development Skills",
+      "Career Development Skills (elective)",
+      "Career competencies Morning",
+      "Volunteering",
+      "Career Development Skill",
+      "Career Development Skill (elective)",
+      "Career Development Skill - Elective (elective)",
+      "Career Development Skills - Elective (elective)",
+      "Career Development skills (elective)",
+      "Career Developmental Skills",
+      "Career development skills (elective)",
+      "career development skills (elective)"
+    ]
+  },
+  {
+    "note": [
+      "Compare how lamp position, brightness and glare affect visibility in a room or public space.",
+      "شوێن و ڕووناکی و بریسکەی چرا و کاریگەرییان لەسەر بینین لە ژوور یان شوێنی گشتی بەراورد بکە."
+    ],
+    "titles": [
+      "4157 Lighting Design - Elective (elective)"
+    ]
+  },
+  {
+    "note": [
+      "Turn community or organisational needs into priorities, schedules and a plan for delivering services.",
+      "پێداویستیی کۆمەڵگە یان دامەزراوە بکە بە پێشینە و خشتەی کات و پلانی پێشکەشکردنی خزمەتگوزاری."
+    ],
+    "titles": [
+      "4113 Principles of Planning - Core",
+      "Authority and Principles of Public Administration",
+      "School Management",
+      "School Service",
+      "7145 Urban Planning - Elective (elective)",
+      "Language planning (elective)"
+    ]
+  },
+  {
+    "note": [
+      "Read an instrument, compare repeated measurements and estimate how much confidence to place in a reported value.",
+      "ئامێر بخوێنەوە، پێوانە دووبارەکان بەراورد بکە و متمانە بە بەهای تۆمارکراو هەڵبسەنگێنە."
+    ],
+    "titles": [
+      "7115 Theory of Errors - Core",
+      "Control & Measurement Systems",
+      "Engineering Measurements",
+      "Lab. Instruments",
+      "Laboratory Techniques",
+      "Medical Lab. Instrument"
+    ]
+  },
+  {
+    "note": [
+      "Study how a substance moves between regions of different concentration, as in drying or separation processes.",
+      "بپشکنە ماددە چۆن لەنێوان ناوچەکانی چڕیی جیاواز دەگوازرێتەوە وەک لە وشککردنەوە یان جیاکردنەوە."
+    ],
+    "titles": [
+      "8105 Mass Transfer I - Core",
+      "8110 Mass Transfer II - Core"
+    ]
+  },
+  {
+    "note": [
+      "Explore how form, colour and composition direct attention and change the way an audience reads an image.",
+      "بپشکنە شێوە و ڕەنگ و پێکهاتە چۆن سەرنج ڕادەکێشن و تێگەیشتنی بینەر لە وێنە دەگۆڕن."
+    ],
+    "titles": [
+      "Aesthetics",
+      "Content Design",
+      "Digital Art",
+      "Editing and Graphics",
+      "Fundamentals of Design",
+      "Fundamentals of Design - Core"
+    ]
+  },
+  {
+    "note": [
+      "Estimate harvest, storage costs and sale prices to see how operating decisions affect a farm’s income.",
+      "دروێنە و تێچووی هەڵگرتن و نرخی فرۆشتن بخەمڵێنە بۆ بینینی کاریگەریی بڕیارەکان لەسەر داهاتی کێڵگە."
+    ],
+    "titles": [
+      "Agribusiness",
+      "Farm and Storage Management"
+    ]
+  },
+  {
+    "note": [
+      "Relate an aircraft’s shape, loads and control surfaces to stability and performance in a flight model.",
+      "شێوە و بار و بەشە کۆنترۆڵکەرەکانی فڕۆکە بە جێگیری و کارایی لە مۆدێلی فڕیندا ببەستەوە."
+    ],
+    "titles": [
+      "Aircraft Design and Maintenance",
+      "Aircraft Stability and Control",
+      "Introduction to Aerospace Engineering"
+    ]
+  },
+  {
+    "note": [
+      "Trace how a message is represented as a signal and how noise or limited capacity affects its transmission.",
+      "شوێنی گۆڕینی پەیام بۆ سیگناڵ بگرە و کاریگەریی ژاوەژاو و سنووری توانا لەسەر گواستنەوەکە بپشکنە."
+    ],
+    "titles": [
+      "Analog Communication",
+      "Digital Signal Processing",
+      "Information Theory",
+      "Optical Communication",
+      "Digital Communication"
+    ]
+  },
+  {
+    "note": [
+      "Examine how a message reaches its audience and practise making its source, meaning and delivery clear.",
+      "بپشکنە پەیام چۆن دەگاتە جەماوەر و ڕوونیی سەرچاوە و مانا و شێوازی پێشکەشکردنی ڕابێنە."
+    ],
+    "titles": [
+      "Announcing Arts",
+      "Audio visual",
+      "Communication",
+      "Communication Theories",
+      "Communication skills",
+      "Communication Skills",
+      "Communication Skills in English (elective)"
+    ]
+  },
+  {
+    "note": [
+      "Choose criteria for a task, compare evidence with the criteria and give feedback that identifies a next step.",
+      "پێوەر بۆ کارێک هەڵبژێرە، بەڵگە بە پێوەرەکان بەراورد بکە و تێبینییەک بدە کە هەنگاوی داهاتوو دیاری بکات."
+    ],
+    "titles": [
+      "Assessment and feedback",
+      "Measurement and Evaluation",
+      "Measurnment and Evaluation",
+      "Performance Efficiency Evaluation",
+      "Measurement and Evaluations",
+      "Measurement and evaluations"
+    ]
+  },
+  {
+    "note": [
+      "Compare elements and inorganic compounds and relate their bonding to observable properties.",
+      "توخم و پێکهاتە نائۆرگانیکییەکان بەراورد بکە و بەستەرەکانیان بە تایبەتمەندیی دیارەوە ببەستە."
+    ],
+    "titles": [
+      "Basic inorganic Bayan.A -2026=2027course book"
+    ]
+  },
+  {
+    "note": [
+      "Recognise damage to crops or stored produce and compare ways to limit losses while protecting useful organisms.",
+      "زیانی بەرهەمی کشتوکاڵی یان کۆگاکراو بناسەوە و شێوازی کەمکردنەوەی زیان لەگەڵ پاراستنی زیندەوەرە بەسوودەکان بەراورد بکە."
+    ],
+    "titles": [
+      "Biological Control",
+      "Post-harvest Diseases",
+      "Stored Product Pests"
+    ]
+  },
+  {
+    "note": [
+      "Use observations and models to explain living systems and test whether the evidence supports an explanation.",
+      "بە تێبینی و مۆدێل سیستەمە زیندووەکان ڕوون بکەرەوە و گونجانی بەڵگە لەگەڵ لێکدانەوەکە بپشکنە."
+    ],
+    "titles": [
+      "Biology",
+      "General Science 1",
+      "General Science 2",
+      "Human biology",
+      "Principles of Biology",
+      "Radiobiology"
+    ]
+  },
+  {
+    "note": [
+      "Model the body as linked segments and relate joint movement to forces during a physical activity.",
+      "جەستە وەک بەشی بەیەکەوە بەستراو مۆدێل بکە و جووڵەی جومگە بە هێزەکانی چالاکییەکەوە ببەستە."
+    ],
+    "titles": [
+      "Biomechanics",
+      "Kinesiology and Biomechanics"
+    ]
+  },
+  {
+    "note": [
+      "Organise library materials using searchable records, subject terms and classifications so readers can retrieve them.",
+      "بە تۆماری گەڕانپێکراو و زاراوە و پۆلێنکردن کەرەستەکانی کتێبخانە ڕێک بخە تا خوێنەر بیان دۆزێتەوە."
+    ],
+    "titles": [
+      "Cataloging & Classification",
+      "Computer in Library"
+    ]
+  },
+  {
+    "note": [
+      "Link changes in body function to the features of a teaching case and distinguish observations from possible explanations.",
+      "گۆڕانی کارکردنی جەستە بە تایبەتمەندیی نموونەی فێرکارییەوە ببەستە و تێبینی لە لێکدانەوەی ئەگەری جیا بکەرەوە."
+    ],
+    "titles": [
+      "Complex Conditions",
+      "Gastroenterology Medicine",
+      "General pathology",
+      "Pathogenic Bacteria",
+      "Pathology",
+      "Respiatory and Neural Medicine5",
+      "General Pathology"
+    ]
+  },
+  {
+    "note": [
+      "Read a sketch, choose dimensions and compare the finished component or model with the design requirements.",
+      "وێنەی سەرەتایی بخوێنەوە، ڕەهەندەکان دیاری بکە و پارچە یان مۆدێلی تەواوکراو بە داواکاریی دیزاین بەراورد بکە."
+    ],
+    "titles": [
+      "Computer Aided-Morning",
+      "Mechanical Engineering Design",
+      "Workshop",
+      "Workshops and Factories",
+      "Mechanical Engineering Design - Core",
+      "Workshop - Core",
+      "Workshops"
+    ]
+  },
+  {
+    "note": [
+      "Examine the causes and consequences of a social problem and evaluate evidence for proposed responses.",
+      "هۆکار و دەرئەنجامی کێشەیەکی کۆمەڵایەتی بپشکنە و بەڵگەی چارەسەرە پێشنیارکراوەکان هەڵبسەنگێنە."
+    ],
+    "titles": [
+      "Criminal Reform",
+      "S0302-17 Population Problems",
+      "Social Problems"
+    ]
+  },
+  {
+    "note": [
+      "Compare alternatives against measurable goals and constraints, then explain why one option fits the evidence.",
+      "هەڵبژاردەکان بە ئامانجی پێوانەکراو و سنوورەکان بەراورد بکە و هۆی گونجانی بڕیارەکە بە بەڵگە ڕوون بکەرەوە."
+    ],
+    "titles": [
+      "Decision-Making Theories",
+      "Operation Research",
+      "Operations research",
+      "Product & Innovation Management",
+      "Project Evaluation",
+      "Operation Research (elective)"
+    ]
+  },
+  {
+    "note": [
+      "Represent collections, relationships and logical rules to solve problems involving distinct objects.",
+      "کۆمەڵە و پەیوەندی و یاساکانی لۆژیک بۆ چارەسەرکردنی کێشەی شتە جیاوازەکان بەکاربهێنە."
+    ],
+    "titles": [
+      "Discrete Structures",
+      "Set Theory"
+    ]
+  },
+  {
+    "note": [
+      "Examine how speakers express meaning and practise interpreting words or passages in context.",
+      "بپشکنە قسەکەر چۆن مانا دەگەیەنێت و لێکدانەوەی وشە یان بڕگە لە دەوروبەری خۆیدا ڕابێنە."
+    ],
+    "titles": [
+      "ARABIC LANGUAGE FOR ACADEMIC PURPOSE Morning",
+      "Developing Chinese Language",
+      "Interpretation",
+      "Introduction to Chinese Characters",
+      "Introduction to Comparative Turkish Languages",
+      "Kurdish language",
+      "Language and Culture",
+      "New Concept Chinese",
+      "Proficiency in Third Language (Arabic)",
+      "Text- analyzation",
+      "Arabic Language",
+      "Arabic Language (elective)",
+      "Foundations of Third Language communication",
+      "Fundamental Chinese Characters",
+      "Turkish Language and Culture (elective)"
+    ]
+  },
+  {
+    "note": [
+      "Compare changes in movement, thinking and social development across stages of life.",
+      "گۆڕانەکانی جووڵە و بیرکردنەوە و گەشەی کۆمەڵایەتی لە قۆناغەکانی ژیان بەراورد بکە."
+    ],
+    "titles": [
+      "Human Growth & Development",
+      "Human Growth & development",
+      "Human Growth & Development-Morning",
+      "Human development (elective)"
+    ]
+  },
+  {
+    "note": [
+      "Compare suppliers, production capacity and customer demand to plan how a business delivers goods or services.",
+      "دابینکەر و توانای بەرهەمهێنان و داواکاریی کڕیار بەراورد بکە بۆ دانانی پلانی گەیاندنی کاڵا یان خزمەتگوزاری."
+    ],
+    "titles": [
+      "Industrial Engineering & Management - Elective (elective)",
+      "International Business"
+    ]
+  },
+  {
+    "note": [
+      "Estimate energy available from a natural resource and compare output when local conditions change.",
+      "وزەی بەردەست لە سەرچاوەیەکی سروشتی بخەمڵێنە و بەرهەم بە گۆڕانی دۆخی شوێن بەراورد بکە."
+    ],
+    "titles": [
+      "Introduction to Green Energy",
+      "Solar Energy",
+      "Wind Energy"
+    ]
+  },
+  {
+    "note": [
+      "Read measurements of water or environmental conditions and use them to compare sites and potential hazards.",
+      "پێوانەی ئاو یان ژینگە بخوێنەوە و بۆ بەراوردی شوێن و مەترسییە ئەگەرییەکان بەکاری بهێنە."
+    ],
+    "titles": [
+      "Limnology",
+      "Natural Disaster Management",
+      "Water Quality and Quantity",
+      "Water quality and Quantity"
+    ]
+  },
+  {
+    "note": [
+      "Identify algae and related plant groups from their structures and compare where they live.",
+      "بە پێکهاتەکانیان جۆرەکانی ئەڵگا و ڕووەک بناسەوە و ژینگەکانیان بەراورد بکە."
+    ],
+    "titles": [
+      "Phycology and Archegoniate",
+      "Phycology"
+    ]
+  },
+  {
+    "note": [
+      "Trace how the eye focuses light and why a lens can correct a blurred image.",
+      "بپشکنە چاو چۆن ڕووناکی چڕ دەکاتەوە و چۆن عدەسە دەتوانێت ناڕوونیی وێنە ڕاست بکاتەوە."
+    ],
+    "titles": [
+      "Refractive Errors I"
+    ]
+  },
+  {
+    "note": [
+      "Map where people live and access services and compare how settlement patterns affect development.",
+      "شوێنی نیشتەجێبوون و دەستگەیشتن بە خزمەتگوزاری لە نەخشەدا دیاری بکە و کاریگەرییان لەسەر گەشە بەراورد بکە."
+    ],
+    "titles": [
+      "Rural Development",
+      "S0302-22 Internal Structure of City",
+      "S0302-28 Urban System"
+    ]
+  },
+  {
+    "note": [
+      "Examine a cross-border issue and compare the interests and responsibilities of the parties involved.",
+      "کێشەیەکی نێودەوڵەتی بپشکنە و بەرژەوەندی و بەرپرسیارێتیی لایەنەکان بەراورد بکە."
+    ],
+    "titles": [
+      "S0302-34 International problems"
+    ]
+  },
+  {
+    "note": [
+      "Plan cooperative outdoor activities and practise navigation, preparation and team responsibility.",
+      "چالاکیی دەرەوە بە گرووپ دابڕێژە و ئاراستەدۆزینەوە و ئامادەکاری و بەرپرسیارێتی ڕابێنە."
+    ],
+    "titles": [
+      "Scouts"
+    ]
+  },
+  {
+    "note": [
+      "Study how heating and cooling change a welded joint’s structure and mechanical properties.",
+      "بپشکنە گەرم و ساردکردنەوە چۆن پێکهاتە و تایبەتمەندیی میکانیکیی شوێنی لێکدان دەگۆڕێت."
+    ],
+    "titles": [
+      "Welding Metallurgy - Elective (elective)"
+    ]
+  },
+  {
+    "note": [
+      "Measure angles, distances and elevations to turn field observations into a scaled site plan.",
+      "گۆشە و دووری و بەرزی بپێوە تا تێبینیی مەیدانی بکەیت بە نەخشەی پێوانەدار."
+    ],
+    "titles": [
+      "Fundamentals of Survey Engineering",
+      "Fundamentals of Survey Engineering - Core"
+    ]
+  },
+  {
+    "note": [
+      "Use site and design studies to compare how a building or neighbourhood fits local needs, setting and scale.",
+      "بە لێکۆڵینەوەی شوێن و دیزاین گونجانی بینا یان گەڕەک لەگەڵ پێویستیی ناوخۆ و دەوروبەر و قەبارە بەراورد بکە."
+    ],
+    "titles": [
+      "4111 Advanced Freehand Techniques - Elective (elective)",
+      "4117 Design Methods - Core",
+      "4127 Housing - Core",
+      "4136 Smart Urban Growth - Elective (elective)",
+      "4146 Vernacular - Elective (elective)",
+      "Housing Economics (elective)"
+    ]
+  },
+  {
+    "note": [
+      "Trace structural loads through beams, columns and supports, then compare the resulting member requirements.",
+      "ڕێڕەوی بار لە تیر و ستوون و پاڵپشت بگرە و پێویستیی پارچەکان بەراورد بکە."
+    ],
+    "titles": [
+      "4115 Structure - Core",
+      "4124 Concrete Design - Elective (elective)",
+      "Reinforced Concrete Design-I"
+    ]
+  },
+  {
+    "note": [
+      "Represent a problem with a data structure or graph and compare methods for finding an efficient solution.",
+      "کێشەیەک بە پێکهاتەی داتا یان گراف پیشان بدە و ڕێگاکانی دۆزینەوەی چارەسەری کارا بەراورد بکە."
+    ],
+    "titles": [
+      "5111 Data Structures and Algorithms - Core",
+      "5136 Combinatorics and Graph Theory - Elective (elective)",
+      "5137 Optimization Methods - Elective (elective)"
+    ]
+  },
+  {
+    "note": [
+      "Turn geometric models into images through coordinates, projection and rendering.",
+      "بە کۆئۆردینات و پرۆژەکردن و ڕێندەرکردن مۆدێلی ئەندازەیی بکە بە وێنە."
+    ],
+    "titles": [
+      "5139 Computer Graphics - Elective (elective)"
+    ]
+  },
+  {
+    "note": [
+      "Study how permissions, backups and secure handling protect the confidentiality and availability of information.",
+      "بپشکنە مۆڵەت و پاشەکەوت و مامەڵەی پارێزراو چۆن نهێنی و بەردەستیی زانیاری دەپارێزن."
+    ],
+    "titles": [
+      "5148 Information Security - Elective (elective)",
+      "Information Security"
+    ]
+  },
+  {
+    "note": [
+      "Trace how computer components represent, process or exchange information and locate the role of each component.",
+      "شوێنی نوێنەرایەتی و پرۆسەکردن یان گۆڕینەوەی داتا بگرە و ڕۆڵی هەر پارچەیەک دیاری بکە."
+    ],
+    "titles": [
+      "5149 Network Principles - Elective (elective)",
+      "Computer Organization - Core",
+      "Computer Organization and Logic Designs",
+      "Information Technology Fundamentals",
+      "Logic Design - Core"
+    ]
+  },
+  {
+    "note": [
+      "Practise workplace English through job descriptions, correspondence and interview questions.",
+      "ئینگلیزیی شوێنی کار بە وەسفی کار و نامە و پرسیاری چاوپێکەوتن ڕابێنە."
+    ],
+    "titles": [
+      "English and Labor Market (elective)"
+    ]
+  },
+  {
+    "note": [
+      "Study how labelled laboratory material is documented and interpreted, comparing observations with reference examples.",
+      "تۆمارکردن و لێکدانەوەی کەرەستەی ناونیشانکراوی تاقیگە بخوێنە و تێبینی بە نموونەی سەرچاوە بەراورد بکە."
+    ],
+    "titles": [
+      "Histopathological Techniques",
+      "Lab. Technology"
+    ]
+  },
+  {
+    "note": [
+      "Compare manufacturing processes that shape materials using energy or controlled removal rather than conventional cutting.",
+      "بەراوردی پرۆسەکانی بەرهەمهێنان بکە کە بە وزە یان لابردنی کۆنترۆڵکراو شێوە بە کەرەستە دەدەن."
+    ],
+    "titles": [
+      "Nontraditional Manu - Elective (elective)"
+    ]
+  },
+  {
+    "note": [
+      "Use field observations and measurements to explain patterns in environmental resources or weather conditions.",
+      "بە تێبینیی مەیدانی و پێوانە گۆڕانی سەرچاوە ژینگەییەکان یان دۆخی کەشوهەوا ڕوون بکەرەوە."
+    ],
+    "titles": [
+      "Principles of Natural Resource",
+      "S0302-05 Elements of Weather"
+    ]
+  },
+  {
+    "note": [
+      "Examine pixels and edges to extract information, such as the outline of an object in a photo.",
+      "پیکسڵ و لێوارەکان لێک بدەرەوە بۆ دۆزینەوەی زانیاری، وەک سنووری شتێک لە وێنەدا."
+    ],
+    "titles": [
+      "5161 Image Processing - Elective (elective)",
+      "7142 Digital Image Processing - Elective (elective)"
+    ]
+  },
+  {
+    "note": [
+      "Compare the loads, ground conditions and traffic demands that determine the dimensions of a transport structure.",
+      "بار و دۆخی زەوی و داواکاریی هاتوچۆ بەراورد بکە کە ڕەهەندی پێکهاتەی گواستنەوە دیاری دەکەن."
+    ],
+    "titles": [
+      "1142 Pavement Design and Performance(Theo+Pract) - Elective (elective)",
+      "1143 Airport and Railway Engineering - Elective (elective)",
+      "1158 Tunnel Engineering - Elective (elective)",
+      "Bridge Engineering",
+      "Tunnel Engineering"
+    ]
+  },
+  {
+    "note": [
+      "Trace water flow and compare the quantity, pressure or quality requirements a proposed system must meet.",
+      "شوێنی ڕەوتی ئاو بگرە و پێویستیی بڕ و پەستان یان کوالێتی بۆ سیستەمەکە بەراورد بکە."
+    ],
+    "titles": [
+      "1147 Waste Water Engineering (Theo+Pract) - Elective (elective)",
+      "6130 Water Resource Management - Core",
+      "6139 Groundwater Engineering - Elective (elective)",
+      "6167 Design of Spillways and Stilling Basins - Elective (elective)"
+    ]
+  },
+  {
+    "note": [
+      "Draw the load path and examine how a structure transfers forces through its members and foundations.",
+      "ڕێڕەوی بار بکێشە و بپشکنە پێکهاتە چۆن هێز بە پارچە و بناغە دەگوازێتەوە."
+    ],
+    "titles": [
+      "1156 Earth Retaining Structures - Elective (elective)",
+      "6121 Theory of Structures - Core",
+      "6152 Earth Retaining Structures - Elective (elective)",
+      "Concrete Foundation Structures"
+    ]
+  },
+  {
+    "note": [
+      "Build a mathematical model of an observation and check its predictions against a second set of measurements.",
+      "مۆدێلێکی بیرکاری بۆ تێبینییەک دروست بکە و پێشبینییەکان بە کۆمەڵە پێوانەیەکی تر بپشکنە."
+    ],
+    "titles": [
+      "6149 Similitude in Engineering - Elective (elective)",
+      "7131 Adjustment Theory - Core",
+      "7148 Advanced Adjustment - Elective (elective)",
+      "Bayesian decision theory",
+      "Complex Functions",
+      "Computational Numerical - Elective (elective)",
+      "Decision Theory",
+      "Engineering &Numerical Analysis",
+      "Math III - Core",
+      "Numerical Analysis",
+      "Numerical Analysis with R Language",
+      "Principles of Statistic",
+      "Stat graphic Program",
+      "Statistic Principles",
+      "Stochastic Processes",
+      "Time Series",
+      "Time Series models"
+    ]
+  },
+  {
+    "note": [
+      "Combine field coordinates and map layers to identify locations and compare features across an area.",
+      "کۆئۆردیناتی مەیدانی و چینەکانی نەخشە پێکەوە بەکاربهێنە بۆ ناسینەوەی شوێن و بەراوردی دیاردەکان."
+    ],
+    "titles": [
+      "6125 Introduction to Geographic Information Systems (GIS) - Elective (elective)",
+      "7126 Basic Survey Instruments - Elective (elective)",
+      "7141 Geographic Information System (GIS) - Core",
+      "7147 Navigation Systems - Elective (elective)",
+      "Land Use Management",
+      "Precision Land Levelling",
+      "S0302-03 Geographical Thought",
+      "S0302-12 Fundamentals of GIS",
+      "S0302-31 Spatial Surfaces"
+    ]
+  },
+  {
+    "note": [
+      "Use software to represent a design or dataset and check the result against a specification.",
+      "بە نەرمەکاڵا دیزاین یان داتا پیشان بدە و ئەنجام بە پێوەرەکان بپشکنە."
+    ],
+    "titles": [
+      "7118 CAD - Elective (elective)",
+      "CAD & CAM - Elective (elective)",
+      "CAD - Core",
+      "MAT LAB Program",
+      "S00001Compeutr Skills",
+      "information technology management"
+    ]
+  },
+  {
+    "note": [
+      "Trace material and energy through equipment, calculating the inputs, useful output and losses.",
+      "شوێنی ماددە و وزە لە ئامێر بگرە و هاتەژوورەوە و بەرهەمی بەسوود و زیانەکان هەژمار بکە."
+    ],
+    "titles": [
+      "8115 Industrial Unit Operation I - Core",
+      "8116 Equipment Design - Core",
+      "8118 Process Modeling and Simulation - Elective (elective)",
+      "8119 Industrial Unit Operation II - Elective (elective)",
+      "8148 Fuel Technology - Elective (elective)",
+      "Energy Management - Elective (elective)",
+      "Power Cycles - Elective (elective)",
+      "Power Plants",
+      "Thermo dynamic"
+    ]
+  },
+  {
+    "note": [
+      "Compare how composition and service conditions affect a material’s strength, durability and suitability for a part.",
+      "بەراورد بکە پێکهاتە و دۆخی کار چۆن بەهێزی و خۆڕاگری و گونجاوی کەرەستە بۆ پارچەیەک دەگۆڕن."
+    ],
+    "titles": [
+      "8141 Corrosion Engineering - Core",
+      "Composite Materials - Elective (elective)",
+      "Composite materials",
+      "Corrosion Engineering - Elective (elective)",
+      "Engineering Materials",
+      "Material Science &Technology - Core",
+      "Material Selection - Elective (elective)",
+      "Materials Production Process",
+      "Nano Materials and Advanced Technology",
+      "Properties of Materials"
+    ]
+  },
+  {
+    "note": [
+      "Trace how forces, motion and controls work together in a machine and compare measured output with its intended behaviour.",
+      "پەیوەندیی هێز و جووڵە و کۆنترۆڵ لە ئامێرێک بخوێنە و ئەنجامەکە بە ڕەفتاری داواکراو بەراورد بکە."
+    ],
+    "titles": [
+      "Advanced Automotive Technology I",
+      "Advanced Automotive Technology II",
+      "Applied Industrial Robotics",
+      "Automotive Engineering - Elective (elective)",
+      "Design of Machine Parts",
+      "Eng. Mechanics/ Dynamics - Core",
+      "Fundamentals of Mechatronics - Core",
+      "Microcontrollers - Elective (elective)",
+      "Robotics Engineering - Elective (elective)",
+      "SCADA & Industrial Networking",
+      "Theory of Machine - Core",
+      "Theory of Machines",
+      "Vehicle Dynamics"
+    ]
+  },
+  {
+    "note": [
+      "Examine how devices exchange information and how distance, noise or limited capacity changes a signal.",
+      "گۆڕینەوەی زانیاریی ئامێرەکان و کاریگەریی دووری و ژاوەژاو یان سنووری توانا لەسەر سیگناڵ بخوێنە."
+    ],
+    "titles": [
+      "5108 Data Communication - Elective (elective)",
+      "Data Communication and Networking",
+      "IOT Fundamentals - Choman",
+      "Mobile Communication",
+      "Telecommunication Switching and Networks"
+    ]
+  },
+  {
+    "note": [
+      "Compare developmental or behavioural needs in case descriptions and distinguish observations from assumptions about a person.",
+      "پێویستیی گەشە یان ڕەفتار لە نموونەکان بەراورد بکە و تێبینی لە گریمانە دەربارەی کەسەکە جیا بکەرەوە."
+    ],
+    "titles": [
+      "ADHD",
+      "Addiction (elective)",
+      "Autism",
+      "Child Development (elective)",
+      "Children's Social Needs (elective)",
+      "Social Pathology",
+      "Youth's social Needs (elective)"
+    ]
+  },
+  {
+    "note": [
+      "Use supervised clinical examples to recognise observations that need documenting and questions to discuss with the care team.",
+      "بە نموونەی کلینیکیی ژێر سەرپەرشتی تێبینیی پێویست بە تۆمارکردن و پرسیار بۆ تیمی چاودێری دیاری بکە."
+    ],
+    "titles": [
+      "Clinical Research",
+      "Clinical Skills",
+      "Clinical Skills and Patient Counseling",
+      "Communicable Disease",
+      "Diagnostic imaging for physiotherapist",
+      "Equipment techniques of magnetic resonance imaging III",
+      "First Aid",
+      "Health promotion and wellness",
+      "Rotating Clinic Part1"
+    ]
+  },
+  {
+    "note": [
+      "Relate changes in cells, tissues or signalling to the functions they regulate, using diagrams and case observations.",
+      "گۆڕانی خانە و شانە یان سیگناڵدان بە کارەکانیانەوە ببەستە و وێنە و تێبینیی نموونە بەکاربهێنە."
+    ],
+    "titles": [
+      "Clinical Pathology",
+      "Endocrinology",
+      "Equine Disease",
+      "Female Fertility And Diseases 4rd",
+      "Histopathology",
+      "Inter-cellularity (elective)",
+      "Neuroscience",
+      "Phytohormones (elective)",
+      "male Fertility And Artificial Insemination"
+    ]
+  },
+  {
+    "note": [
+      "Study biological information and its applications, using published observations to distinguish an organism’s features and effects.",
+      "زانیاریی زیندەیی و بەکارهێنانەکانی بخوێنە و بە تێبینیی بڵاوکراوە تایبەتمەندی و کاریگەریی بوونەوەر جیا بکەرەوە."
+    ],
+    "titles": [
+      "Bio-fertilizer (elective)",
+      "Bioinformatics",
+      "Biotechnology",
+      "Medical Arthropodology",
+      "Medicinal Plants",
+      "Microbial Control",
+      "Microbial Toxins (elective)",
+      "Microtechniques",
+      "Pharmaceutical Biotechnology",
+      "Vaccinology Elective 3rd (elective)"
+    ]
+  },
+  {
+    "note": [
+      "Study how the composition and properties of medicinal products are identified and evaluated.",
+      "بپشکنە پێکهاتە و تایبەتمەندیی بەرهەمە دەرمانییەکان چۆن دەناسرێنەوە و هەڵدەسەنگێنرێن."
+    ],
+    "titles": [
+      "Pharmaceutical Analysis",
+      "Pharmacognosy",
+      "Pharmacognosy I M"
+    ]
+  },
+  {
+    "note": [
+      "Compare forms and expressions in the language and practise interpreting them in conversation or written passages.",
+      "شێوە و دەربڕینەکانی زمان بەراورد بکە و لێکدانەوەیان لە گفتوگۆ یان دەقی نووسراو ڕابێنە."
+    ],
+    "titles": [
+      "Academic Arabic for Law",
+      "Advanced English (elective)",
+      "Arabic (elective)",
+      "Arabic Languge 1",
+      "Arabic Languge 2",
+      "Basic Turkish",
+      "Business Chinese (elective)",
+      "Chinese (elective)",
+      "Chinese Calligraphy (elective)",
+      "Chinese Culture (elective)",
+      "Chinese Dictation (elective)",
+      "Chinese Mythology (elective)",
+      "Classical Chinese Fables (elective)",
+      "English (elective)",
+      "English Languge 1",
+      "English Languge 2",
+      "English Technical Language",
+      "French of Business",
+      "French of specific purpose (elective)",
+      "General English",
+      "Idiomatic Chinese (elective)",
+      "Introduction to Ottoman",
+      "Kurdish Languge",
+      "Language Families and Turkic Languages (elective)",
+      "Old Turkish",
+      "Othmanic Basics",
+      "Persian Language (elective)",
+      "Typology of Languages (elective)"
+    ]
+  },
+  {
+    "note": [
+      "Examine examples of language in context to see how sound, word form or usage affects meaning.",
+      "نموونەی زمان لە دەوروبەری خۆیدا بخوێنە بۆ بینینی کاریگەریی دەنگ و شێوەی وشە و بەکارهێنان لەسەر مانا."
+    ],
+    "titles": [
+      "Basic Dictation",
+      "Basic Grammatical Terms",
+      "Basic text (elective)",
+      "Dictation",
+      "Dictation (elective)",
+      "Etymology (elective)",
+      "Grammatical Terms",
+      "Idiomatic Expression 1",
+      "Language policy (elective)",
+      "Phonetic",
+      "Principles of Pragmatic (elective)",
+      "Speech Analysis (elective)",
+      "Text Analysis",
+      "Text and Discourse Analysis (elective)",
+      "The Science of Meaning",
+      "[Book Analysis (elective)"
+    ]
+  },
+  {
+    "note": [
+      "Identify the claim, evidence and reasoning in an argument and test whether a counterexample changes the conclusion.",
+      "بانگەشە و بەڵگە و هۆکار لە ئارگومێنتێک دیاری بکە و بە دژەنموونە ئەنجامەکە تاقی بکەرەوە."
+    ],
+    "titles": [
+      "Argumentation Skills (elective)",
+      "The Art of Debate (elective)",
+      "logic"
+    ]
+  },
+  {
+    "note": [
+      "Compare cultural works or practices and explain how form, context and audience shape their interpretation.",
+      "بەرهەم یان نەریتی کەلتووری بەراورد بکە و کاریگەریی شێوە و دەوروبەر و جەماوەر لە لێکدانەوەیان ڕوون بکەرەوە."
+    ],
+    "titles": [
+      "Aesthetic",
+      "Calligraphy",
+      "Civilization (elective)",
+      "Cross-Cultural Communication",
+      "Cultural Studies",
+      "Kurdistan Studies",
+      "Literarily Terms (elective)",
+      "Mythology (elective)",
+      "Narratology",
+      "Narratology (elective)",
+      "Rhythm",
+      "Rhythmic Gymnastics"
+    ]
+  },
+  {
+    "note": [
+      "Select sources, arrange recordings and edit material into a clear report for an audience.",
+      "سەرچاوە هەڵبژێرە و تۆمار ڕێک بخە و کەرەستەکان بۆ جەماوەر بکە بە ڕاپۆرتێکی ڕوون."
+    ],
+    "titles": [
+      "Audiovisual",
+      "Documentary programs (elective)",
+      "Podcast & Digital Radio",
+      "هونەری پێشكەشكاری/بەیانیان",
+      "هەواڵ/بەیانیان"
+    ]
+  },
+  {
+    "note": [
+      "Break a movement into stages and practise feedback based on balance, timing and coordination.",
+      "جووڵە دابەش بکە بۆ قۆناغ و بە هاوسەنگی و کات و هەماهەنگی تێبینی بدە."
+    ],
+    "titles": [
+      "Artistic Gymnastics",
+      "Fencing",
+      "Gymnastics",
+      "Motion Analysis",
+      "Motor Learning",
+      "Table Tennis",
+      "Tennis",
+      "Track Games",
+      "Weightlifting",
+      "Wrestling"
+    ]
+  },
+  {
+    "note": [
+      "Read the rules governing a civil matter and identify the rights, duties and evidence relevant to a fictional dispute.",
+      "یاساکانی بابەتێکی مەدەنی بخوێنەوە و ماف و ئەرک و بەڵگەی پەیوەندیدار بە ناکۆکییەکی خەیاڵی دیاری بکە."
+    ],
+    "titles": [
+      "7120 Land Law - Elective (elective)",
+      "Civil Law I: Sources of Obligation I",
+      "Civil Law I: Sources of Obligation II",
+      "Civil Law II: Rules of Obligation I",
+      "Civil Law II: Rules of Obligation II",
+      "Civil Law IV: Real Rights I",
+      "Company Law",
+      "Complementary Legislation in Private Law",
+      "Contracts & Specifications",
+      "Land Law - Core",
+      "Legal Profession Practice I: Legal Drafting"
+    ]
+  },
+  {
+    "note": [
+      "Analyse a fictional legal case, identifying the governing rule, decision maker and procedural protections.",
+      "دۆسیەیەکی خەیاڵی بخوێنە و یاسای پەیوەندیدار و بڕیاردەر و پاراستنە ڕێکارییەکان دیاری بکە."
+    ],
+    "titles": [
+      "Code of Criminal Procedure-Morning",
+      "Code of Criminal Procedure/1",
+      "Complementary Legislation in Public Law",
+      "Criminal Procedure I",
+      "Criminal Procedure II",
+      "Criminology and Penology",
+      "Law of Criminal Procedure",
+      "Law of Procedure and Evidence I",
+      "Law of Procedure and Evidence II",
+      "Legal Administration-Morning-Code of Criminal Procedure",
+      "Penal Law I",
+      "Penal Law II",
+      "Penal Law – General Part",
+      "Penal Law – Special Part",
+      "Principles of Administrative Justice I",
+      "Principles of Administrative Justice II",
+      "Principles of Criminal Investigation and Forensic Medicine",
+      "Principles of Law language (elective)"
+    ]
+  },
+  {
+    "note": [
+      "Compare how institutions, historical events and collective choices shape relations between groups and governments.",
+      "کاریگەریی دامەزراوە و ڕووداوی مێژوویی و بڕیاری کۆمەڵایەتی لەسەر پەیوەندیی گرووپ و حکومەت بەراورد بکە."
+    ],
+    "titles": [
+      "Community Development",
+      "Federalism",
+      "Genocide and Anfal (elective)",
+      "Globalism",
+      "Ideology",
+      "International Terrorism",
+      "International policy in Latin America",
+      "International_Organisations",
+      "National Security Theories",
+      "Peace Studies",
+      "Public Institutions in the Kurdistan Region",
+      "Social Change",
+      "Social Organization",
+      "Social Values",
+      "globalization"
+    ]
+  },
+  {
+    "note": [
+      "Compare sources and uses of money, then explain how cost, risk or regulation affects a financial decision.",
+      "سەرچاوە و بەکارهێنانی پارە بەراورد بکە و کاریگەریی تێچوو و مەترسی یان یاسا لەسەر بڕیاری دارایی ڕوون بکەرەوە."
+    ],
+    "titles": [
+      "Budget Law and Fiscal Policies",
+      "Cost Systems",
+      "Credit Analysis and Lending (elective)",
+      "Fainancial Statement Analysis (elective)",
+      "Money and Monetary Policy",
+      "Portfolio Management",
+      "Public Fainance"
+    ]
+  },
+  {
+    "note": [
+      "Compare the price, channel and message used to reach buyers and measure the response to an offer.",
+      "نرخ و کەناڵ و پەیامی گەیشتن بە کڕیار بەراورد بکە و وەڵامی پێشنیارێک بپێوە."
+    ],
+    "titles": [
+      "Ecommerce",
+      "Pricing Strategies (elective)",
+      "Promotion",
+      "Retail Management (elective)",
+      "كارگیری بەبازاركردن بەیانیان"
+    ]
+  },
+  {
+    "note": [
+      "Map responsibilities and resources, compare options and present an action plan with a way to measure results.",
+      "بەرپرسیارێتی و سەرچاوەکان دیاری بکە، هەڵبژاردە بەراورد بکە و پلانی کار و پێوانەی ئەنجام پێشکەش بکە."
+    ],
+    "titles": [
+      "Business Adminstration Principles",
+      "Business Consulting (elective)",
+      "Change management (elective)",
+      "Crisis Managment",
+      "Crisis management (elective)",
+      "Enterepeneurship skill development (elective)",
+      "Organization and Management of Lab",
+      "Production and operations management",
+      "Strategy Principles & Theories",
+      "إدارة الموارد البشرية _H.R.M. Morning"
+    ]
+  },
+  {
+    "note": [
+      "Design a task for a learning objective and use the learner’s response to evaluate progress and adjust teaching.",
+      "بۆ ئامانجێکی فێربوون ئەرک دابڕێژە و بە وەڵامی فێرخواز پێشکەوتن هەڵبسەنگێنە و وانە بگونجێنە."
+    ],
+    "titles": [
+      "Didactics",
+      "Evaluation Methods & Outcome Measures",
+      "Introduction to Didactics (elective)",
+      "Measurement & Evaluation",
+      "Second Language Assessment",
+      "Technology- enhanced Learning",
+      "Technology-enhanced Learning",
+      "Testing & Evaluation",
+      "Testing, Evaluating, Analyzing"
+    ]
+  },
+  {
+    "note": [
+      "Take a practical question through planning, supervised work and reflection, documenting what the evidence shows.",
+      "پرسیارێکی کرداری بە پلان و کاری ژێر سەرپەرشتی و هەڵسەنگاندندا ببە و ئەوەی بەڵگە پیشانی دەدات تۆمار بکە."
+    ],
+    "titles": [
+      "Capstone Course",
+      "Practical Training (Two Months during Summer Holiday)",
+      "Professional Development",
+      "Research-Project-6-Base",
+      "Reserch",
+      "Scientific Methodology Foundations & Principles",
+      "Student Training",
+      "Summer Training",
+      "Summer Training (Two Months during Summer Holiday)",
+      "Training"
+    ]
+  },
+  {
+    "note": [
+      "Use data and algorithms to compare candidate solutions and evaluate how well a result meets its objective.",
+      "بە داتا و ئەلگۆریتم چارەسەرەکان بەراورد بکە و گونجانی ئەنجام لەگەڵ ئامانج هەڵبسەنگێنە."
+    ],
+    "titles": [
+      "Artificial-Intelligence-3-ECTS-Base",
+      "Data Analysis",
+      "Optimization Algorithms in AI"
+    ]
+  },
+  {
+    "note": [
+      "Use mathematical models to describe the energy and behaviour of microscopic systems such as electrons in an atom.",
+      "بە مۆدێلی بیرکاری وزە و ڕەفتاری سیستەمی ورد وەک ئەلیکترۆنی ئەتۆم باس بکە."
+    ],
+    "titles": [
+      "Quantum Mechanics I",
+      "Quantum Mechanics II"
+    ]
+  },
+  {
+    "note": [
+      "Read Quranic passages closely and study the conventions used in their recitation or interpretation.",
+      "بڕگە قورئانییەکان بە وردی بخوێنەوە و بنەماکانی خوێندنەوە یان لێکدانەوەیان بخوێنە."
+    ],
+    "titles": [
+      "Qur'anic Studies (elective)",
+      "The Science of Tajweed"
+    ]
+  },
+  {
+    "note": [
+      "Plan stops, explain local sites and adapt a visit to the interests and needs of a group.",
+      "وێستگەکان دابڕێژە و شوێنەکان بناسێنە و گەشت بە پێویستی و ئارەزووی گرووپ بگونجێنە."
+    ],
+    "titles": [
+      "Tour- Guide/1"
+    ]
+  },
+  {
+    "note": [
+      "Check how a workplace records hazards, protects staff and monitors environmental effects.",
+      "بپشکنە شوێنی کار چۆن مەترسی تۆمار دەکات و ستاف و ژینگە دەپارێزێت."
+    ],
+    "titles": [
+      "HSE"
+    ]
+  },
+  {
+    "note": [
+      "Study maternal or newborn health in supervised teaching cases and identify information needed for a care handover.",
+      "لە نموونەی ژێر سەرپەرشتی تەندروستیی دایک یان ساوا بخوێنە و زانیاریی پێویستی گواستنەوەی چاودێری دیاری بکە."
+    ],
+    "titles": [
+      "زانستى منداڵى تازە بوو",
+      "زانستي مندالبوون"
+    ]
+  }
+]

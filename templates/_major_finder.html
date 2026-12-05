@@ -1,0 +1,129 @@
+<section id="find-a-major" class="major-finder" aria-labelledby="major-heading">
+    <div class="home-shell">
+        <div class="major-intro">
+            <h2 id="major-heading">{{ t("Find a major") }}</h2>
+            <p>{{ t("Explore what you could study and see how two programs compare.") }}</p>
+        </div>
+        <form class="major-search" action="{{ url_for(request.endpoint, _anchor='find-a-major') }}" method="get">
+            {% if rtl %}<input type="hidden" name="lang" value="ckb">{% endif %}
+            {% if search_query %}<input type="hidden" name="q" value="{{ search_query }}">{% endif %}
+            {% for key in major_selection %}<input type="hidden" name="compare" value="{{ key }}">{% endfor %}
+            <div class="major-search-field">
+                <label for="major-input">{{ t("Search majors") }}</label>
+                <input type="search" id="major-input" name="major" placeholder="{{ t('Try Nursing or Computer Science') }}" value="{{ major_query }}">
+                <ul id="major-options" role="listbox" aria-label="{{ t('Suggested majors') }}" hidden></ul>
+                <script type="application/json" id="major-suggestions-data">{{ major_suggestions | tojson }}</script>
+            </div>
+            <label>{{ t("University") }}
+                <select name="campus">
+                    <option value="">{{ t("All universities") }}</option>
+                    {% for university in nav_universities %}
+                        <option value="{{ university.id }}" {% if major_campus == university.id %}selected{% endif %}>{{ t(university.name) }}</option>
+                    {% endfor %}
+                </select>
+            </label>
+            <button class="major-primary" type="submit">{{ t("Search") }}</button>
+        </form>
+        <div class="major-suggestions">
+            {% for subject in ("Nursing", "Computer Science", "Accounting") %}
+                <a href="{{ finder_url(major=subject, page=1) }}"{% if major_query == subject %} aria-current="true"{% endif %}>{{ t(subject) }}</a>
+            {% endfor %}
+            {% if major_query or major_campus %}<a href="{{ finder_url(major='', campus='', page=1, browse=None) }}">{{ t("Clear filters") }}</a>{% endif %}
+            {% if not major_query and not major_campus and not request.args.get('browse') %}<a href="{{ finder_url(page=1, browse=1) }}">{{ t("Browse all majors") }}</a>{% endif %}
+        </div>
+
+        <div class="major-shortlist" id="major-shortlist" tabindex="-1">
+            <div><strong>{{ t("Compare majors") }}</strong>
+                {% if not major_selection %}<p>{{ t("Choose two programs to compare what you’ll study and where each could lead.") }}</p>{% endif %}
+            </div>
+            {% if major_selection %}
+                <ul>
+                    {% for university, college, department, careers in major_comparison %}
+                        <li><span>{{ t(department.name) }} <bdi>{{ university.short_name }}</bdi></span>
+                            <a href="{{ finder_url('major-shortlist', compare=major_selection | reject('equalto', department.id) | list) }}"
+                               aria-label="{{ t('Remove from comparison') }} — {{ t(department.name) }} ({{ university.short_name }})">&times;</a>
+                        </li>
+                    {% endfor %}
+                    {% if major_selection | length == 1 %}<li class="major-slot">{{ t("Choose one more program") }}</li>{% endif %}
+                </ul>
+            {% endif %}
+            {% if major_selection | length == 2 %}<a class="major-primary" href="#major-comparison">{{ t("See comparison") }}</a>{% endif %}
+        </div>
+
+        {% if major_query or major_campus or request.args.get('browse') %}
+        <div class="major-results-heading" id="major-results" tabindex="-1">
+            <h3>{{ t("Matching programs") if major_query or major_campus else t("Programs") }}</h3>
+            {% if major_results %}<span>{{ t("Showing {first}–{last} of {total}").format(first=major_first, last=major_last, total=major_count) }}</span>{% endif %}
+        </div>
+        {% if major_results %}
+            <ul class="major-grid">
+                {% for university, college, department in major_results %}
+                    <li class="major-card">
+                        <div class="major-campus">
+                            <img src="{{ url_for('static', filename='images/' ~ university.short_name|lower ~ '-campus.webp') }}" alt="" loading="lazy">
+                            <span dir="ltr">{{ university.short_name }}</span>
+                        </div>
+                        <div class="major-card-body">
+                            <p>{{ t(university.name) }}</p>
+                            <h4>{{ t(department.name) }}</h4>
+                            <p>{{ t(college.name) }} <span aria-hidden="true">·</span> {{ t(college.location) }}</p>
+                            <div class="major-card-actions">
+                                <a href="{{ url_for('department_detail', department_id=department.id) }}">{{ t("View program") }} <span aria-hidden="true">↗</span></a>
+                                {% include "_save_major.html" %}
+                                {% if department.id in major_selection %}
+                                    <span>{{ t("Added to comparison") }}</span>
+                                {% elif major_selection | length < 2 %}
+                                    <a href="{{ finder_url('major-shortlist', compare=major_selection + [department.id]) }}"
+                                       aria-label="{{ t('Add to comparison') }} — {{ t(department.name) }} ({{ university.short_name }})">+ {{ t("Compare") }}</a>
+                                {% endif %}
+                            </div>
+                        </div>
+                    </li>
+                {% endfor %}
+            </ul>
+            {% if major_pages > 1 %}
+                <nav class="major-pagination" aria-label="{{ t('Program results pages') }}">
+                    {% if major_page > 1 %}<a href="{{ finder_url('major-results', page=major_page - 1) }}">{{ t("Previous") }}</a>{% endif %}
+                    <span>{{ t("Page") }} {{ major_page }} {{ t("of") }} {{ major_pages }}</span>
+                    {% if major_page < major_pages %}<a href="{{ finder_url('major-results', page=major_page + 1) }}">{{ t("Next") }}</a>{% endif %}
+                </nav>
+            {% endif %}
+        {% else %}
+            <p class="major-empty">{{ t("No programs match. Try a different major or university.") }}</p>
+        {% endif %}
+        {% endif %}
+
+        {% if major_selection | length == 2 %}
+            <section id="major-comparison" class="major-comparison" tabindex="-1" aria-labelledby="major-comparison-heading">
+                <h3 id="major-comparison-heading">{{ t("Your shortlist") }}</h3>
+                <div class="major-comparison-grid">
+                    {% for university, college, department, careers in major_comparison %}
+                        {% set guide = department.study_guide %}
+                        <article class="major-compare-card">
+                            <p>{{ t(university.name) }} · {{ t(college.location) }}</p>
+                            <h4>{{ t(department.name) }}</h4>
+                            <p>{{ t(college.name) }}</p>
+                            {% if department.awards %}
+                                <p class="major-qualification">{{ department.awards | map('translate') | join(' / ') }}</p>
+                            {% endif %}
+                            <h5>{{ t("Study topics") if guide.topics else t("Sample courses") }}</h5>
+                            <ul class="major-tags">
+                                {% for course in guide.courses[:4] %}<li>{{ course[1 if rtl else 0] }}</li>{% endfor %}
+                            </ul>
+                            <h5>{{ t("Picture yourself doing this") }}</h5>
+                            <p>{{ guide.example[1 if rtl else 0] }}</p>
+                            {% if careers %}
+                                <h5>{{ t("Career paths") }}</h5>
+                                <ul class="major-tags">
+                                    {% for role in careers[:3] %}<li>{{ (role.ckb if rtl else role.en)[0] }}</li>{% endfor %}
+                                </ul>
+                            {% endif %}
+                            <a class="major-program-link" href="{{ url_for('department_detail', department_id=department.id) }}">{{ t("View program") }} <span aria-hidden="true">↗</span></a>
+                            {% include "_save_major.html" %}
+                        </article>
+                    {% endfor %}
+                </div>
+            </section>
+        {% endif %}
+    </div>
+</section>

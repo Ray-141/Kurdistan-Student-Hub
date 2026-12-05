@@ -1,0 +1,930 @@
+{
+  "College of Science": {
+    "Biology": {
+      "name_ckb": "زیندەناسی",
+      "source": "https://science.su.edu.krd/departments/biology/course-book",
+      "courses": [
+        ["Zoology I", "ئاژەڵناسی ١"],
+        ["Botany I", "ڕووەکناسی ١"],
+        ["Biostatistics", "ئاماری زیندەیی"]
+      ],
+      "example": ["Compare drawings of two living things and use their visible structures to explain one difference between them.", "وێنەی دوو بوونەوەری زیندوو بەراورد بکە و بە پێکهاتە دیارەکانیان جیاوازییەک ڕوون بکەرەوە."],
+      "program": "General Biology"
+    },
+    "Chemistry": {
+      "name_ckb": "کیمیا",
+      "source": "https://science.su.edu.krd/ku/departments/chemistry/course-book",
+      "courses": [
+        ["Safety and Chemical Hazards", "سەلامەتی و مەترسییە کیمیاییەکان"],
+        ["Environmental Chemistry", "کیمیای ژینگەیی"],
+        ["Volumetric Analysis", "شیکاریی قەبارەیی"]
+      ],
+      "example": ["Compare two measurement results for the same sample. How would you report the difference and its uncertainty?", "دوو ئەنجامی پێوانەکردن بۆ هەمان نموونە بەراورد بکە. جیاوازییەکە و ئاستی نادڵنیاییەکەی چۆن تۆمار دەکەیت؟"]
+    },
+    "Computer Science and Information Technology": {
+      "name_ckb": "زانستی کۆمپیوتەر و تەکنەلۆژیای زانیاری",
+      "source": "https://science.su.edu.krd/departments/computer-science-and-information-technology/course-book",
+      "courses": [
+        ["Database", "بنکەدراوە"],
+        ["Web Programming", "بەرنامەسازیی وێب"],
+        ["Operating System", "سیستەمی کارپێکردن"]
+      ],
+      "example": ["A library tracks loans on paper. Design a table that lets staff find which books are due back today.", "کتێبخانەیەک خواستنی کتێب لەسەر کاغەز تۆمار دەکات. خشتەیەک دابڕێژە بۆ دۆزینەوەی ئەو کتێبانەی ئەمڕۆ دەبێت بگەڕێنرێنەوە."]
+    },
+    "Earth Sciences and Petroleum": {
+      "name_ckb": "زانستەکانی زەوی و نەوت",
+      "source": "https://academics.su.edu.krd/public/profiles/hassan.kakameen/teaching/teaching-25-51819-1716737228-1.pdf#page=1",
+      "program": "2023–2024",
+      "courses": [
+        ["Ductile Structural Geology (Theory)", "جیۆلۆژیای پێکهاتەیی شێوەگۆڕی نەرم (تیۆری)"]
+      ],
+      "example": ["Sketch a fold in a rock layer and explain what its shape can tell you about how the rock was deformed.", "چەمانەوەی چینێکی بەرد بکێشە و بڵێ شێوەکەی چی دەربارەی گۆڕانی بەردەکە دەردەخات."]
+    },
+    "Environmental Sciences and Health": {
+      "name_ckb": "زانستەکانی ژینگە و تەندروستی",
+      "source": "https://science.su.edu.krd/sites/science/files/wp-uploads/2026/09/Salahaddin_University_Environmental_Science_and_Health_Programme_Catalogue_2026-2027_COMPLETED.pdf#page=7",
+      "program": "2026–2027",
+      "courses": [
+        ["Limnology", "زانستی ئاوە ناوخۆییەکان"],
+        ["Water Pollution", "پیسبوونی ئاو"],
+        ["Soil Pollution", "پیسبوونی خاک"]
+      ],
+      "example": ["Compare readings from two water sampling sites and decide which difference is worth following up.", "پێوانەکان لە دوو شوێنی وەرگرتنی نموونەی ئاو بەراورد بکە و دیاری بکە کام جیاوازی پێویستی بە لێکۆڵینەوەی زیاتر هەیە."]
+    },
+    "Mathematics": {
+      "name_ckb": "بیرکاری",
+      "source": "https://science.su.edu.krd/ku/departments/mathematics/course-book",
+      "courses": [
+        ["Calculus I", "کالکولەس ١"],
+        ["Linear Algebra I", "ئەڵجەبرای هێڵی ١"],
+        ["Introduction to Probability", "پێشەکیی ئەگەر"]
+      ],
+      "example": ["Test a mathematical statement on several examples, then decide what a proof would need to establish for every case.", "چەند نموونەیەک بۆ دەربڕینێکی بیرکاری تاقی بکەرەوە، پاشان دیاری بکە سەلماندن بۆ هەموو حاڵەتەکان چی دەوێت."]
+    },
+    "Physics": {
+      "name_ckb": "فیزیا",
+      "source": "https://science.su.edu.krd/sites/science/files/wp-uploads/2026/09/Sem7-9-Semiconductor-Physics.pdf",
+      "courses": [
+        ["Semiconductor Physics", "فیزیای نیمچەگەیەنەرەکان"],
+        ["Medical Optics (2023–2024)", "ئۆپتیکی پزیشکی (٢٠٢٣–٢٠٢٤)", "https://academics.su.edu.krd/public/profiles/shaida.kakil/teaching/teaching-325-43713-1716140983-1.pdf"],
+        ["Principles of Nuclear Physics (2023–2024)", "بنەماکانی فیزیای ناوکی (٢٠٢٣–٢٠٢٤)", "https://academics.su.edu.krd/public/profiles/mohamm.hussein/teaching/teaching-186-52417-1716833529-1.pdf"]
+      ],
+      "example": ["Draw how a semiconductor device responds to a change in voltage and compare it with a sample graph.", "وەڵامی پارچەیەکی نیمچەگەیەنەر بە گۆڕینی ڤۆڵتیە بکێشە و بە نموونەی هێڵکارییەک بەراوردی بکە."]
+    }
+  },
+  "College of Engineering": {
+    "Aircraft Engineering": {
+      "name_ckb": "ئەندازیاریی فڕۆکە",
+      "source": "https://engineering.su.edu.krd/aircraft-engineering/",
+      "courses": [
+        ["Introduction to Aerospace Engineering", "پێشەکیی ئەندازیاریی ئاسمان و بۆشایی"],
+        ["Aircraft Design and Maintenance", "دیزاین و چاکسازیی فڕۆکە"],
+        ["Aircraft Stability and Control", "جێگیری و کۆنترۆڵی فڕۆکە"]
+      ],
+      "example": ["Sketch the forces on an aircraft in steady flight and explain how they balance.", "هێزەکانی سەر فڕۆکەیەک لە فڕینێکی جێگیردا بکێشە و ڕوون بکەرەوە چۆن هاوسەنگ دەبن."]
+    },
+    "Architectural Engineering": {
+      "name_ckb": "ئەندازیاریی تەلارسازی",
+      "source": "https://engineering.su.edu.krd/ar/departments/architectural/course-book",
+      "courses": [
+        ["Architecture Design I", "دیزاینی تەلارسازی ١"],
+        ["Freehand Drawings", "وێنەکێشانی دەستی"],
+        ["Building Materials & Construction", "کەرەستە و دروستکردنی بینا"]
+      ],
+      "example": ["Sketch a small room in plan and in three dimensions. Can someone locate the same doorway in both views?", "ژوورێکی بچووک لە سەرەوە و بە سێ ڕەهەند بکێشە. ئایا کەسێک دەتوانێت هەمان دەرگا لە هەردوو وێنەکەدا بدۆزێتەوە؟"]
+    },
+    "Chemical and Petrochemical Engineering": {
+      "name_ckb": "ئەندازیاریی کیمیا و پەتڕۆکیمیا",
+      "source": "https://engineering.su.edu.krd/departments/chemical-and-petrochemical-engineering/course-book",
+      "courses": [
+        ["General Chemistry", "کیمیای گشتی"],
+        ["Organic Chemistry", "کیمیای ئۆرگانی"],
+        ["Engineering Mechanics and Strength of Materials", "میکانیکی ئەندازیاری و بەرگریی کەرەستەکان"]
+      ],
+      "example": ["Compare two measurement results for the same sample. How would you report the difference and its uncertainty?", "دوو ئەنجامی پێوانەکردن بۆ هەمان نموونە بەراورد بکە. جیاوازییەکە و ئاستی نادڵنیاییەکەی چۆن تۆمار دەکەیت؟"]
+    },
+    "Civil Engineering": {
+      "name_ckb": "ئەندازیاریی شارستانی",
+      "source": "https://engineering.su.edu.krd/departments/civil/course-book",
+      "courses": [
+        ["Engineering Mechanics I", "میکانیکی ئەندازیاری ١"],
+        ["Engineering Drawing", "نەخشەکێشانی ئەندازیاری"],
+        ["Engineering Geology", "جیۆلۆژیای ئەندازیاری"]
+      ],
+      "example": ["Sketch the forces on a beam resting on two supports. Where does its weight go?", "هێزەکان لەسەر تیرێک بکێشە کە لەسەر دوو پاڵپشت دانراوە. کێشەکەی چۆن دابەش دەبێت؟"]
+    },
+    "Dams and Water Resources Engineering": {
+      "name_ckb": "ئەندازیاریی بەنداو و سەرچاوەکانی ئاو",
+      "source": "https://engineering.su.edu.krd/departments/dams-and-water-resources-engineering/course-book",
+      "courses": [
+        ["Construction Materials", "کەرەستەکانی بیناسازی"],
+        ["Introduction to Water Resources Engineering", "پێشەکیی ئەندازیاریی سەرچاوەکانی ئاو"],
+        ["Engineering Geology", "جیۆلۆژیای ئەندازیاری"]
+      ],
+      "example": ["Trace water across a valley map. Where would a change in the river level affect the surrounding land?", "ڕێڕەوی ئاو لە نەخشەی دۆڵێکدا دیاری بکە. گۆڕانی ئاستی ڕووبار لە کوێ کاریگەری لەسەر زەوییەکانی دەوروبەر دەبێت؟"]
+    },
+    "Electrical Engineering": {
+      "name_ckb": "ئەندازیاریی کارەبا",
+      "source": "https://engineering.su.edu.krd/departments/electrical-engineering-department/course-book",
+      "courses": [
+        ["Electrical Circuits I", "بازنە کارەباییەکان ١"],
+        ["Physical Electronics", "ئەلیکترۆنیاتی فیزیایی"],
+        ["Electrical CAD", "دیزاینی کارەبایی بە کۆمپیوتەر"]
+      ],
+      "example": ["Follow a signal across a circuit diagram and predict which output changes when one input switches.", "ڕێڕەوی سیگناڵێک لە نەخشەی بازنەیەکدا بەدوادا بچۆ و پێشبینی بکە گۆڕینی هاتنەژوورەوەیەک کام دەرچوون دەگۆڕێت."]
+    },
+    "Geomatics (Surveying) Engineering": {
+      "name_ckb": "ئەندازیاریی جیۆماتیک (ڕووپێوی)",
+      "source": "https://engineering.su.edu.krd/departments/geomatics/course-book",
+      "courses": [
+        ["Fundamentals of Survey Engineering", "بنەماکانی ئەندازیاریی ڕووپێوی"],
+        ["Plane Surveying", "ڕووپێوی تەخت"],
+        ["Engineering Drawing", "نەخشەکێشانی ئەندازیاری"]
+      ],
+      "example": ["Turn a set of distances and angles into a plan of a plot of land. Do the boundaries meet?", "کۆمەڵێک دووری و گۆشە بگۆڕە بۆ نەخشەی پارچە زەوییەک. ئایا سنوورەکان بە یەک دەگەن؟"]
+    },
+    "Mechanical and Mechatronics Engineering": {
+      "name_ckb": "ئەندازیاریی میکانیک و میکاترۆنیکس",
+      "source": "https://engineering.su.edu.krd/departments/mechanical-and-mechatronics-engineering-department/course-book",
+      "courses": [
+        ["Production Engineering", "ئەندازیاریی بەرهەمهێنان"],
+        ["Mechanical Drawing and 3D Graphics", "نەخشەکێشانی میکانیکی و گرافیکی سێ‌ڕەهەندی"],
+        ["Statics", "ستاتیک"]
+      ],
+      "example": ["Turn a sketch of a moving part into a drawing with dimensions. Which measurements would a maker need?", "سکێچێکی پارچەیەکی جووڵاو بگۆڕە بۆ نەخشەیەک بە قەبارەکانەوە. دروستکەر پێویستی بە کام پێوانانە هەیە؟"]
+    },
+    "Software Engineering": {
+      "name_ckb": "ئەندازیاریی نەرمەکاڵا",
+      "source": "https://engineering.su.edu.krd/ar/departments/software-and-informatics-engineering/course-book",
+      "courses": [
+        ["Software Engineering Principles", "بنەماکانی ئەندازیاریی نەرمەکاڵا"],
+        ["Database Design", "دیزاینی بنکەدراوە"],
+        ["Software Design and Modeling", "دیزاین و مۆدێلکردنی نەرمەکاڵا"]
+      ],
+      "example": ["A student needs to change a bus booking. Sketch the feature and decide what to test if two people try to book the last seat.", "خوێندکارێک دەیەوێت حجزی پاسەکەی بگۆڕێت. خزمەتگوزارییەکە بکێشە و بڵێ ئەگەر دوو کەس هەمان کورسیی کۆتایی بخوازن چی تاقی دەکەیتەوە."]
+    }
+  },
+  "College of Agricultural Engineering Sciences": {
+    "Agritourism": {
+      "name_ckb": "گەشتیاریی کشتوکاڵی",
+      "source": "https://agriculture.su.edu.krd/ku/departments/agritourism/course-book",
+      "courses": [
+        ["Hospitality Management in AgriTourism", "بەڕێوەبردنی میوانداری لە گەشتیاریی کشتوکاڵیدا"],
+        ["Floral Design", "دیزاینی گوڵ"],
+        ["Natural Disaster Management", "بەڕێوەبردنی کارەساتە سروشتییەکان"]
+      ],
+      "example": ["Plan a walking tour with three stops. How would you explain each place to someone visiting for the first time?", "گەشتێکی پیاسە بە سێ وێستگەوە پلان بکە. هەر شوێنێک چۆن بۆ میوانێکی تازە ڕوون دەکەیتەوە؟"]
+    },
+    "Animal Resources": {
+      "name_ckb": "سامانە ئاژەڵییەکان",
+      "source": "https://agriculture.su.edu.krd/ku/departments/animal-production-health/course-book",
+      "courses": [
+        ["Animal Genetics", "بۆماوەزانیی ئاژەڵ"],
+        ["Feed and Feeding Technology", "تەکنەلۆژیای ئالیک و خۆراکدان"],
+        ["Poultry Management Technology", "تەکنەلۆژیای بەڕێوەبردنی باڵندەداری"]
+      ],
+      "example": ["Compare the nutrition labels on two animal feeds and identify the differences you would investigate.", "زانیارییە خۆراکییەکانی دوو جۆر ئالیکی ئاژەڵ بەراورد بکە و دیاری بکە لە کام جیاوازی دەکۆڵیتەوە."]
+    },
+    "Field Crops and Medicinal Plants": {
+      "name_ckb": "بەرهەمە کێڵگەییەکان و ڕووەکە دەرمانییەکان",
+      "source": "https://agriculture.su.edu.krd/field-crops-and-medicinal-plants/",
+      "courses": [
+        ["Principles of Field Crops", "بنەماکانی بەرهەمە کێڵگەییەکان"],
+        ["Ethnobotany", "ڕووەکناسیی گەلی"],
+        ["Plant Genetics", "بۆماوەزانیی ڕووەک"]
+      ],
+      "example": ["Compare yield records for two crop varieties grown on the same farm. What else would you need to know about the plots?", "تۆماری بەرهەمی دوو جۆری تۆو لە هەمان کێڵگەدا بەراورد بکە. چی تر دەبێت دەربارەی پارچە زەوییەکان بزانیت؟"]
+    },
+    "Fish Health and Production": {
+      "name_ckb": "تەندروستی و بەرهەمهێنانی ماسی",
+      "source": "https://agriculture.su.edu.krd/ku/departments/fish-health-and-production/course-book",
+      "courses": [
+        ["Fish Taxonomy", "پۆلێنکردنی ماسی"],
+        ["Fish Ecology", "ئیکۆلۆژیای ماسی"],
+        ["Water Quality and Quantity", "جۆر و بڕی ئاو"]
+      ],
+      "example": ["Compare growth records from two fish ponds. What further observations would help explain the difference?", "تۆماری گەشەی ماسی لە دوو حەوزدا بەراورد بکە. چ تێبینییەکی تر یارمەتیت دەدات جیاوازییەکە ڕوون بکەیتەوە؟"]
+    },
+    "Food Science and Technology": {
+      "name_ckb": "زانست و تەکنەلۆژیای خۆراک",
+      "source": "https://agriculture.su.edu.krd/ku/departments/food-science-and-technology/course-book",
+      "courses": [
+        ["Food Chemistry", "کیمیای خۆراک"],
+        ["Fruits and Vegetables Processing", "پرۆسێسکردنی میوە و سەوزە"],
+        ["Food Sustainability and Waste Management", "بەردەوامیی خۆراک و بەڕێوەبردنی پاشماوە"]
+      ],
+      "example": ["Follow a food product from delivery to storage. Where would you check its condition and record what you saw?", "بەدوای بەرهەمێکی خۆراکیدا بچۆ لە گەیاندنەوە تا کۆگاکردن. لە کوێ دۆخەکەی دەپشکنیت و تێبینییەکانت تۆمار دەکەیت؟"]
+    },
+    "Forestry": {
+      "name_ckb": "دارستانناسی",
+      "source": "https://agriculture.su.edu.krd/ku/departments/forestry/course-book",
+      "courses": [
+        ["Forest Inventory", "سەرژمێریی دارستان"],
+        ["Forest Soil", "خاکی دارستان"],
+        ["Forest Ecology", "ئیکۆلۆژیای دارستان"]
+      ],
+      "example": ["Use a map of woodland to choose areas to monitor and explain what changes you would record.", "لەسەر نەخشەی دارستانێک ناوچەکان بۆ چاودێری هەڵبژێرە و بڵێ چ گۆڕانێک تۆمار دەکەیت."]
+    },
+    "Horticulture and Landscape Design": {
+      "name_ckb": "باخداری و دیزاینی دیمەن",
+      "source": "https://agriculture.su.edu.krd/horticulture-and-landscape-design/",
+      "courses": [
+        ["Seed Science and Technology", "زانست و تەکنەلۆژیای تۆو"],
+        ["Horticulture Plant Ecology", "ئیکۆلۆژیای ڕووەکی باخداری"],
+        ["Irrigation Engineering System", "سیستەمی ئەندازیاریی ئاودێری"]
+      ],
+      "example": ["Lay out a shaded path across a school courtyard. Where would you plant trees, and why there?", "ڕێچکەیەکی سێبەردار بۆ حەوشەی قوتابخانەیەک دیزاین بکە. دارەکان لە کوێ دەچێنیت و بۆچی؟"]
+    },
+    "Plant Protection": {
+      "name_ckb": "پاراستنی ڕووەک",
+      "source": "https://agriculture.su.edu.krd/ku/departments/plant-protection/course-book",
+      "courses": [
+        ["Principles of Plant Protection", "بنەماکانی پاراستنی ڕووەک"],
+        ["Agricultural Biodiversity", "فرەچەشنیی زیندەیی لە کشتوکاڵدا"],
+        ["Principles of Entomology", "بنەماکانی مێرووناسی"]
+      ],
+      "example": ["Compare yield records for two crop varieties grown on the same farm. What else would you need to know about the plots?", "تۆماری بەرهەمی دوو جۆری تۆو لە هەمان کێڵگەدا بەراورد بکە. چی تر دەبێت دەربارەی پارچە زەوییەکان بزانیت؟"]
+    },
+    "Soil and Water Management": {
+      "name_ckb": "بەڕێوەبردنی خاک و ئاو",
+      "source": "https://agriculture.su.edu.krd/departments/soil-and-water/course-book",
+      "courses": [
+        ["Soil Physics", "فیزیای خاک"],
+        ["Water Resources Management", "بەڕێوەبردنی سەرچاوەکانی ئاو"],
+        ["Irrigation System Management", "بەڕێوەبردنی سیستەمی ئاودێری"]
+      ],
+      "example": ["Compare how two soils hold water. What would that change about an irrigation plan for the same crop?", "بەراورد بکە دوو جۆر خاک چۆن ئاو ڕادەگرن. ئەمە چ گۆڕانێک لە پلانی ئاودێریی هەمان بەرهەمدا دروست دەکات؟"]
+    }
+  },
+  "College of Education": {
+    "Arabic Language": {
+      "name_ckb": "زمانی عەرەبی",
+      "source": "https://education.su.edu.krd/departments/arabic-language",
+      "topics": true,
+      "courses": [
+        ["Arabic language and literature", "زمان و ئەدەبی عەرەبی"],
+        ["Teaching Arabic in secondary schools", "وانەوتنەوەی عەرەبی لە قوتابخانە ناوەندی و ئامادەییەکان"]
+      ],
+      "example": ["Choose a line of poetry and explain how its word forms and word order shape the meaning.", "دێڕە شیعرێک هەڵبژێرە و ڕوون بکەرەوە چۆن شێوە و ڕیزبەندیی وشەکان ماناکە دادەڕێژن."]
+    },
+    "Biology": {
+      "name_ckb": "زیندەناسی",
+      "source": "https://academics.su.edu.krd/public/profiles/sazan.maulud/teaching/teaching-1041-15585-1716490517-1.pdf#page=1",
+      "program": "2023–2024",
+      "courses": [
+        ["General Virology", "ڤایرۆسناسیی گشتی"]
+      ],
+      "example": ["Explain to a school class how a virus differs from a living cell, using a labelled drawing.", "بە وێنەیەکی ناونیشانکراو بۆ قوتابیانی پۆلێک ڕوون بکەرەوە ڤایرۆس لە چییەوە لە خانەی زیندوو جیاوازە."]
+    },
+    "Chemistry": {
+      "name_ckb": "کیمیا",
+      "source": "https://academics.su.edu.krd/public/profiles/aveen.jalal/teaching/teaching-920-61420-1749637457-1.pdf#page=1",
+      "program": "2024–2025",
+      "courses": [
+        ["Theoretical Analytical Chemistry", "کیمیای شیکاریی تیۆری"]
+      ],
+      "example": ["Compare two measurement results for the same sample. How would you report the difference and its uncertainty?", "دوو ئەنجامی پێوانەکردن بۆ هەمان نموونە بەراورد بکە. جیاوازییەکە و ئاستی نادڵنیاییەکەی چۆن تۆمار دەکەیت؟"]
+    },
+    "Educational and Psychological Counseling": {
+      "name_ckb": "ڕێنمایی پەروەردەیی و دەروونی",
+      "source": "https://education.su.edu.krd/departments/educational-and-psychological-counseling",
+      "topics": true,
+      "courses": [
+        ["Educational guidance", "ڕێنمایی پەروەردەیی"],
+        ["Psychological counseling", "ڕاوێژکاریی دەروونی"]
+      ],
+      "example": ["Imagine a pupil who has stopped joining group work. What open questions would help you understand their experience?", "قوتابییەک لەبەرچاو بگرە کە چیتر بەشداری کاری گرووپی ناکات. چ پرسیارێکی کراوە یارمەتیت دەدات لە ئەزموونەکەی تێبگەیت؟"]
+    },
+    "English Language": {
+      "name_ckb": "زمانی ئینگلیزی",
+      "source": "https://education.su.edu.krd/departments/english-language/course-book",
+      "courses": [
+        ["Pronunciation", "تەلەفوز"],
+        ["Introduction to TESOL", "پێشەکیی فێرکردنی ئینگلیزی بە قسەکەرانی زمانانی تر"],
+        ["Listening and Speaking", "گوێگرتن و قسەکردن"]
+      ],
+      "example": ["Design a five-minute listening activity and decide how a learner could show they understood the speaker.", "چالاکییەکی پێنج خولەکی بۆ گوێگرتن دابڕێژە و دیاری بکە فێرخواز چۆن دەریدەخات کە لە قسەکەر تێگەیشتووە."]
+    },
+    "Kurdish Language": {
+      "name_ckb": "زمانی کوردی",
+      "source": "https://education.su.edu.krd/departments/kurdish-language",
+      "topics": true,
+      "courses": [
+        ["Kurdish language", "زمانی کوردی"],
+        ["Kurdish literature", "ئەدەبی کوردی"],
+        ["Teaching Kurdish in schools", "فێرکردنی کوردی لە قوتابخانەکان"]
+      ],
+      "example": ["Listen to two tellings of a folk story. Note how a word’s sound or meaning changes between them.", "گوێ لە دوو گێڕانەوەی چیرۆکێکی میللی بگرە. تێبینی بکە چۆن دەنگ یان مانای وشەیەک لە نێوانیاندا دەگۆڕێت."]
+    },
+    "Mathematics": {
+      "name_ckb": "بیرکاری",
+      "source": "https://education.su.edu.krd/wp-content/uploads/2026/10/Ordinary-Differential-Equations-I.pdf",
+      "courses": [
+        ["Ordinary Differential Equations I", "هاوکێشە دیفرانسییە ئاساییەکان ١"]
+      ],
+      "example": ["Test a mathematical statement on several examples, then decide what a proof would need to establish for every case.", "چەند نموونەیەک بۆ دەربڕینێکی بیرکاری تاقی بکەرەوە، پاشان دیاری بکە سەلماندن بۆ هەموو حاڵەتەکان چی دەوێت."]
+    },
+    "Physics": {
+      "name_ckb": "فیزیا",
+      "source": "https://education.su.edu.krd/wp-content/uploads/2026/11/Physics-Catalogue-6-PEO-6PLO-1.pdf#page=4",
+      "courses": [
+        ["Classical Mechanics", "میکانیکی کلاسیکی"],
+        ["Geometrical Optics", "ئۆپتیکی ئەندازەیی"],
+        ["Heat and Thermodynamics", "گەرما و تێرمۆدینامیک"]
+      ],
+      "example": ["Sketch the motion of a swinging object and compare your prediction with measurements over time.", "جووڵەی تەنێکی لەنگەردار بکێشە و پێشبینییەکەت بە پێوانەکان لە ماوەی کاتدا بەراورد بکە."]
+    },
+    "Special Education": {
+      "name_ckb": "پەروەردەی تایبەت",
+      "source": "https://education.su.edu.krd/departments/special-education",
+      "topics": true,
+      "courses": [
+        ["Supporting learners with disabilities", "پشتیوانیی فێرخوازانی خاوەن پێداویستیی تایبەت"],
+        ["Teaching pupils with exceptional learning needs", "فێرکردنی قوتابیانی خاوەن پێداویستیی فێربوونی جیاواز"]
+      ],
+      "example": ["Adapt one classroom activity so a pupil can take part using either pictures or speech.", "چالاکییەکی پۆل بگونجێنە بۆ ئەوەی قوتابی بتوانێت بە وێنە یان بە قسە بەشداری بکات."]
+    },
+    "Syriac Language": {
+      "name_ckb": "زمانی سریانی",
+      "source": "https://academics.su.edu.krd/public/profiles/luma.khudher/teaching/teaching-3191-45538-1744057232-1.pdf#page=1",
+      "program": "2024–2025",
+      "courses": [
+        ["Syriac Literature 1", "ئەدەبی سریانی ١"]
+      ],
+      "example": ["Read a short story twice, once for the events and once for the narrator’s choice of words. How does the second reading change it?", "چیرۆکێکی کورت دوو جار بخوێنەوە، جارێک بۆ ڕووداوەکان و جارێک بۆ وشەکانی گێڕەرەوە. خوێندنەوەی دووەم چیت بۆ دەردەخات؟"]
+    }
+  },
+  "College of Administration and Economics": {
+    "Accounting": {
+      "name_ckb": "ژمێریاری",
+      "source": "https://adminecon.su.edu.krd/departments/accounting/course-book",
+      "courses": [
+        ["Principles of Accounting 1", "بنەماکانی ژمێریاری ١"],
+        ["Financial Mathematics", "بیرکاریی دارایی"],
+        ["Principles of Statistics", "بنەماکانی ئامار"]
+      ],
+      "example": ["Use a small shop’s sample receipts to separate sales from expenses and explain the month’s balance.", "بە نموونەی پسوڵەکانی دووکانێک، فرۆشتن لە خەرجی جیا بکەرەوە و باڵانسی مانگەکە ڕوون بکەرەوە."]
+    },
+    "Administration": {
+      "name_ckb": "کارگێڕی",
+      "source": "https://adminecon.su.edu.krd/departments/administration/course-book",
+      "courses": [
+        ["Principles of Business Administration 1", "بنەماکانی کارگێڕیی کار ١"],
+        ["Principles of Accounting 1", "بنەماکانی ژمێریاری ١"],
+        ["Principles of Statistics", "بنەماکانی ئامار"]
+      ],
+      "example": ["A shop expects twice as many customers on Friday. Plan staffing and explain how you would know the plan worked.", "دووکانێک چاوەڕوانی دوو ئەوەندە کڕیارە لە هەینی. کارمەندەکان دابەش بکە و ڕوون بکەرەوە چۆن دەزانیت پلانەکە سەرکەوتوو بووە."]
+    },
+    "Economics": {
+      "name_ckb": "ئابووری",
+      "source": "https://adminecon.su.edu.krd/departments/economics/course-book",
+      "courses": [
+        ["Principles of Economics I", "بنەماکانی ئابووری ١"],
+        ["Principles of Statistics", "بنەماکانی ئامار"],
+        ["Principles of Accounting", "بنەماکانی ژمێریاری"]
+      ],
+      "example": ["A market stall changes its price. What data would you need to tell whether demand changed as well?", "فرۆشیارێک نرخەکەی دەگۆڕێت. چ داتایەکت دەوێت بۆ ئەوەی بزانیت داواکاریش گۆڕاوە؟"]
+    },
+    "Finance and Banking": {
+      "name_ckb": "دارایی و بانکداری",
+      "source": "https://adminecon.su.edu.krd/departments/financial-banking/course-book",
+      "courses": [
+        ["Principles of Statistics", "بنەماکانی ئامار"],
+        ["Principles of Accounting 1", "بنەماکانی ژمێریاری ١"],
+        ["Principles of Finance", "بنەماکانی دارایی"]
+      ],
+      "example": ["Compare two ways to finance a shop’s expansion. How would a change in interest rates affect each option?", "دوو ڕێگای دابینکردنی پارە بۆ فراوانکردنی دووکانێک بەراورد بکە. گۆڕانی ڕێژەی سوود چ کاریگەرییەکی لەسەر هەر کامیان هەیە؟"]
+    },
+    "Marketing Management": {
+      "name_ckb": "بەڕێوەبردنی بازاڕگەری",
+      "source": "https://adminecon.su.edu.krd/departments/marketing/course-book",
+      "courses": [
+        ["Marketing Ethics", "ڕەوشتی بازاڕگەری"],
+        ["Customer Behaviors", "ڕەفتاری کڕیاران"],
+        ["Digital Marketing", "بازاڕگەریی دیجیتاڵ"]
+      ],
+      "example": ["Choose two audiences for the same product. How would you change the message for each?", "دوو گرووپی کڕیار بۆ هەمان بەرهەم هەڵبژێرە. پەیامەکە چۆن بۆ هەر کامیان دەگۆڕیت؟"]
+    },
+    "Statistics and Informatics": {
+      "name_ckb": "ئامار و ئینفۆرماتیک",
+      "source": "https://adminecon.su.edu.krd/departments/statistics/course-book",
+      "courses": [
+        ["Statistical Methods", "میتۆدە ئامارییەکان"],
+        ["Advanced Mathematics", "بیرکاریی پێشکەوتوو"],
+        ["Principle of Statistics", "بنەمای ئامار"]
+      ],
+      "example": ["Two classes have the same average mark. Plot their scores and explain what the average hides.", "دوو پۆل هەمان تێکڕای نمرەیان هەیە. نمرەکانیان لە هێڵکارییەک پیشان بدە و بڵێ تێکڕاکە چی دەرناخات."]
+    }
+  },
+  "College of Law": {
+    "Law": {
+      "name_ckb": "یاسا",
+      "source": "https://law.su.edu.krd/departments/law/course-book",
+      "courses": [
+        ["Introduction to the Study of Law", "پێشەکیی خوێندنی یاسا"],
+        ["History of Law", "مێژووی یاسا"],
+        ["Companies Law", "یاسای کۆمپانیاکان"]
+      ],
+      "example": ["Read a fictional dispute and separate the facts people agree on from the legal questions they still need to resolve.", "ناکۆکییەکی خەیاڵی بخوێنەوە. ئەو ڕاستییانەی هەردوولا لەسەریان کۆکن لە پرسیارە یاساییە چارەسەرنەکراوەکان جیا بکەرەوە."]
+    }
+  },
+  "College of Basic Education": {
+    "Arabic Language": {
+      "name_ckb": "زمانی عەرەبی",
+      "source": "https://basiceducation.su.edu.krd/departments/arabic-language",
+      "topics": true,
+      "courses": [
+        ["Translation", "وەرگێڕان"],
+        ["Conversation", "گفتوگۆ"],
+        ["Academic writing", "نووسینی ئەکادیمی"]
+      ],
+      "example": ["Write a short dialogue for a first meeting, then read it aloud and adjust a phrase to sound more natural.", "گفتوگۆیەکی کورت بۆ یەکەم دیدار بنووسە، بە دەنگی بەرز بیخوێنەوە و دەستەواژەیەک بگۆڕە بۆ ئەوەی سروشتیتر بێت."]
+    },
+    "Classroom Teacher": {
+      "name_ckb": "مامۆستای پۆل",
+      "source": "https://basiceducation.su.edu.krd/departments/classroom-teacher/course-book",
+      "courses": [
+        ["Motor Education", "پەروەردەی جووڵەیی"],
+        ["General Psychology", "دەروونناسیی گشتی"],
+        ["Foundations of Education", "بنەماکانی پەروەردە"]
+      ],
+      "example": ["Design a short lesson, then write one question that would show whether learners understood it.", "وانەیەکی کورت دابڕێژە، پاشان پرسیارێک بنووسە کە تێگەیشتنی فێرخوازان دەربخات."]
+    },
+    "English Language": {
+      "name_ckb": "زمانی ئینگلیزی",
+      "source": "https://academics.su.edu.krd/public/profiles/Himdad.muhammad/teaching/teaching-1884-40509-1683878487-1.pdf#page=1",
+      "program": "2022–2023",
+      "courses": [
+        ["Linguistics", "زمانەوانی"]
+      ],
+      "example": ["Design a five-minute listening activity and decide how a learner could show they understood the speaker.", "چالاکییەکی پێنج خولەکی بۆ گوێگرتن دابڕێژە و دیاری بکە فێرخواز چۆن دەریدەخات کە لە قسەکەر تێگەیشتووە."]
+    },
+    "General Sciences": {
+      "name_ckb": "زانستە گشتییەکان",
+      "source": "https://basiceducation.su.edu.krd/departments/general-sciences",
+      "topics": true,
+      "courses": [
+        ["Biology", "زیندەناسی"],
+        ["Physics", "فیزیا"],
+        ["Geology", "جیۆلۆژیا"]
+      ],
+      "example": ["Design a short lesson, then write one question that would show whether learners understood it.", "وانەیەکی کورت دابڕێژە، پاشان پرسیارێک بنووسە کە تێگەیشتنی فێرخوازان دەربخات."]
+    },
+    "Kindergarten": {
+      "name_ckb": "باخچەی ساوایان",
+      "source": "https://basiceducation.su.edu.krd/departments/kindergarten",
+      "topics": true,
+      "courses": [
+        ["Preschool education", "پەروەردەی پێش قوتابخانە"]
+      ],
+      "example": ["Plan a play activity for preschool children. What would you look for to see whether each child could join in?", "چالاکییەکی یاری بۆ منداڵانی پێش قوتابخانە دابڕێژە. چۆن تێبینی دەکەیت کە هەر منداڵێک بتوانێت بەشداری بکات؟"]
+    },
+    "Kurdish Language": {
+      "name_ckb": "زمانی کوردی",
+      "source": "https://basiceducation.su.edu.krd/departments/kurdish-language",
+      "topics": true,
+      "courses": [
+        ["Kurdish language", "زمانی کوردی"],
+        ["Literature", "ئەدەب"],
+        ["Education", "پەروەردە"]
+      ],
+      "example": ["Design a short lesson, then write one question that would show whether learners understood it.", "وانەیەکی کورت دابڕێژە، پاشان پرسیارێک بنووسە کە تێگەیشتنی فێرخوازان دەربخات."]
+    },
+    "Mathematics": {
+      "name_ckb": "بیرکاری",
+      "source": "https://basiceducation.su.edu.krd/departments/mathematics",
+      "topics": true,
+      "courses": [
+        ["Pure and applied mathematics", "بیرکاریی ڕووت و بەکارهێنراو"],
+        ["Statistics", "ئامار"],
+        ["Computer programming", "بەرنامەسازیی کۆمپیوتەر"]
+      ],
+      "example": ["Two classes have the same average mark. Plot their scores and explain what the average hides.", "دوو پۆل هەمان تێکڕای نمرەیان هەیە. نمرەکانیان لە هێڵکارییەک پیشان بدە و بڵێ تێکڕاکە چی دەرناخات."]
+    },
+    "Social Sciences": {
+      "name_ckb": "زانستە کۆمەڵایەتییەکان",
+      "source": "https://basiceducation.su.edu.krd/departments/social-sciences",
+      "topics": true,
+      "courses": [
+        ["History", "مێژوو"],
+        ["Geography", "جوگرافیا"],
+        ["Social studies teaching methods", "میتۆدەکانی وانەوتنەوەی کۆمەڵایەتی"]
+      ],
+      "example": ["Design a short lesson, then write one question that would show whether learners understood it.", "وانەیەکی کورت دابڕێژە، پاشان پرسیارێک بنووسە کە تێگەیشتنی فێرخوازان دەربخات."]
+    }
+  },
+  "College of Political Science": {
+    "International Relations and Diplomacy": {
+      "name_ckb": "پەیوەندییە نێودەوڵەتییەکان و دیپلۆماسی",
+      "source": "https://politicalsciences.su.edu.krd/departments/international-relations-and-deplomacy/course-book",
+      "courses": [
+        ["Introduction to Law", "پێشەکیی یاسا"],
+        ["Introduction to International Relations", "پێشەکیی پەیوەندییە نێودەوڵەتییەکان"],
+        ["Introduction to Political Science", "پێشەکیی زانستی سیاسی"]
+      ],
+      "example": ["Two delegations want different outcomes from a meeting. Draft an agenda that gives both a chance to speak.", "دوو شاند ئەنجامی جیاواز لە کۆبوونەوەیەک دەوێت. خشتەی کارێک دابڕێژە کە هەردووکیان دەرفەتی قسەکردنیان هەبێت."]
+    },
+    "Political System and Public Policy": {
+      "name_ckb": "سیستەمی سیاسی و سیاسەتی گشتی",
+      "source": "https://politicalsciences.su.edu.krd/departments/political-system-and-public-policy/course-book",
+      "courses": [
+        ["Ancient Greek Political Thought", "بیری سیاسیی یۆنانی کۆن"],
+        ["Kurdistan Political Studies", "لێکۆڵینەوە سیاسییەکانی کوردستان"],
+        ["Political Systems: Theory and Principles", "سیستەمە سیاسییەکان، تیۆری و بنەماکان"]
+      ],
+      "example": ["Compare how two political systems make the same policy decision. Who gets to propose, debate and approve it?", "بەراورد بکە دوو سیستەمی سیاسی چۆن هەمان بڕیاری سیاسەتی گشتی دەدەن. کێ پێشنیار و گفتوگۆ و پەسەندی دەکات؟"]
+    }
+  },
+  "College of Arts": {
+    "Archaeology": {
+      "name_ckb": "شوێنەوارناسی",
+      "source": "https://arts.su.edu.krd/departments/archaeology/course-book",
+      "courses": [
+        ["Anthropology", "مرۆڤناسی"],
+        ["Introduction to Archaeology", "پێشەکیی شوێنەوارناسی"],
+        ["Ancient Arts", "هونەرە کۆنەکان"]
+      ],
+      "example": ["Describe a pottery fragment from a photograph. Which details can you observe, and which claims need more evidence?", "لەسەر وێنەیەک پارچە گۆزەیەک وەسف بکە. کام وردەکاری دەبینیت و کام بۆچوون بەڵگەی زیاتری دەوێت؟"]
+    },
+    "Geography": {
+      "name_ckb": "جوگرافیا",
+      "source": "https://arts.su.edu.krd/departments/geography/course-book",
+      "courses": [
+        ["Geography of Weather and Climate", "جوگرافیای کەشوهەوا و ئاووهەوا"],
+        ["Principles of Physical Geography", "بنەماکانی جوگرافیای سروشتی"],
+        ["Principles of Human Geography", "بنەماکانی جوگرافیای مرۆیی"]
+      ],
+      "example": ["Compare a rainfall map with a settlement map. Where do they suggest a question worth investigating locally?", "نەخشەی بارانبارین بە نەخشەی نیشتەجێبوون بەراورد بکە. لە کوێ پرسیارێک دەردەکەوێت کە شایەنی لێکۆڵینەوە بێت؟"]
+    },
+    "History": {
+      "name_ckb": "مێژوو",
+      "source": "https://arts.su.edu.krd/departments/history/course-book",
+      "courses": [
+        ["Ancient History of Mesopotamia", "مێژووی کۆنی میزۆپۆتامیا"],
+        ["Introduction to History", "پێشەکیی مێژوو"],
+        ["Ancient History of Kurdistan", "مێژووی کۆنی کوردستان"]
+      ],
+      "example": ["Compare two accounts of the same event. Which details agree, and what would you need a third source to check?", "دوو گێڕانەوەی هەمان ڕووداو بەراورد بکە. کام وردەکاری وەک یەکن و بۆ پشکنینی چی پێویستت بە سەرچاوەی سێیەم هەیە؟"]
+    },
+    "Media": {
+      "name_ckb": "ڕاگەیاندن",
+      "source": "https://arts.su.edu.krd/departments/media/course-book",
+      "courses": [
+        ["Media Literacy", "خوێندەواریی میدیایی"],
+        ["Communication Theories", "تیۆرەکانی پەیوەندی"],
+        ["Media Law & Ethics", "یاسا و ڕەوشتی میدیا"]
+      ],
+      "example": ["Turn an interview into a short news item. Which quotation would you keep, and what fact would you check first?", "چاوپێکەوتنێک بکە بە هەواڵێکی کورت. کام وتە دەپارێزیت و سەرەتا کام زانیاری دەپشکنیت؟"]
+    },
+    "Philosophy": {
+      "name_ckb": "فەلسەفە",
+      "source": "https://arts.su.edu.krd/departments/philosophy/course-book",
+      "courses": [
+        ["Medieval Philosophy", "فەلسەفەی سەدەکانی ناوەڕاست"],
+        ["Critical Thinking", "بیرکردنەوەی ڕەخنەگرانە"],
+        ["Epistemology", "زانیاری‌ناسی"]
+      ],
+      "example": ["Take a claim about what makes a decision fair. Identify its assumptions and try a counterexample.", "بۆچوونێک سەبارەت بە دادپەروەرانەبوونی بڕیارێک هەڵبژێرە. گریمانەکانی دیاری بکە و نموونەیەکی پێچەوانە تاقی بکەرەوە."]
+    },
+    "Psychology": {
+      "name_ckb": "دەروونناسی",
+      "source": "https://arts.su.edu.krd/departments/psychology/course-book",
+      "courses": [
+        ["General Psychology", "دەروونناسیی گشتی"],
+        ["Emotion and Motivation", "سۆز و پاڵنەر"],
+        ["Psychological Approaches", "ڕێبازەکانی دەروونناسی"]
+      ],
+      "example": ["Two students respond differently to the same feedback. What might explain the difference, and how could you study it?", "دوو خوێندکار بە جیاوازی وەڵامی هەمان تێبینی دەدەنەوە. هۆکار چی دەبێت و چۆن دەتوانیت لێی بکۆڵیتەوە؟"]
+    },
+    "Social Work": {
+      "name_ckb": "کاری کۆمەڵایەتی",
+      "source": "https://arts.su.edu.krd/departments/social-work/course-book",
+      "courses": [
+        ["Concepts in Social Work", "چەمکەکانی کاری کۆمەڵایەتی"],
+        ["Social Psychology", "دەروونناسیی کۆمەڵایەتی"],
+        ["Social Problems", "کێشە کۆمەڵایەتییەکان"]
+      ],
+      "example": ["A fictional family needs help finding local services. Map its options and the barriers to reaching them.", "خێزانێکی خەیاڵی بۆ دۆزینەوەی خزمەتگوزارییە ناوخۆییەکان یارمەتی دەوێت. هەڵبژاردەکان و بەربەستەکان دیاری بکە."]
+    },
+    "Sociology": {
+      "name_ckb": "کۆمەڵناسی",
+      "source": "https://arts.su.edu.krd/departments/sociology/course-book",
+      "courses": [
+        ["Sociology of Urbanization", "کۆمەڵناسیی شارنشینی"],
+        ["Social Psychology", "دەروونناسیی کۆمەڵایەتی"],
+        ["Society and Identity", "کۆمەڵگا و ناسنامە"]
+      ],
+      "example": ["A neighbourhood has changed rapidly. What would you ask residents to understand how their community ties have changed?", "گەڕەکێک بە خێرایی گۆڕاوە. چی لە دانیشتووان دەپرسیت بۆ تێگەیشتن لە گۆڕانی پەیوەندییە کۆمەڵایەتییەکانیان؟"]
+    }
+  },
+  "College of Languages": {
+    "Arabic": {
+      "name_ckb": "عەرەبی",
+      "source": "https://language.su.edu.krd/departments/arabic/course-book",
+      "courses": [
+        ["Principles of Morphology", "بنەماکانی وشەسازی"],
+        ["Pre-Islam Poetry", "شیعری پێش ئیسلام"],
+        ["Language Skills & Listening and Conversation", "تواناکانی زمان و گوێگرتن و گفتوگۆ"]
+      ],
+      "example": ["Choose a line of poetry and explain how its word forms and word order shape the meaning.", "دێڕە شیعرێک هەڵبژێرە و ڕوون بکەرەوە چۆن شێوە و ڕیزبەندیی وشەکان ماناکە دادەڕێژن."]
+    },
+    "Chinese": {
+      "name_ckb": "چینی",
+      "source": "https://language.su.edu.krd/departments/chinese/course-book",
+      "courses": [
+        ["Introduction to Chinese Characters", "پێشەکیی پیتە چینییەکان"],
+        ["Pronunciation", "تەلەفوز"],
+        ["Chinese Short Story", "چیرۆکی کورتی چینی"]
+      ],
+      "example": ["Match characters in a short Chinese sentence to their sounds and use the sentence in a conversation.", "نووسەکانی ڕستەیەکی کورتی چینی بە دەنگەکانیان بگونجێنە و ڕستەکە لە گفتوگۆیەکدا بەکاربهێنە."]
+    },
+    "English": {
+      "name_ckb": "ئینگلیزی",
+      "source": "https://language.su.edu.krd/departments/english/course-book",
+      "courses": [
+        ["Introduction to Literature", "پێشەکیی ئەدەب"],
+        ["Phonetics", "دەنگسازی"],
+        ["Introduction to English Prose", "پێشەکیی پەخشانی ئینگلیزی"]
+      ],
+      "example": ["Read a short story twice, once for the events and once for the narrator’s choice of words. How does the second reading change it?", "چیرۆکێکی کورت دوو جار بخوێنەوە، جارێک بۆ ڕووداوەکان و جارێک بۆ وشەکانی گێڕەرەوە. خوێندنەوەی دووەم چیت بۆ دەردەخات؟"]
+    },
+    "French": {
+      "name_ckb": "فەرەنسی",
+      "source": "https://language.su.edu.krd/departments/french/course-book",
+      "courses": [
+        ["Elementary Conversation", "گفتوگۆی سەرەتایی"],
+        ["Phonetics", "دەنگسازی"],
+        ["Reading and Writing", "خوێندنەوە و نووسین"]
+      ],
+      "example": ["Write a short dialogue for a first meeting, then read it aloud and adjust a phrase to sound more natural.", "گفتوگۆیەکی کورت بۆ یەکەم دیدار بنووسە، بە دەنگی بەرز بیخوێنەوە و دەستەواژەیەک بگۆڕە بۆ ئەوەی سروشتیتر بێت."]
+    },
+    "German": {
+      "name_ckb": "ئەڵمانی",
+      "source": "https://language.su.edu.krd/departments/german/course-book",
+      "courses": [
+        ["Vocabulary", "وشەسازی"],
+        ["Conversation", "گفتوگۆ"],
+        ["Text Comprehension", "تێگەیشتن لە دەق"]
+      ],
+      "example": ["Write a short dialogue for a first meeting, then read it aloud and adjust a phrase to sound more natural.", "گفتوگۆیەکی کورت بۆ یەکەم دیدار بنووسە، بە دەنگی بەرز بیخوێنەوە و دەستەواژەیەک بگۆڕە بۆ ئەوەی سروشتیتر بێت."]
+    },
+    "Kurdish": {
+      "name_ckb": "کوردی",
+      "source": "https://language.su.edu.krd/departments/kurdish/course-book",
+      "courses": [
+        ["Phonetics", "دەنگسازی"],
+        ["Folklore Literature", "ئەدەبی فۆلکلۆری"],
+        ["Dialectology", "زاراوەناسی"]
+      ],
+      "example": ["Listen to two tellings of a folk story. Note how a word’s sound or meaning changes between them.", "گوێ لە دوو گێڕانەوەی چیرۆکێکی میللی بگرە. تێبینی بکە چۆن دەنگ یان مانای وشەیەک لە نێوانیاندا دەگۆڕێت."]
+    },
+    "Persian": {
+      "name_ckb": "فارسی",
+      "source": "https://language.su.edu.krd/departments/persian/course-book",
+      "courses": [
+        ["Flash Fiction", "چیرۆکی زۆر کورت"],
+        ["Persian Phonetics", "دەنگسازیی فارسی"],
+        ["Basic Persian Writing", "بنەماکانی نووسینی فارسی"]
+      ],
+      "example": ["Read a short story twice, once for the events and once for the narrator’s choice of words. How does the second reading change it?", "چیرۆکێکی کورت دوو جار بخوێنەوە، جارێک بۆ ڕووداوەکان و جارێک بۆ وشەکانی گێڕەرەوە. خوێندنەوەی دووەم چیت بۆ دەردەخات؟"]
+    },
+    "Translation": {
+      "name_ckb": "وەرگێڕان",
+      "source": "https://language.su.edu.krd/departments/translation/course-book",
+      "courses": [
+        ["Principles of Translation", "بنەماکانی وەرگێڕان"],
+        ["Grammar in Context", "ڕێزمان لە چوارچێوەی دەقدا"],
+        ["English Phonetics", "دەنگسازیی ئینگلیزی"]
+      ],
+      "example": ["Translate a short announcement for a second audience. Which phrase needs a different expression to keep its meaning?", "ڕاگەیەنراوێکی کورت بۆ خوێنەرانی زمانێکی تر وەربگێڕە. کام دەستەواژە پێویستی بە دەربڕینێکی جیاواز هەیە تا ماناکەی بپارێزێت؟"]
+    },
+    "Turkish": {
+      "name_ckb": "تورکی",
+      "source": "https://language.su.edu.krd/departments/turkish/course-book",
+      "courses": [
+        ["Applied Grammar", "ڕێزمانی کرداری"],
+        ["Listening and Comprehension Skills", "تواناکانی گوێگرتن و تێگەیشتن"],
+        ["Writing & Spelling", "نووسین و ڕێنووس"]
+      ],
+      "example": ["Write a short dialogue for a first meeting, then read it aloud and adjust a phrase to sound more natural.", "گفتوگۆیەکی کورت بۆ یەکەم دیدار بنووسە، بە دەنگی بەرز بیخوێنەوە و دەستەواژەیەک بگۆڕە بۆ ئەوەی سروشتیتر بێت."]
+    }
+  },
+  "College of Islamic Sciences": {
+    "Islamic Studies": {
+      "name_ckb": "لێکۆڵینەوە ئیسلامییەکان",
+      "source": "https://islamicsciences.su.edu.krd/departments/islamic-studies",
+      "topics": true,
+      "courses": [
+        ["Quranic interpretation", "تەفسیری قورئان"],
+        ["Hadith", "فەرموودە"],
+        ["Islamic thought", "بیری ئیسلامی"]
+      ],
+      "example": ["Read a short passage alongside two interpretations and identify the reasoning behind each reading.", "دەقێکی کورت لەگەڵ دوو لێکدانەوەی بخوێنەوە و هۆکاری پشت هەر خوێندنەوەیەک دیاری بکە."]
+    },
+    "Religious Discourse & Media": {
+      "name_ckb": "گوتاری ئایینی و میدیا",
+      "source": "https://islamicsciences.su.edu.krd/departments/religious-discourse-media/course-book",
+      "courses": [
+        ["Introduction to Islamic Media", "پێشەکیی میدیای ئیسلامی"],
+        ["Introduction to Islamic Sciences", "پێشەکیی زانستە ئیسلامییەکان"],
+        ["Media Education", "پەروەردەی میدیایی"]
+      ],
+      "example": ["Plan a short radio segment about a religious text. How would you explain its context to a broad audience?", "بڕگەیەکی کورتی ڕادیۆیی دەربارەی دەقێکی ئایینی پلان بکە. چۆن پاشخانەکەی بۆ گوێگرانی جۆراوجۆر ڕوون دەکەیتەوە؟"]
+    },
+    "Religious Education": {
+      "name_ckb": "پەروەردەی ئایینی",
+      "source": "https://islamicsciences.su.edu.krd/departments/religious-education/plo",
+      "topics": true,
+      "courses": [
+        ["Jurisprudence", "فیقه"],
+        ["Quranic interpretation", "تەفسیری قورئان"],
+        ["Educational sciences", "زانستە پەروەردەییەکان"]
+      ],
+      "example": ["Design a short lesson, then write one question that would show whether learners understood it.", "وانەیەکی کورت دابڕێژە، پاشان پرسیارێک بنووسە کە تێگەیشتنی فێرخوازان دەربخات."]
+    },
+    "Sharia": {
+      "name_ckb": "شەریعەت",
+      "source": "https://islamicsciences.su.edu.krd/departments/sharia/course-book",
+      "courses": [
+        ["Sciences of the Holy Quran", "زانستەکانی قورئانی پیرۆز"],
+        ["Introduction to Study Sharia", "پێشەکیی خوێندنی شەریعەت"],
+        ["Jurisprudence of Zakat and Fasting", "فیقهی زەکات و ڕۆژوو"]
+      ],
+      "example": ["Read a short passage alongside two interpretations and identify the reasoning behind each reading.", "دەقێکی کورت لەگەڵ دوو لێکدانەوەی بخوێنەوە و هۆکاری پشت هەر خوێندنەوەیەک دیاری بکە."]
+    }
+  },
+  "College of Education, Shaqlawa": {
+    "Arabic": {
+      "name_ckb": "عەرەبی",
+      "source": "https://edushaqlawa.su.edu.krd/departments/mathematics/course-book",
+      "courses": [
+        ["Introduction to Syntax", "پێشەکیی ڕستەسازی"],
+        ["Principles of Morphology", "بنەماکانی وشەسازی"],
+        ["Poetry of Pre-Islamic Literature", "شیعری ئەدەبی پێش ئیسلام"]
+      ],
+      "example": ["Choose a line of poetry and explain how its word forms and word order shape the meaning.", "دێڕە شیعرێک هەڵبژێرە و ڕوون بکەرەوە چۆن شێوە و ڕیزبەندیی وشەکان ماناکە دادەڕێژن."]
+    },
+    "Biology": {
+      "name_ckb": "زیندەناسی",
+      "source": "https://edushaqlawa.su.edu.krd/departments/biology/course-book",
+      "courses": [
+        ["General Zoology I", "ئاژەڵناسیی گشتی ١"],
+        ["General Botany", "ڕووەکناسیی گشتی"],
+        ["Plant Anatomy", "ئەناتۆمیی ڕووەک"]
+      ],
+      "example": ["Compare drawings of two living things and use their visible structures to explain one difference between them.", "وێنەی دوو بوونەوەری زیندوو بەراورد بکە و بە پێکهاتە دیارەکانیان جیاوازییەک ڕوون بکەرەوە."]
+    },
+    "English": {
+      "name_ckb": "ئینگلیزی",
+      "source": "https://edushaqlawa.su.edu.krd/departments/chemistry/course-book",
+      "courses": [
+        ["Pronunciation", "تەلەفوز"],
+        ["Introduction to TESOL", "پێشەکیی فێرکردنی ئینگلیزی بە قسەکەرانی زمانانی تر"],
+        ["Listening and Speaking", "گوێگرتن و قسەکردن"]
+      ],
+      "example": ["Design a five-minute listening activity and decide how a learner could show they understood the speaker.", "چالاکییەکی پێنج خولەکی بۆ گوێگرتن دابڕێژە و دیاری بکە فێرخواز چۆن دەریدەخات کە لە قسەکەر تێگەیشتووە."]
+    },
+    "Kurdish": {
+      "name_ckb": "کوردی",
+      "source": "https://edushaqlawa.su.edu.krd/departments/environmental-sciences-and-health/course-book",
+      "courses": [
+        ["Phonetics", "دەنگسازی"],
+        ["Folk Literature", "ئەدەبی میللی"],
+        ["Dialectology", "زاراوەناسی"]
+      ],
+      "example": ["Listen to two tellings of a folk story. Note how a word’s sound or meaning changes between them.", "گوێ لە دوو گێڕانەوەی چیرۆکێکی میللی بگرە. تێبینی بکە چۆن دەنگ یان مانای وشەیەک لە نێوانیاندا دەگۆڕێت."]
+    },
+    "Physical Education": {
+      "name_ckb": "پەروەردەی جەستەیی",
+      "source": "https://edushaqlawa.su.edu.krd/departments/computer-science-and-information-technology/course-book",
+      "courses": [
+        ["Anatomy", "ئەناتۆمی"],
+        ["Basketball Skills", "تواناکانی تۆپی سەبەتە"],
+        ["Physical Fitness", "لەشجوانی و ئامادەیی جەستەیی"]
+      ],
+      "example": ["Watch a short basketball drill and break one movement into steps a beginner could practise.", "سەیری ڕاهێنانێکی کورتی تۆپی سەبەتە بکە و جووڵەیەک دابەش بکە بۆ هەنگاوگەلێک کە تازەکارێک بتوانێت ڕاهێنانیان لەسەر بکات."]
+    },
+    "Physics": {
+      "name_ckb": "فیزیا",
+      "source": "https://edushaqlawa.su.edu.krd/departments/earth-sciences-and-petroleum/course-book",
+      "courses": [
+        ["Classical Mechanics", "میکانیکی کلاسیکی"],
+        ["Electricity and Magnetism", "کارەبا و موگناتیسیزم"],
+        ["Properties of Matter", "تایبەتمەندییەکانی ماددە"]
+      ],
+      "example": ["Sketch the motion of a swinging object and compare your prediction with measurements over time.", "جووڵەی تەنێکی لەنگەردار بکێشە و پێشبینییەکەت بە پێوانەکان لە ماوەی کاتدا بەراورد بکە."]
+    }
+  },
+  "College of Education, Makhmour": {
+    "Arabic": {
+      "name_ckb": "عەرەبی",
+      "source": "https://edumakhmour.su.edu.krd/departments/arabic/course-book",
+      "courses": [
+        ["Introduction to Syntax", "پێشەکیی ڕستەسازی"],
+        ["Principles of Morphology", "بنەماکانی وشەسازی"],
+        ["Pre-Islamic Poetry", "شیعری پێش ئیسلام"]
+      ],
+      "example": ["Choose a line of poetry and explain how its word forms and word order shape the meaning.", "دێڕە شیعرێک هەڵبژێرە و ڕوون بکەرەوە چۆن شێوە و ڕیزبەندیی وشەکان ماناکە دادەڕێژن."]
+    },
+    "Kurdish": {
+      "name_ckb": "کوردی",
+      "source": "https://edumakhmour.su.edu.krd/departments/kurdish/course-book",
+      "courses": [
+        ["Folk Literature", "ئەدەبی میللی"],
+        ["Phonetics", "دەنگسازی"],
+        ["New Kurdish Literature", "ئەدەبی نوێی کوردی"]
+      ],
+      "example": ["Listen to two tellings of a folk story. Note how a word’s sound or meaning changes between them.", "گوێ لە دوو گێڕانەوەی چیرۆکێکی میللی بگرە. تێبینی بکە چۆن دەنگ یان مانای وشەیەک لە نێوانیاندا دەگۆڕێت."]
+    }
+  },
+  "College of Fine Arts": {
+    "Cinema & Theater": {
+      "name_ckb": "سینەما و شانۆ",
+      "source": "https://finearts.su.edu.krd/departments/cinema-theater/course-book",
+      "courses": [
+        ["Screenwriting Fundamentals", "بنەماکانی سیناریۆنووسی"],
+        ["Aesthetics", "جوانیناسی"],
+        ["Cinema Sociology (elective)", "کۆمەڵناسیی سینەما (هەڵبژاردە)"]
+      ],
+      "example": ["Write a scene without dialogue. Which shots and cuts would let a viewer understand what happened?", "دیمەنێک بەبێ گفتوگۆ بنووسە. کام گرتە و بڕین وا دەکەن بینەر لە ڕووداوەکە تێبگات؟"]
+    },
+    "Music": {
+      "name_ckb": "مۆسیقا",
+      "source": "https://finearts.su.edu.krd/departments/music/course-book",
+      "courses": [
+        ["Main Instrument 1", "ئامێری سەرەکی ١"],
+        ["Music Theory 1", "تیۆری مۆسیقا ١"],
+        ["Solfege 1", "سۆلفێژ ١"]
+      ],
+      "example": ["Listen to a short melody, mark its rhythm and try playing the phrase on an instrument.", "گوێ لە ئاوازێکی کورت بگرە، ڕیتمەکەی دیاری بکە و هەوڵ بدە بە ئامێرێک بیژەنیت."]
+    },
+    "Plastic Art": {
+      "name_ckb": "هونەری شێوەکاری",
+      "source": "https://finearts.su.edu.krd/departments/plastic-art/course-book",
+      "courses": [
+        ["Digital Art", "هونەری دیجیتاڵ"],
+        ["Environmental Art", "هونەری ژینگەیی"],
+        ["Portrait and Model Drawing", "وێنەکێشانی پۆرترێت و مۆدێل"]
+      ],
+      "example": ["Draw the same face in pencil and digitally. What changes about the light, texture and expression?", "هەمان ڕووخسار بە پێنووسی ڕەش و بە شێوەی دیجیتاڵ بکێشە. ڕووناکی و دەستبەر و دەربڕینی ڕووخسار چۆن دەگۆڕێن؟"]
+    }
+  },
+  "College of Physical Education and Sport Sciences": {
+    "Physical Education and Sport Sciences": {
+      "name_ckb": "پەروەردەی جەستەیی و زانستەکانی وەرزش",
+      "source": "https://physicaleducation.su.edu.krd/departments/physical-education-and-sport-sciences/course-book",
+      "courses": [
+        ["Anatomy", "ئەناتۆمی"],
+        ["Basketball Skills", "تواناکانی تۆپی سەبەتە"],
+        ["Track & Field", "ڕاکردن و مەیدان"]
+      ],
+      "example": ["Watch a short basketball drill and break one movement into steps a beginner could practise.", "سەیری ڕاهێنانێکی کورتی تۆپی سەبەتە بکە و جووڵەیەک دابەش بکە بۆ هەنگاوگەلێک کە تازەکارێک بتوانێت ڕاهێنانیان لەسەر بکات."]
+    }
+  },
+  "College of Veterinary Medicine": {
+    "Veterinary Medicine": {
+      "name_ckb": "پزیشکیی ئاژەڵ",
+      "source": "https://veterinarymedicine.su.edu.krd/departments/veterinary-medicine/course-book",
+      "courses": [
+        ["Cell Biology", "زیندەناسیی خانە"],
+        ["Skeleton Anatomy", "ئەناتۆمیی ئێسکەبەندی"],
+        ["Muscular Anatomy", "ئەناتۆمیی ماسولکە"]
+      ],
+      "example": ["Study a diagram of an animal’s skeleton. How do the shapes of its limbs help explain its movement?", "نەخشەی ئێسکەبەندیی ئاژەڵێک ببینە. شێوەی ئەندامەکانی چۆن یارمەتیت دەدات لە جووڵەکەی تێبگەیت؟"]
+    }
+  },
+  "College of Computer Science and Informatics": {
+    "Artificial Intelligence": {
+      "name_ckb": "زیرەکیی دەستکرد",
+      "source": "https://computing.su.edu.krd/departments/artificial-intelligence",
+      "topics": true,
+      "courses": [
+        ["Applied machine learning", "فێربوونی ئامێری بەکارهێنراو"],
+        ["Data science", "زانستی داتا"],
+        ["Intelligent and embedded systems", "سیستەمە زیرەک و چێنراوەکان"]
+      ],
+      "example": ["Imagine a model that sorts photographs. Which test images would show whether it works in unfamiliar lighting?", "مۆدێلێک بۆ پۆلێنکردنی وێنە لەبەرچاو بگرە. بە کام وێنە دەیزانیت لە ڕووناکییەکی جیاوازیش کار دەکات؟"]
+    },
+    "Computer Science": {
+      "name_ckb": "زانستی کۆمپیوتەر",
+      "source": "https://computing.su.edu.krd/departments/computer-science/course-book",
+      "courses": [
+        ["Programming Fundamentals I", "بنەماکانی بەرنامەسازی ١"],
+        ["Digital Logic Design", "دیزاینی لۆژیکی دیجیتاڵ"],
+        ["Discrete Structures", "پێکهاتە پچڕپچڕەکان"]
+      ],
+      "example": ["Given a map of bus stops, describe how a program could find the shortest route and test your idea on two routes.", "لەسەر نەخشەی وێستگەکانی پاس ڕوون بکەرەوە بەرنامەیەک چۆن کورتترین ڕێگا دەدۆزێتەوە و بیرۆکەکەت لەسەر دوو ڕێگا تاقی بکەرەوە."]
+    },
+    "Information Technology": {
+      "name_ckb": "تەکنەلۆژیای زانیاری",
+      "source": "https://computing.su.edu.krd/departments/information-technology",
+      "topics": true,
+      "courses": [
+        ["Computer networks", "تۆڕەکانی کۆمپیوتەر"],
+        ["Database systems", "سیستەمەکانی بنکەدراوە"],
+        ["Web technologies", "تەکنەلۆژیاکانی وێب"]
+      ],
+      "example": ["Sketch a course sign-up page and decide what information its database would need to store.", "پەڕەی تۆمارکردن بۆ وانەیەک بکێشە و دیاری بکە بنکەدراوەکەی چ زانیارییەک دەبێت بپارێزێت."]
+    }
+  }
+}

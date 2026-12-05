@@ -1,0 +1,6 @@
+{% macro directory_hero(title, train_banner=false) %}
+    <section class="hero directory-hero{% if train_banner %} train-banner{% endif %}">
+        <h1>{{ title }}</h1>
+        {{ caller() }}
+    </section>
+{% endmacro %}

@@ -1,0 +1,33 @@
+{% extends "directory.html" %}
+{% block title %}{{ t("Saved majors") }}{% endblock %}
+{% block content %}
+<main class="content saved-majors" aria-labelledby="saved-heading">
+    <h1 id="saved-heading" tabindex="-1">{{ t("Saved majors") }}</h1>
+    <a href="{{ url_for('home', _anchor='find-a-major') }}">{{ t("Find a major") }}</a>
+    <p data-saved-empty hidden>{{ t("Save a program from the finder or a department page to see it here.") }}</p>
+    <p data-storage-unavailable hidden>{{ t("Saved majors are unavailable in this browser.") }}</p>
+    <noscript><p>{{ t("Turn on JavaScript to use saved majors.") }}</p></noscript>
+    <form data-saved-form action="{{ url_for('home', _anchor='major-comparison') }}" method="get" hidden>
+        {% if rtl %}<input type="hidden" name="lang" value="ckb">{% endif %}
+        <div class="saved-compare-bar">
+            <p id="saved-compare-hint">{{ t("Select two saved programs to compare.") }}</p>
+            <button class="save-major" type="submit" aria-describedby="saved-compare-hint" disabled>{{ t("Compare selected programs") }}</button>
+        </div>
+        <ul class="saved-programs" data-saved-programs></ul>
+    </form>
+    <template id="saved-program-template">
+        <li class="saved-program">
+            <div>
+                <p data-saved-university></p>
+                <h2><a data-saved-link></a></h2>
+                <p data-saved-campus></p>
+            </div>
+            <div class="saved-program-actions">
+                <label><input type="checkbox" name="compare"> {{ t("Select for comparison") }}</label>
+                <button class="save-major" type="button" data-remove-major>{{ t("Remove") }}</button>
+            </div>
+        </li>
+    </template>
+    <script id="saved-program-data" type="application/json">{{ saved_directory | tojson }}</script>
+</main>
+{% endblock %}

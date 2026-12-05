@@ -1,6 +1,9 @@
 """Academic units from UKH's four official school directories."""
 
+from study_data import load_guides
+
 ROOT = "https://www.ukh.edu.krd/"
+STUDY_GUIDES = load_guides("ukh")
 SCHOOLS = {
     "Medicine": ("MBBS Clinical", "MBBS Pre-Clinical", "Medical Education", "Dentistry", "Pharmacy"),
     "Management and Economics": ("Business and Management", "Economics and Finance"),
@@ -26,11 +29,12 @@ ukh = {
 for subject, departments in SCHOOLS.items():
     name = "School of " + subject
     slug = name.lower().replace(" ", "-")
+    programs = []
+    for title in departments:
+        department_id = "ukh-" + title.lower().replace(" ", "-")
+        programs.append({"id": department_id, "name": title, "study_guide": STUDY_GUIDES.get(department_id)})
     ukh["colleges"].append({
         "id": "ukh-" + slug, "name": name, "kind": "School", "location": "Erbil",
         "sources": [("Official school directory", ROOT + "schools/" + slug + "/")],
-        "departments": [
-            {"id": "ukh-" + title.lower().replace(" ", "-"), "name": title}
-            for title in departments
-        ],
+        "departments": programs,
     })

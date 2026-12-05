@@ -1,0 +1,1096 @@
+{
+  "erbil-technical-engineering-college-building-services-engineering": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=1093",
+    "courses": [
+      ["Engineering Mechanics – Statics","میکانیکی ئەندازیاری – ستاتیک"],
+      ["Mathematics I","بیرکاری ١"]
+    ],
+    "example": [
+      "Sketch the forces on a beam resting on two supports. Where does its weight go?",
+      "هێزەکان لەسەر تیرێک بکێشە کە لەسەر دوو پاڵپشت دانراوە. کێشەکەی چۆن دابەش دەبێت؟"
+    ]
+  },
+  "erbil-technical-engineering-college-civil-engineering": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=204",
+    "courses": [
+      ["Concrete Technology","تەکنەلۆژیای کۆنکرێت"],
+      ["Plane & Applied Surveying I","ڕووپێوی تەخت و کرداری ١"],
+      ["Strength of Materials I","بەرگریی کەرەستەکان ١"]
+    ],
+    "example": [
+      "Compare two samples of concrete. Which measurements would help you choose one for a building?",
+      "دوو نموونەی کۆنکرێت بەراورد بکە. کام پێوانەکان یارمەتیت دەدەن بۆ بینایەک یەکێکیان هەڵبژێریت؟"
+    ]
+  },
+  "erbil-technical-engineering-college-highway-and-bridge-engineering": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=215",
+    "courses": [
+      ["Asphalt Technology","تەکنەلۆژیای قیڕ"],
+      ["Fluid Mechanics & Hydrology","میکانیکی شلە و ئاوەزانی"],
+      ["Engineering Survey I","ڕووپێوی ئەندازیاری ١"]
+    ],
+    "example": [
+      "Sketch a bend in a road and mark where rainwater would collect. How might you change the drawing?",
+      "خەمێکی ڕێگا بکێشە و ئەو شوێنانە دیاری بکە کە ئاوی باران تێیاندا کۆدەبێتەوە. چ گۆڕانێک لە نەخشەکە دەکەیت؟"
+    ]
+  },
+  "erbil-technical-engineering-college-landscape-architecture-engineering": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=1166",
+    "courses": [
+      ["Principles of Landscape Design","بنەماکانی دیزاینی دیمەن"],
+      ["Soil Science & Fertility","خاکناسی و بەپیتیی خاک"],
+      ["Design Studio III","ستۆدیۆی دیزاین ٣"]
+    ],
+    "example": [
+      "Lay out a shaded path across a school courtyard. Where would you plant trees, and why there?",
+      "ڕێچکەیەکی سێبەردار بۆ حەوشەی قوتابخانەیەک دیزاین بکە. دارەکان لە کوێ دەچێنیت و بۆچی؟"
+    ]
+  },
+  "erbil-technical-engineering-college-mechanical-and-energy-engineering": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=220",
+    "courses": [
+      ["Manufacturing Processes","پرۆسەکانی بەرهەمهێنان"],
+      ["Thermodynamics I","تێرمۆدینامیک ١"],
+      ["Fluid Mechanics I","میکانیکی شلە ١"]
+    ],
+    "example": [
+      "Follow the heat through a cooling system and sketch where it enters and leaves.",
+      "ڕێڕەوی گەرما لە سیستەمێکی ساردکەرەوەدا بەدوادا بچۆ و شوێنی چوونەژوورەوە و دەرچوونی بکێشە."
+    ]
+  },
+  "erbil-technical-health-medical-college-dental-technology": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=1193",
+    "courses": [
+      ["Maxillo-Facial Anatomy","ئەناتۆمیی چەناگە و ڕوو"],
+      ["Biophysics","فیزیای زیندەیی"],
+      ["Biochemistry","کیمیای زیندەیی"]
+    ],
+    "example": [
+      "Look at a model of a jaw. How do the shapes of the teeth affect the way the two rows fit together?",
+      "سەیری مۆدێلێکی چەناگە بکە. شێوەی ددانەکان چ کاریگەرییەکی هەیە لەسەر یەکگرتنی دوو ڕیزی ددان؟"
+    ]
+  },
+  "erbil-technical-health-medical-college-medical-laboratory-technology": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=66",
+    "courses": [
+      ["Basic Immunology I","بنەماکانی بەرگریناسی ١"],
+      ["Human Physiology","فیزیۆلۆژیای مرۆڤ"],
+      ["Hematology I","خوێنناسی ١"]
+    ],
+    "example": [
+      "Compare the units and reference ranges on two sample lab reports before you compare their numbers.",
+      "پێش ئەوەی ژمارەکانی دوو نموونەی ڕاپۆرتی تاقیگە بەراورد بکەیت، یەکە و مەودا ئاساییەکانیان بپشکنە."
+    ]
+  },
+  "erbil-technical-health-medical-college-medical-radiology-technology": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=1048",
+    "courses": [
+      ["Radiological Equipment Techniques I","تەکنیکەکانی ئامێرەکانی تیشک ١"],
+      ["Radiographic Positioning for Upper Limb","دانانی ئەندامی سەرەوە بۆ وێنەگرتن بە تیشک"],
+      ["Radiobiology","زیندەناسیی تیشک"]
+    ],
+    "example": [
+      "Find the same bone on a labelled diagram and an X-ray. What makes it easier to recognise from one angle?",
+      "هەمان ئێسک لە نەخشەیەکی ناونیشانکراو و لە وێنەی تیشکی ئێکسدا بدۆزەوە. لە کام گۆشەوە ئاسانتر دەیناسیتەوە؟"
+    ]
+  },
+  "erbil-technical-health-medical-college-physiotherapy": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=129",
+    "courses": [
+      ["Manual Therapy","چارەسەری دەستی"],
+      ["Kinesiology and Biomechanics","جووڵەناسی و بایۆمیکانیک"],
+      ["Therapeutic Exercise","ڕاهێنانی چارەسەری"]
+    ],
+    "example": [
+      "Watch how a knee bends as someone stands up. Which parts of the movement would you measure?",
+      "سەیری چۆک بکە کاتێک کەسێک هەڵدەستێت. چ بەشێکی جووڵەکە دەپێویت؟"
+    ]
+  },
+  "erbil-technical-health-medical-college-prosthetics-and-orthotics": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=835",
+    "courses": [
+      ["Professional Standards","پێوەرە پیشەییەکان"],
+      ["Orthopaedic Shoe Adaptations","گونجاندنی پێڵاوی ئۆرتۆپیدی","https://academicstaff.epu.edu.iq/directory/zekra.aziz/teaching/5357_teaching_1_20250622084240938623.pdf"],
+      ["Wheelchair Service Provision","دابینکردنی خزمەتگوزاریی کورسیی چەرخدار","https://academicstaff.epu.edu.iq/directory/zekra.aziz/teaching/5359_teaching_1_20250622084753328710.pdf"]
+    ],
+    "example": [
+      "Compare comfort ratings for two sample prosthetic designs. What else would you want to know before choosing one?",
+      "نمرەکانی ئاسوودەیی بۆ دوو دیزاینی ئەندامی دەستکرد بەراورد بکە. پێش هەڵبژاردن چ زانیارییەکی ترت دەوێت؟"
+    ]
+  },
+  "erbil-technical-administrative-college-accounting-techniques": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=55",
+    "courses": [
+      ["Intermediate Accounting","ژمێریاریی ناوەند"],
+      ["Government Accounting","ژمێریاریی حکومی"],
+      ["Commercial Law","یاسای بازرگانی"]
+    ],
+    "example": [
+      "Use a small shop’s sample receipts to separate sales from expenses and explain the month’s balance.",
+      "بە نموونەی پسوڵەکانی دووکانێک، فرۆشتن لە خەرجی جیا بکەرەوە و باڵانسی مانگەکە ڕوون بکەرەوە."
+    ]
+  },
+  "erbil-technical-administrative-college-business-management-techniques": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=149",
+    "courses": [
+      ["Commercial Law","یاسای بازرگانی"],
+      ["Financial Mathematics","بیرکاریی دارایی"],
+      ["Marketing Management 1","بەڕێوەبردنی بازاڕگەری ١"]
+    ],
+    "example": [
+      "A shop expects twice as many customers on Friday. Plan staffing and explain how you would know the plan worked.",
+      "دووکانێک چاوەڕوانی دوو ئەوەندە کڕیارە لە هەینی. کارمەندەکان دابەش بکە و ڕوون بکەرەوە چۆن دەزانیت پلانەکە سەرکەوتوو بووە."
+    ]
+  },
+  "erbil-technical-administrative-college-language-translation-techniques": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=1191",
+    "courses": [
+      ["Journalistic Translation","وەرگێڕانی ڕۆژنامەوانی"],
+      ["Theories of Translation","تیۆرەکانی وەرگێڕان"],
+      ["General Linguistics","زمانەوانیی گشتی"]
+    ],
+    "example": [
+      "Translate a short announcement for a second audience. Which phrase needs a different expression to keep its meaning?",
+      "ڕاگەیەنراوێکی کورت بۆ خوێنەرانی زمانێکی تر وەربگێڕە. کام دەستەواژە پێویستی بە دەربڕینێکی جیاواز هەیە تا ماناکەی بپارێزێت؟"
+    ]
+  },
+  "erbil-technical-administrative-college-marketing-and-international-languages": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=160",
+    "courses": [
+      ["Business Ethics","ڕەوشتی بازرگانی"],
+      ["E-Marketing","بازاڕگەریی ئەلیکترۆنی"],
+      ["International Marketing","بازاڕگەریی نێودەوڵەتی"]
+    ],
+    "example": [
+      "Choose two audiences for the same product. How would you change the message for each?",
+      "دوو گرووپی کڕیار بۆ هەمان بەرهەم هەڵبژێرە. پەیامەکە چۆن بۆ هەر کامیان دەگۆڕیت؟"
+    ]
+  },
+  "erbil-technical-administrative-college-media-techniques": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=133",
+    "courses": [
+      ["Digital Media","میدیای دیجیتاڵ"],
+      ["Photojournalism","فۆتۆژوورناڵیزم"],
+      ["News","هەواڵ"]
+    ],
+    "example": [
+      "Turn an interview into a short news item. Which quotation would you keep, and what fact would you check first?",
+      "چاوپێکەوتنێک بکە بە هەواڵێکی کورت. کام وتە دەپارێزیت و سەرەتا کام زانیاری دەپشکنیت؟"
+    ]
+  },
+  "erbil-technology-college-automotive-technology-engineering": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=198",
+    "program": "Technical diploma",
+    "courses": [
+      ["Manual Transmission","گێڕی دەستی"],
+      ["Electrical Vehicles","ئۆتۆمبێلی کارەبایی"],
+      ["Brake System","سیستەمی برێک"]
+    ],
+    "example": [
+      "Trace how motion travels from a car’s motor to its wheels using a transmission diagram.",
+      "بە نەخشەی گێڕ، بەدوای گواستنەوەی جووڵە لە ماتۆڕەوە بۆ چەرخەکانی ئۆتۆمبێل بکەوە."
+    ]
+  },
+  "erbil-technology-college-construction-and-materials-technology-engineering": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=369",
+    "program": "Technical diploma",
+    "courses": [
+      ["Material Testing","تاقیکردنەوەی کەرەستە"],
+      ["Geotechnical Engineering I","ئەندازیاریی جیۆتەکنیکی ١"],
+      ["Solid Mechanics","میکانیکی تەنە ڕەقەکان"]
+    ],
+    "example": [
+      "Compare two samples of concrete. Which measurements would help you choose one for a building?",
+      "دوو نموونەی کۆنکرێت بەراورد بکە. کام پێوانەکان یارمەتیت دەدەن بۆ بینایەک یەکێکیان هەڵبژێریت؟"
+    ]
+  },
+  "erbil-technology-college-industrial-automation-technology-engineering": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=410",
+    "program": "Technical diploma",
+    "courses": [
+      ["Electrical Networks","تۆڕە کارەباییەکان"],
+      ["Programmable Logic Controller PLC1","کۆنترۆڵکەری لۆژیکی بەرنامەڕێژکراو ١"],
+      ["Power Electronics I","ئەلیکترۆنیاتی توان ١"]
+    ],
+    "example": [
+      "Sketch the logic for a sensor that stops a conveyor when a box reaches the end.",
+      "لۆژیکی هەستەوەرێک بکێشە کە کاتێک سندووقێک دەگاتە کۆتایی پشتێنەکە، دەیوەستێنێت."
+    ]
+  },
+  "erbil-technology-college-oil-and-gas-technology": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=604",
+    "courses": [
+      ["Petroleum Geology","جیۆلۆژیای نەوت"],
+      ["Organic Chemistry","کیمیای ئۆرگانی"],
+      ["Crude Oil Refinery","پاڵاوتنی نەوتی خاو"]
+    ],
+    "example": [
+      "Read a diagram of an oilfield. Where would you take measurements to understand what is underground?",
+      "نەخشەی کێڵگەیەکی نەوت بخوێنەوە. لە کوێ پێوانە وەردەگریت بۆ ئەوەی لە ژێر زەوی تێبگەیت؟"
+    ]
+  },
+  "erbil-technology-college-renewable-energy-technology": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=600",
+    "courses": [
+      ["Solar Energy","وزەی خۆر"],
+      ["Electronics","ئەلیکترۆنیات"],
+      ["Refrigeration and Air Conditioning","ساردکردنەوە و فێنککردنی هەوا"]
+    ],
+    "example": [
+      "Compare solar output on two days against a building’s electricity use. When would another source be needed?",
+      "بەرهەمی وزەی خۆر لە دوو ڕۆژدا بە بەکارهێنانی کارەبای بینایەک بەراورد بکە. کەی پێویست بە سەرچاوەیەکی تر دەبێت؟"
+    ]
+  },
+  "erbil-technology-college-road-construction": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=675",
+    "courses": [
+      ["CAD Road Drawing I","نەخشەکێشانی ڕێگا بە کۆمپیوتەر ١"],
+      ["Traffic Engineering","ئەندازیاریی هاتوچۆ"],
+      ["Road Construction Equipment","ئامێرەکانی دروستکردنی ڕێگا"]
+    ],
+    "example": [
+      "Sketch a bend in a road and mark where rainwater would collect. How might you change the drawing?",
+      "خەمێکی ڕێگا بکێشە و ئەو شوێنانە دیاری بکە کە ئاوی باران تێیاندا کۆدەبێتەوە. چ گۆڕانێک لە نەخشەکە دەکەیت؟"
+    ]
+  },
+  "erbil-technology-college-surveying": {
+    "source": "https://archive.epu.edu.iq/erbil-technology-college/survey-department/",
+    "courses": [
+      ["Plane Surveying","ڕووپێوی تەخت"],
+      ["Engineering Drawing","نەخشەکێشانی ئەندازیاری"],
+      ["Quantity Surveying","پێوانەکردنی بڕی کار"]
+    ],
+    "example": [
+      "Turn a set of distances and angles into a plan of a plot of land. Do the boundaries meet?",
+      "کۆمەڵێک دووری و گۆشە بگۆڕە بۆ نەخشەی پارچە زەوییەک. ئایا سنوورەکان بە یەک دەگەن؟"
+    ]
+  },
+  "shaqlawa-technical-college-architectural-techniques": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=241",
+    "courses": [
+      ["Architectural Drawing II","نەخشەکێشانی تەلارسازی ٢"],
+      ["Structural Drawing I","نەخشەکێشانی پێکهاتە ١"],
+      ["3D Drawing","نەخشەکێشانی سێ‌ڕەهەندی"]
+    ],
+    "example": [
+      "Sketch a small room in plan and in three dimensions. Can someone locate the same doorway in both views?",
+      "ژوورێکی بچووک لە سەرەوە و بە سێ ڕەهەند بکێشە. ئایا کەسێک دەتوانێت هەمان دەرگا لە هەردوو وێنەکەدا بدۆزێتەوە؟"
+    ]
+  },
+  "shaqlawa-technical-college-building-and-construction": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=256",
+    "courses": [
+      ["Concrete Technology","تەکنەلۆژیای کۆنکرێت"],
+      ["Surveying I","ڕووپێوی ١"],
+      ["Building Codes","ڕێساکانی بیناسازی"]
+    ],
+    "example": [
+      "Compare two samples of concrete. Which measurements would help you choose one for a building?",
+      "دوو نموونەی کۆنکرێت بەراورد بکە. کام پێوانەکان یارمەتیت دەدەن بۆ بینایەک یەکێکیان هەڵبژێریت؟"
+    ]
+  },
+  "shaqlawa-technical-college-business-administration": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=251",
+    "courses": [
+      ["Marketing Management","بەڕێوەبردنی بازاڕگەری"],
+      ["Commercial Law","یاسای بازرگانی"],
+      ["Human Resources Management","بەڕێوەبردنی سەرچاوە مرۆییەکان"]
+    ],
+    "example": [
+      "A shop expects twice as many customers on Friday. Plan staffing and explain how you would know the plan worked.",
+      "دووکانێک چاوەڕوانی دوو ئەوەندە کڕیارە لە هەینی. کارمەندەکان دابەش بکە و ڕوون بکەرەوە چۆن دەزانیت پلانەکە سەرکەوتوو بووە."
+    ]
+  },
+  "shaqlawa-technical-college-food-quality-control": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=938",
+    "courses": [
+      ["Food Hygiene","پاکوخاوێنیی خۆراک"],
+      ["Food Processing 2","پرۆسێسکردنی خۆراک ٢"],
+      ["Meat Technology","تەکنەلۆژیای گۆشت"]
+    ],
+    "example": [
+      "Follow a food product from delivery to storage. Where would you check its condition and record what you saw?",
+      "بەدوای بەرهەمێکی خۆراکیدا بچۆ لە گەیاندنەوە تا کۆگاکردن. لە کوێ دۆخەکەی دەپشکنیت و تێبینییەکانت تۆمار دەکەیت؟"
+    ]
+  },
+  "shaqlawa-technical-college-information-technology": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=229",
+    "courses": [
+      ["Internet of Things Fundamentals","بنەماکانی ئینتەرنێتی شتەکان"],
+      ["Database Management System","سیستەمی بەڕێوەبردنی بنکەدراوە"],
+      ["Web Programming","بەرنامەسازیی وێب"]
+    ],
+    "example": [
+      "Sketch a course sign-up page and decide what information its database would need to store.",
+      "پەڕەی تۆمارکردن بۆ وانەیەک بکێشە و دیاری بکە بنکەدراوەکەی چ زانیارییەک دەبێت بپارێزێت."
+    ]
+  },
+  "shaqlawa-technical-college-management-information-systems": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=261",
+    "courses": [
+      ["Web Development","گەشەپێدانی وێب"],
+      ["Database","بنکەدراوە"],
+      ["Advanced Programming / C++","بەرنامەسازیی پێشکەوتوو بە سی پڵەس پڵەس"]
+    ],
+    "example": [
+      "A library tracks loans on paper. Design a table that lets staff find which books are due back today.",
+      "کتێبخانەیەک خواستنی کتێب لەسەر کاغەز تۆمار دەکات. خشتەیەک دابڕێژە بۆ دۆزینەوەی ئەو کتێبانەی ئەمڕۆ دەبێت بگەڕێنرێنەوە."
+    ]
+  },
+  "shaqlawa-technical-college-medical-laboratory-technology": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=234",
+    "courses": [
+      ["Clinical Chemistry 1","کیمیای کلینیکی ١"],
+      ["Infection Control","کۆنترۆڵی تووشبوون"],
+      ["Immunology","بەرگریناسی"]
+    ],
+    "example": [
+      "Compare the units and reference ranges on two sample lab reports before you compare their numbers.",
+      "پێش ئەوەی ژمارەکانی دوو نموونەی ڕاپۆرتی تاقیگە بەراورد بکەیت، یەکە و مەودا ئاساییەکانیان بپشکنە."
+    ]
+  },
+  "shaqlawa-technical-college-nursing": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=246",
+    "courses": [
+      ["Maternity Nursing","پەرستاریی دایکان"],
+      ["Community Health Nursing","پەرستاریی تەندروستیی کۆمەڵگا"],
+      ["Adult Nursing 1","پەرستاریی گەورەساڵان ١"]
+    ],
+    "example": [
+      "Read a fictional handover note. Which changes would the next nurse need to hear about first?",
+      "تێبینییەکی خەیاڵیی گۆڕینی شەفت بخوێنەوە. پەرستاری شەفتی داهاتوو پێویستە سەرەتا لە کام گۆڕانکاری ئاگادار بێت؟"
+    ]
+  },
+  "shaqlawa-technical-college-protocol-and-diplomatic-practice": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=969",
+    "courses": [
+      ["Ceremony Management","بەڕێوەبردنی ڕێوڕەسم"],
+      ["Diplomatic Debates","مشتومڕە دیپلۆماسییەکان"],
+      ["The Art of Negotiation","هونەری دانوستان"]
+    ],
+    "example": [
+      "Two delegations want different outcomes from a meeting. Draft an agenda that gives both a chance to speak.",
+      "دوو شاند ئەنجامی جیاواز لە کۆبوونەوەیەک دەوێت. خشتەی کارێک دابڕێژە کە هەردووکیان دەرفەتی قسەکردنیان هەبێت."
+    ]
+  },
+  "shaqlawa-technical-college-tourism-foundation-administration": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=266",
+    "courses": [
+      ["Sustainable Tourism Development","گەشەپێدانی گەشتیاریی بەردەوام"],
+      ["Tourism Marketing","بازاڕگەریی گەشتیاری"],
+      ["Hotel Management","بەڕێوەبردنی هۆتێل"]
+    ],
+    "example": [
+      "Plan a weekend stay for visitors. Compare the cost of two options and how each supports local businesses.",
+      "مانەوەی گەشتیاران بۆ کۆتایی هەفتە پلان بکە. تێچووی دوو هەڵبژاردە و سوودیان بۆ کاروباری ناوخۆ بەراورد بکە."
+    ]
+  },
+  "shaqlawa-technical-college-veterinary-technology": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=92",
+    "courses": [
+      ["Veterinary Clinic I","کلینیکی پزیشکیی ئاژەڵ ١"],
+      ["Veterinary Medicine I","پزیشکیی ئاژەڵ ١"],
+      ["Pharmacology and Toxicology I","دەرمانناسی و ژەهرناسی ١"]
+    ],
+    "example": [
+      "Study a diagram of an animal’s skeleton. How do the shapes of its limbs help explain its movement?",
+      "نەخشەی ئێسکەبەندیی ئاژەڵێک ببینە. شێوەی ئەندامەکانی چۆن یارمەتیت دەدات لە جووڵەکەی تێبگەیت؟"
+    ]
+  },
+  "artificial-intelligence-robotics-engineering": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=1076",
+    "courses": [
+      ["Object Oriented Programming","بەرنامەسازیی ئۆبجێکت‌تەوەر"],
+      ["Fundamental Control System","بنەماکانی سیستەمی کۆنترۆڵ"],
+      ["Digital Logic Design","دیزاینی لۆژیکی دیجیتاڵ"]
+    ],
+    "example": [
+      "Draw the steps a small robot would use to notice an obstacle, stop and change direction.",
+      "هەنگاوەکانی ڕۆبۆتێکی بچووک بکێشە بۆ هەستکردن بە بەربەستێک، وەستان و گۆڕینی ئاراستە."
+    ]
+  },
+  "information-systems-engineering": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=40",
+    "courses": [
+      ["Introduction to Problem Solving and Object Oriented Programming","پێشەکیی چارەسەرکردنی کێشە و بەرنامەسازیی ئۆبجێکت‌تەوەر"],
+      ["Web Design","دیزاینی وێب"],
+      ["Principles of Electronic Circuit","بنەماکانی بازنەی ئەلیکترۆنی"]
+    ],
+    "example": [
+      "Sketch a course sign-up page and decide what information its database would need to store.",
+      "پەڕەی تۆمارکردن بۆ وانەیەک بکێشە و دیاری بکە بنکەدراوەکەی چ زانیارییەک دەبێت بپارێزێت."
+    ]
+  },
+  "information-communication-technology-engineering": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=1062",
+    "courses": [
+      ["Logic Gates","دەروازە لۆژیکییەکان"],
+      ["Electronic Circuits","بازنە ئەلیکترۆنییەکان"],
+      ["Analog Communication","پەیوەندیی ئەنالۆگ"]
+    ],
+    "example": [
+      "Follow a signal across a circuit diagram and predict which output changes when one input switches.",
+      "ڕێڕەوی سیگناڵێک لە نەخشەی بازنەیەکدا بەدوادا بچۆ و پێشبینی بکە گۆڕینی هاتنەژوورەوەیەک کام دەرچوون دەگۆڕێت."
+    ]
+  },
+  "soran-technical-institute-accounting": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=360",
+    "courses": [
+      ["Computerized Accounting I","ژمێریاری بە کۆمپیوتەر ١"],
+      ["Intermediate Accounting","ژمێریاریی ناوەند"],
+      ["Cost Accounting","ژمێریاریی تێچوو"]
+    ],
+    "example": [
+      "Use a small shop’s sample receipts to separate sales from expenses and explain the month’s balance.",
+      "بە نموونەی پسوڵەکانی دووکانێک، فرۆشتن لە خەرجی جیا بکەرەوە و باڵانسی مانگەکە ڕوون بکەرەوە."
+    ]
+  },
+  "soran-technical-institute-business-administration": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=352",
+    "courses": [
+      ["Commercial Law","یاسای بازرگانی"],
+      ["Human Resources Management","بەڕێوەبردنی سەرچاوە مرۆییەکان"],
+      ["Marketing Management","بەڕێوەبردنی بازاڕگەری"]
+    ],
+    "example": [
+      "A shop expects twice as many customers on Friday. Plan staffing and explain how you would know the plan worked.",
+      "دووکانێک چاوەڕوانی دوو ئەوەندە کڕیارە لە هەینی. کارمەندەکان دابەش بکە و ڕوون بکەرەوە چۆن دەزانیت پلانەکە سەرکەوتوو بووە."
+    ]
+  },
+  "soran-technical-institute-information-technology": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=320",
+    "courses": [
+      ["Object Oriented Programming","بەرنامەسازیی ئۆبجێکت‌تەوەر"],
+      ["Web Programming","بەرنامەسازیی وێب"],
+      ["Database Management System","سیستەمی بەڕێوەبردنی بنکەدراوە"]
+    ],
+    "example": [
+      "Sketch a course sign-up page and decide what information its database would need to store.",
+      "پەڕەی تۆمارکردن بۆ وانەیەک بکێشە و دیاری بکە بنکەدراوەکەی چ زانیارییەک دەبێت بپارێزێت."
+    ]
+  },
+  "soran-technical-institute-media-and-marketing": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=1158",
+    "courses": [
+      ["Editing and Graphics","مۆنتاژ و گرافیک"],
+      ["Media Writing (Reports – Interviews)","نووسینی میدیایی (ڕاپۆرت و چاوپێکەوتن)"],
+      ["Mobile Journalism (MOJO)","ڕۆژنامەوانی بە مۆبایل"]
+    ],
+    "example": [
+      "Turn an interview into a short news item. Which quotation would you keep, and what fact would you check first?",
+      "چاوپێکەوتنێک بکە بە هەواڵێکی کورت. کام وتە دەپارێزیت و سەرەتا کام زانیاری دەپشکنیت؟"
+    ]
+  },
+  "soran-technical-institute-medical-laboratory-technology": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=344",
+    "courses": [
+      ["Clinical Chemistry I","کیمیای کلینیکی ١"],
+      ["Hematopathology","نەخۆشیناسیی خوێن"],
+      ["Immunology","بەرگریناسی"]
+    ],
+    "example": [
+      "Compare the units and reference ranges on two sample lab reports before you compare their numbers.",
+      "پێش ئەوەی ژمارەکانی دوو نموونەی ڕاپۆرتی تاقیگە بەراورد بکەیت، یەکە و مەودا ئاساییەکانیان بپشکنە."
+    ]
+  },
+  "soran-technical-institute-midwifery": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=330",
+    "courses": [
+      ["Professional Ethics","ڕەوشتی پیشەیی"],
+      ["Newborn and Nursing Care","چاودێری و پەرستاریی منداڵی ساوا"],
+      ["Nutrition","خۆراکناسی"]
+    ],
+    "example": [
+      "Imagine a family preparing to welcome a newborn. What would you ask so you could understand their care needs?",
+      "خێزانێک لەبەرچاو بگرە کە بۆ هاتنی ساوایەک ئامادە دەبێت. چی دەپرسیت بۆ تێگەیشتن لە پێداویستییەکانی چاودێرییان؟"
+    ]
+  },
+  "soran-technical-institute-nursing": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=86",
+    "courses": [
+      ["Maternity Nursing","پەرستاریی دایکان"],
+      ["Community Health Nursing","پەرستاریی تەندروستیی کۆمەڵگا"],
+      ["Adult Nursing 1","پەرستاریی گەورەساڵان ١"]
+    ],
+    "example": [
+      "Read a fictional handover note. Which changes would the next nurse need to hear about first?",
+      "تێبینییەکی خەیاڵیی گۆڕینی شەفت بخوێنەوە. پەرستاری شەفتی داهاتوو پێویستە سەرەتا لە کام گۆڕانکاری ئاگادار بێت؟"
+    ]
+  },
+  "soran-technical-institute-radiology": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=1183",
+    "courses": [
+      ["Introduction to Radiology","پێشەکیی تیشکناسی"],
+      ["Human Anatomy I","ئەناتۆمیی مرۆڤ ١"]
+    ],
+    "example": [
+      "Find the same bone on a labelled diagram and an X-ray. What makes it easier to recognise from one angle?",
+      "هەمان ئێسک لە نەخشەیەکی ناونیشانکراو و لە وێنەی تیشکی ئێکسدا بدۆزەوە. لە کام گۆشەوە ئاسانتر دەیناسیتەوە؟"
+    ]
+  },
+  "erbil-technical-medical-institute-anesthesia": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=654",
+    "courses": [
+      ["Intensive Care","چاودێریی چڕ"],
+      ["Professional Ethics","ڕەوشتی پیشەیی"],
+      ["Anesthesia I","بێهۆشکردن ١"]
+    ],
+    "example": [
+      "Read a mock theatre handover. What information about monitoring would the next team need to see clearly?",
+      "نموونەی تێبینیی گۆڕینی تیمی هۆڵی نەشتەرگەری بخوێنەوە. تیمەکە پێویستی بە چ زانیارییەکی ڕوون هەیە سەبارەت بە چاودێری؟"
+    ]
+  },
+  "erbil-technical-medical-institute-dental-assisting": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=649",
+    "courses": [
+      ["Dental Prevention","ڕێگری لە نەخۆشییەکانی ددان"],
+      ["Clinical Prosthodontics","جێگرەوەی ددانی کلینیکی"],
+      ["Public Health","تەندروستیی گشتی"]
+    ],
+    "example": [
+      "Prepare a simple explanation of a dental check-up for someone visiting a clinic for the first time.",
+      "بۆ کەسێک کە یەکەم جار سەردانی کلینیکی ددان دەکات، پشکنینەکە بە زمانێکی سادە ڕوون بکەرەوە."
+    ]
+  },
+  "erbil-technical-medical-institute-medical-laboratory-technology": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=645",
+    "courses": [
+      ["Immunology","بەرگریناسی"],
+      ["Clinical Chemistry I","کیمیای کلینیکی ١"],
+      ["Hematology","خوێنناسی"]
+    ],
+    "example": [
+      "Compare the units and reference ranges on two sample lab reports before you compare their numbers.",
+      "پێش ئەوەی ژمارەکانی دوو نموونەی ڕاپۆرتی تاقیگە بەراورد بکەیت، یەکە و مەودا ئاساییەکانیان بپشکنە."
+    ]
+  },
+  "erbil-technical-medical-institute-midwifery": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=652",
+    "courses": [
+      ["Ethics","ڕەوشت"],
+      ["Community Health Nursing","پەرستاریی تەندروستیی کۆمەڵ"],
+      ["Newborn Science","زانستی منداڵی تازەبوو"]
+    ],
+    "example": [
+      "Imagine a family preparing to welcome a newborn. What would you ask so you could understand their care needs?",
+      "خێزانێک لەبەرچاو بگرە کە بۆ هاتنی ساوایەک ئامادە دەبێت. چی دەپرسیت بۆ تێگەیشتن لە پێداویستییەکانی چاودێرییان؟"
+    ]
+  },
+  "erbil-technical-medical-institute-nursing": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=102",
+    "courses": [
+      ["Maternity Nursing","پەرستاریی دایکان"],
+      ["Human Growth & Development","گەشە و پەرەسەندنی مرۆڤ"],
+      ["Adult Nursing 1","پەرستاریی گەورەساڵان ١"]
+    ],
+    "example": [
+      "Read a fictional handover note. Which changes would the next nurse need to hear about first?",
+      "تێبینییەکی خەیاڵیی گۆڕینی شەفت بخوێنەوە. پەرستاری شەفتی داهاتوو پێویستە سەرەتا لە کام گۆڕانکاری ئاگادار بێت؟"
+    ]
+  },
+  "erbil-technical-medical-institute-optometry": {
+    "source": "https://archive.epu.edu.iq/erbil-technical-medical-institute/opteomtry-department/",
+    "courses": [
+      ["Anatomy & Physiology of the Eye","ئەناتۆمی و فیزیۆلۆژیای چاو"],
+      ["Optic Physics","فیزیای ڕووناکی"],
+      ["Refractive Errors I","هەڵەکانی شکاندنەوەی تیشک ١"]
+    ],
+    "example": [
+      "Trace light through a drawing of an eye and mark where it comes into focus.",
+      "ڕێڕەوی تیشک لە وێنەی چاوێکدا بکێشە و شوێنی کۆبوونەوەی دیاری بکە."
+    ]
+  },
+  "erbil-technical-medical-institute-pharmacy": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=647",
+    "courses": [
+      ["Pharmaceutics II","فارماسیوتیکس ٢"],
+      ["Industrial Pharmacy I","دەرمانسازیی پیشەسازی ١"],
+      ["Pharmaceutical Chemistry I","کیمیای دەرمانی ١"]
+    ],
+    "example": [
+      "Compare the label on a tablet with one on a liquid medicine. How is the amount of medicine expressed on each?",
+      "نووسینی سەر پاکەتێکی حەب بە هی دەرمانێکی شل بەراورد بکە. بڕی دەرمانەکە لە هەر یەکدا چۆن نووسراوە؟"
+    ]
+  },
+  "erbil-technical-medical-institute-radiology": {
+    "source": "https://archive.epu.edu.iq/erbil-technical-medical-institute/http-erbil-technical-medical-institute/",
+    "courses": [
+      ["Principles of Radiographic Imaging","بنەماکانی وێنەگرتن بە تیشک"],
+      ["Anatomy & Physiology","ئەناتۆمی و فیزیۆلۆژیا"],
+      ["Basic Radiation Physics","بنەماکانی فیزیای تیشک"]
+    ],
+    "example": [
+      "Find the same bone on a labelled diagram and an X-ray. What makes it easier to recognise from one angle?",
+      "هەمان ئێسک لە نەخشەیەکی ناونیشانکراو و لە وێنەی تیشکی ئێکسدا بدۆزەوە. لە کام گۆشەوە ئاسانتر دەیناسیتەوە؟"
+    ]
+  },
+  "koya-technical-institute-business-administration": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=473",
+    "courses": [
+      ["Marketing Management","بەڕێوەبردنی بازاڕگەری"],
+      ["Commercial Law","یاسای بازرگانی"],
+      ["Human Resources Management","بەڕێوەبردنی سەرچاوە مرۆییەکان"]
+    ],
+    "example": [
+      "A shop expects twice as many customers on Friday. Plan staffing and explain how you would know the plan worked.",
+      "دووکانێک چاوەڕوانی دوو ئەوەندە کڕیارە لە هەینی. کارمەندەکان دابەش بکە و ڕوون بکەرەوە چۆن دەزانیت پلانەکە سەرکەوتوو بووە."
+    ]
+  },
+  "koya-technical-institute-information-technology": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=487",
+    "courses": [
+      ["Object Oriented Programming","بەرنامەسازیی ئۆبجێکت‌تەوەر"],
+      ["Web Programming","بەرنامەسازیی وێب"],
+      ["Database Concepts","چەمکانی بنکەدراوە"]
+    ],
+    "example": [
+      "Sketch a course sign-up page and decide what information its database would need to store.",
+      "پەڕەی تۆمارکردن بۆ وانەیەک بکێشە و دیاری بکە بنکەدراوەکەی چ زانیارییەک دەبێت بپارێزێت."
+    ]
+  },
+  "koya-technical-institute-legal-administration": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=477",
+    "courses": [
+      ["Civil Contracts","گرێبەستە مەدەنییەکان"],
+      ["Administrative Law","یاسای کارگێڕی"],
+      ["Civil Procedure Law","یاسای دادبینیی مەدەنی"]
+    ],
+    "example": [
+      "Read a sample contract and highlight each party’s obligations. Which clause would you ask someone to clarify?",
+      "نموونەی گرێبەستێک بخوێنەوە و ئەرکەکانی هەر لایەنێک دیاری بکە. کام بڕگە پێویستی بە ڕوونکردنەوە هەیە؟"
+    ]
+  },
+  "koya-technical-institute-medical-laboratory-technology": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=451",
+    "courses": [
+      ["Hematopathology","نەخۆشیناسیی خوێن"],
+      ["Immunology","بەرگریناسی"],
+      ["Clinical Chemistry I","کیمیای کلینیکی ١"]
+    ],
+    "example": [
+      "Compare the units and reference ranges on two sample lab reports before you compare their numbers.",
+      "پێش ئەوەی ژمارەکانی دوو نموونەی ڕاپۆرتی تاقیگە بەراورد بکەیت، یەکە و مەودا ئاساییەکانیان بپشکنە."
+    ]
+  },
+  "koya-technical-institute-medical-laboratory-technology-taq-taq": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=594",
+    "courses": [
+      ["Clinical Chemistry I","کیمیای کلینیکی ١"],
+      ["Immunology","بەرگریناسی"],
+      ["Hematopathology","نەخۆشیناسیی خوێن"]
+    ],
+    "example": [
+      "Compare the units and reference ranges on two sample lab reports before you compare their numbers.",
+      "پێش ئەوەی ژمارەکانی دوو نموونەی ڕاپۆرتی تاقیگە بەراورد بکەیت، یەکە و مەودا ئاساییەکانیان بپشکنە."
+    ]
+  },
+  "koya-technical-institute-nursing": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=107",
+    "courses": [
+      ["Human Growth and Development","گەشە و پەرەسەندنی مرۆڤ"],
+      ["Community Health Nursing","پەرستاریی تەندروستیی کۆمەڵگا"],
+      ["Adult Nursing 1","پەرستاریی گەورەساڵان ١"]
+    ],
+    "example": [
+      "Read a fictional handover note. Which changes would the next nurse need to hear about first?",
+      "تێبینییەکی خەیاڵیی گۆڕینی شەفت بخوێنەوە. پەرستاری شەفتی داهاتوو پێویستە سەرەتا لە کام گۆڕانکاری ئاگادار بێت؟"
+    ]
+  },
+  "koya-technical-institute-nursing-taq-taq": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=493",
+    "courses": [
+      ["Maternity Nursing","پەرستاریی دایکان"],
+      ["Adult Nursing","پەرستاریی گەورەساڵان"],
+      ["Community Health Nursing","پەرستاریی تەندروستیی کۆمەڵگا"]
+    ],
+    "example": [
+      "Read a fictional handover note. Which changes would the next nurse need to hear about first?",
+      "تێبینییەکی خەیاڵیی گۆڕینی شەفت بخوێنەوە. پەرستاری شەفتی داهاتوو پێویستە سەرەتا لە کام گۆڕانکاری ئاگادار بێت؟"
+    ]
+  },
+  "koya-technical-institute-petrochemical-technology": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=464",
+    "courses": [
+      ["Instrumental Analysis","شیکاری بە ئامێر"],
+      ["Petroleum Wastewater","ئاوی پاشماوەی نەوت"],
+      ["Polymer Chemistry","کیمیای پۆلیمەر"]
+    ],
+    "example": [
+      "Look at two sample water-quality reports from a refinery. Which measurements let you compare the samples?",
+      "دوو نموونەی ڕاپۆرتی جۆری ئاو لە پاڵاوتگەیەک بخوێنەوە. بە کام پێوانەکان دەتوانیت نموونەکان بەراورد بکەیت؟"
+    ]
+  },
+  "koya-technical-institute-petroleum-technology-production-and-refining": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=559",
+    "courses": [
+      ["Heat and Mass Transfer","گواستنەوەی گەرما و ماددە"],
+      ["Well Logging","تۆمارکردنی داتای بیرە نەوتییەکان"],
+      ["Health Safety & Environment","تەندروستی و سەلامەتی و ژینگە"]
+    ],
+    "example": [
+      "Read a diagram of an oilfield. Where would you take measurements to understand what is underground?",
+      "نەخشەی کێڵگەیەکی نەوت بخوێنەوە. لە کوێ پێوانە وەردەگریت بۆ ئەوەی لە ژێر زەوی تێبگەیت؟"
+    ]
+  },
+  "koya-technical-institute-tourism-foundation-administration": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=503",
+    "courses": [
+      ["Hotel Management","بەڕێوەبردنی هۆتێل"],
+      ["Tourism Marketing","بازاڕگەریی گەشتیاری"],
+      ["Tourism Accounting","ژمێریاریی گەشتیاری"]
+    ],
+    "example": [
+      "Plan a weekend stay for visitors. Compare the cost of two options and how each supports local businesses.",
+      "مانەوەی گەشتیاران بۆ کۆتایی هەفتە پلان بکە. تێچووی دوو هەڵبژاردە و سوودیان بۆ کاروباری ناوخۆ بەراورد بکە."
+    ]
+  },
+  "khabat-technical-institute-commercial-foundations-administration": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=1089",
+    "courses": [
+      ["General Economy","ئابووریی گشتی"],
+      ["Human Resources Management","بەڕێوەبردنی سەرچاوە مرۆییەکان"],
+      ["Marketing Management","بەڕێوەبردنی بازاڕگەری"]
+    ],
+    "example": [
+      "A shop expects twice as many customers on Friday. Plan staffing and explain how you would know the plan worked.",
+      "دووکانێک چاوەڕوانی دوو ئەوەندە کڕیارە لە هەینی. کارمەندەکان دابەش بکە و ڕوون بکەرەوە چۆن دەزانیت پلانەکە سەرکەوتوو بووە."
+    ]
+  },
+  "khabat-technical-institute-community-health": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=1052",
+    "courses": [
+      ["Primary Health Care","چاودێریی سەرەتایی تەندروستی"],
+      ["Epidemiology","ئەپیدیمیۆلۆژیا"],
+      ["Health Inspection","پشکنینی تەندروستی"]
+    ],
+    "example": [
+      "Map access to health services in two neighbourhoods and identify one question the map leaves unanswered.",
+      "شوێنی خزمەتگوزارییە تەندروستییەکان لە دوو گەڕەکدا لەسەر نەخشە دیاری بکە و پرسیارێک بدۆزەوە کە نەخشەکە وەڵامی ناداتەوە."
+    ]
+  },
+  "khabat-technical-institute-hydroponics": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=1084",
+    "courses": [
+      ["Vegetable Production","بەرهەمهێنانی سەوزە"],
+      ["Plant Physiology","فیزیۆلۆژیای ڕووەک"],
+      ["Plant Nutrition","خۆراکی ڕووەک"]
+    ],
+    "example": [
+      "Compare plant growth records for two nutrient conditions. Which observations would help explain the difference?",
+      "تۆماری گەشەی ڕووەک لە دوو دۆخی خۆراکیی جیاوازدا بەراورد بکە. کام تێبینی یارمەتیت دەدات جیاوازییەکە ڕوون بکەیتەوە؟"
+    ]
+  },
+  "khabat-technical-institute-information-technology": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=385",
+    "courses": [
+      ["Database Concepts","چەمکانی بنکەدراوە"],
+      ["Web Programming","بەرنامەسازیی وێب"],
+      ["Object Oriented Programming","بەرنامەسازیی ئۆبجێکت‌تەوەر"]
+    ],
+    "example": [
+      "Sketch a course sign-up page and decide what information its database would need to store.",
+      "پەڕەی تۆمارکردن بۆ وانەیەک بکێشە و دیاری بکە بنکەدراوەکەی چ زانیارییەک دەبێت بپارێزێت."
+    ]
+  },
+  "khabat-technical-institute-legal-administration": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=400",
+    "courses": [
+      ["Civil Contracts","گرێبەستە مەدەنییەکان"],
+      ["Administrative Law","یاسای کارگێڕی"],
+      ["Civil Procedure Law I","یاسای دادبینیی مەدەنی ١"]
+    ],
+    "example": [
+      "Read a sample contract and highlight each party’s obligations. Which clause would you ask someone to clarify?",
+      "نموونەی گرێبەستێک بخوێنەوە و ئەرکەکانی هەر لایەنێک دیاری بکە. کام بڕگە پێویستی بە ڕوونکردنەوە هەیە؟"
+    ]
+  },
+  "choman-technical-institute-business-administration": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=415",
+    "courses": [
+      ["Commercial Law","یاسای بازرگانی"],
+      ["Human Resource Management","بەڕێوەبردنی سەرچاوە مرۆییەکان"],
+      ["Marketing Management","بەڕێوەبردنی بازاڕگەری"]
+    ],
+    "example": [
+      "A shop expects twice as many customers on Friday. Plan staffing and explain how you would know the plan worked.",
+      "دووکانێک چاوەڕوانی دوو ئەوەندە کڕیارە لە هەینی. کارمەندەکان دابەش بکە و ڕوون بکەرەوە چۆن دەزانیت پلانەکە سەرکەوتوو بووە."
+    ]
+  },
+  "choman-technical-institute-financial-administration": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=984",
+    "courses": [
+      ["Auditing","وردبینیی دارایی"],
+      ["Financial Management","بەڕێوەبردنی دارایی"],
+      ["Financial Risk Management","بەڕێوەبردنی مەترسیی دارایی"]
+    ],
+    "example": [
+      "Compare two ways to finance a shop’s expansion. How would a change in interest rates affect each option?",
+      "دوو ڕێگای دابینکردنی پارە بۆ فراوانکردنی دووکانێک بەراورد بکە. گۆڕانی ڕێژەی سوود چ کاریگەرییەکی لەسەر هەر کامیان هەیە؟"
+    ]
+  },
+  "choman-technical-institute-information-technology": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=117",
+    "courses": [
+      ["Computer Networks II","تۆڕەکانی کۆمپیوتەر ٢"],
+      ["Database Management Systems","سیستەمەکانی بەڕێوەبردنی بنکەدراوە"],
+      ["Web Programming","بەرنامەسازیی وێب"]
+    ],
+    "example": [
+      "Sketch a course sign-up page and decide what information its database would need to store.",
+      "پەڕەی تۆمارکردن بۆ وانەیەک بکێشە و دیاری بکە بنکەدراوەکەی چ زانیارییەک دەبێت بپارێزێت."
+    ]
+  },
+  "choman-technical-institute-technical-architecture": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=982",
+    "courses": [
+      ["3D Drawing","نەخشەکێشانی سێ‌ڕەهەندی"],
+      ["Structural Drawing I","نەخشەکێشانی پێکهاتە ١"],
+      ["Architectural Drawing II","نەخشەکێشانی تەلارسازی ٢"]
+    ],
+    "example": [
+      "Sketch a small room in plan and in three dimensions. Can someone locate the same doorway in both views?",
+      "ژوورێکی بچووک لە سەرەوە و بە سێ ڕەهەند بکێشە. ئایا کەسێک دەتوانێت هەمان دەرگا لە هەردوو وێنەکەدا بدۆزێتەوە؟"
+    ]
+  },
+  "mergasor-technical-institute-business-administration": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=122",
+    "courses": [
+      ["Secretary & Office Management","سکرتێری و بەڕێوەبردنی نووسینگە"],
+      ["Commercial Law","یاسای بازرگانی"],
+      ["Human Resources Management","بەڕێوەبردنی سەرچاوە مرۆییەکان"]
+    ],
+    "example": [
+      "A shop expects twice as many customers on Friday. Plan staffing and explain how you would know the plan worked.",
+      "دووکانێک چاوەڕوانی دوو ئەوەندە کڕیارە لە هەینی. کارمەندەکان دابەش بکە و ڕوون بکەرەوە چۆن دەزانیت پلانەکە سەرکەوتوو بووە."
+    ]
+  },
+  "mergasor-technical-institute-nursing": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=851",
+    "courses": [
+      ["Maternity Nursing","پەرستاریی دایکان"],
+      ["Community Health Nursing","پەرستاریی تەندروستیی کۆمەڵگا"],
+      ["Human Growth and Development","گەشە و پەرەسەندنی مرۆڤ"]
+    ],
+    "example": [
+      "Read a fictional handover note. Which changes would the next nurse need to hear about first?",
+      "تێبینییەکی خەیاڵیی گۆڕینی شەفت بخوێنەوە. پەرستاری شەفتی داهاتوو پێویستە سەرەتا لە کام گۆڕانکاری ئاگادار بێت؟"
+    ]
+  },
+  "mergasor-technical-institute-translation-techniques-english": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=152",
+    "courses": [
+      ["Translation from English to Kurdish","وەرگێڕان لە ئینگلیزییەوە بۆ کوردی"],
+      ["Translation from Kurdish to English","وەرگێڕان لە کوردییەوە بۆ ئینگلیزی"],
+      ["Interpreting","وەرگێڕانی زارەکی"]
+    ],
+    "example": [
+      "Translate a short announcement for a second audience. Which phrase needs a different expression to keep its meaning?",
+      "ڕاگەیەنراوێکی کورت بۆ خوێنەرانی زمانێکی تر وەربگێڕە. کام دەستەواژە پێویستی بە دەربڕینێکی جیاواز هەیە تا ماناکەی بپارێزێت؟"
+    ]
+  },
+  "erbil-technical-administrative-institute-accounting": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=97",
+    "courses": [
+      ["Specialized Accounting","ژمێریاریی پسپۆڕی"],
+      ["Intermediate Accounting","ژمێریاریی ناوەند"],
+      ["Cost Accounting","ژمێریاریی تێچوو"]
+    ],
+    "example": [
+      "Use a small shop’s sample receipts to separate sales from expenses and explain the month’s balance.",
+      "بە نموونەی پسوڵەکانی دووکانێک، فرۆشتن لە خەرجی جیا بکەرەوە و باڵانسی مانگەکە ڕوون بکەرەوە."
+    ]
+  },
+  "erbil-technical-administrative-institute-business-administration": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=680",
+    "courses": [
+      ["Commercial Law","یاسای بازرگانی"],
+      ["Human Resources Management","بەڕێوەبردنی سەرچاوە مرۆییەکان"],
+      ["Marketing Management","بەڕێوەبردنی بازاڕگەری"]
+    ],
+    "example": [
+      "A shop expects twice as many customers on Friday. Plan staffing and explain how you would know the plan worked.",
+      "دووکانێک چاوەڕوانی دوو ئەوەندە کڕیارە لە هەینی. کارمەندەکان دابەش بکە و ڕوون بکەرەوە چۆن دەزانیت پلانەکە سەرکەوتوو بووە."
+    ]
+  },
+  "erbil-technical-administrative-institute-human-resource-management": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=1000",
+    "courses": [
+      ["Occupational Health and Safety","تەندروستی و سەلامەتیی پیشەیی"],
+      ["Human Resources Information Systems","سیستەمەکانی زانیاریی سەرچاوە مرۆییەکان"],
+      ["Talent Management","بەڕێوەبردنی بەهرەکان"]
+    ],
+    "example": [
+      "A team needs a new employee. Decide which skills to assess and how to compare candidates fairly.",
+      "تیمێک پێویستی بە کارمەندێکی نوێ هەیە. کام توانا هەڵدەسەنگێنیت و چۆن بە دادپەروەری داواکاران بەراورد دەکەیت؟"
+    ]
+  },
+  "erbil-technical-administrative-institute-information-techniques-and-electronic-library": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=551",
+    "courses": [
+      ["Collection Building","پێکهێنانی کۆمەڵەی کتێب"],
+      ["Cataloging & Classification","بەفهرستکردن و پۆلێنکردن"],
+      ["Electronic Library","کتێبخانەی ئەلیکترۆنی"]
+    ],
+    "example": [
+      "Catalogue a book that covers two subjects. How would a reader discover it under either one?",
+      "کتێبێک کە دوو بابەت دەگرێتەوە بخەرە فهرستەوە. خوێنەر چۆن لە ڕێی هەر یەک لە بابەتەکانەوە دەیدۆزێتەوە؟"
+    ]
+  },
+  "erbil-technical-administrative-institute-legal-administration": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=531",
+    "courses": [
+      ["Civil Contracts","گرێبەستە مەدەنییەکان"],
+      ["Civil Procedure Law","یاسای دادبینیی مەدەنی"],
+      ["Administrative Law","یاسای کارگێڕی"]
+    ],
+    "example": [
+      "Read a sample contract and highlight each party’s obligations. Which clause would you ask someone to clarify?",
+      "نموونەی گرێبەستێک بخوێنەوە و ئەرکەکانی هەر لایەنێک دیاری بکە. کام بڕگە پێویستی بە ڕوونکردنەوە هەیە؟"
+    ]
+  },
+  "erbil-technical-administrative-institute-management-information-systems": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=681",
+    "courses": [
+      ["Web Development","گەشەپێدانی وێب"],
+      ["Database","بنکەدراوە"],
+      ["Human Resource Management","بەڕێوەبردنی سەرچاوە مرۆییەکان"]
+    ],
+    "example": [
+      "A library tracks loans on paper. Design a table that lets staff find which books are due back today.",
+      "کتێبخانەیەک خواستنی کتێب لەسەر کاغەز تۆمار دەکات. خشتەیەک دابڕێژە بۆ دۆزینەوەی ئەو کتێبانەی ئەمڕۆ دەبێت بگەڕێنرێنەوە."
+    ]
+  },
+  "erbil-technical-administrative-institute-marketing-management": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=682",
+    "courses": [
+      ["Public Relations","پەیوەندییە گشتییەکان"],
+      ["International Marketing","بازاڕگەریی نێودەوڵەتی"],
+      ["Promotion Management","بەڕێوەبردنی بانگەشە"]
+    ],
+    "example": [
+      "Choose two audiences for the same product. How would you change the message for each?",
+      "دوو گرووپی کڕیار بۆ هەمان بەرهەم هەڵبژێرە. پەیامەکە چۆن بۆ هەر کامیان دەگۆڕیت؟"
+    ]
+  },
+  "erbil-technical-administrative-institute-media-techniques": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=539",
+    "courses": [
+      ["Announcing Arts","هونەری پێشکەشکردن"],
+      ["TV Editing","مۆنتاژی تەلەڤزیۆنی"],
+      ["Media Campaign","هەڵمەتی میدیایی"]
+    ],
+    "example": [
+      "Turn an interview into a short news item. Which quotation would you keep, and what fact would you check first?",
+      "چاوپێکەوتنێک بکە بە هەواڵێکی کورت. کام وتە دەپارێزیت و سەرەتا کام زانیاری دەپشکنیت؟"
+    ]
+  },
+  "erbil-technical-administrative-institute-tour-guide-management": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=670",
+    "courses": [
+      ["Agro Tourism","گەشتیاریی کشتوکاڵی"],
+      ["Eco-Tourism","گەشتیاریی ژینگەیی"],
+      ["Tour Guide I","ڕێبەری گەشتیاری ١"]
+    ],
+    "example": [
+      "Plan a walking tour with three stops. How would you explain each place to someone visiting for the first time?",
+      "گەشتێکی پیاسە بە سێ وێستگەوە پلان بکە. هەر شوێنێک چۆن بۆ میوانێکی تازە ڕوون دەکەیتەوە؟"
+    ]
+  },
+  "erbil-technical-administrative-institute-tourism-foundation-administration": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=678",
+    "courses": [
+      ["Sustainable Tourism Development","گەشەپێدانی گەشتیاریی بەردەوام"],
+      ["Tourism Accounting","ژمێریاریی گەشتیاری"],
+      ["Hotel Management","بەڕێوەبردنی هۆتێل"]
+    ],
+    "example": [
+      "Plan a weekend stay for visitors. Compare the cost of two options and how each supports local businesses.",
+      "مانەوەی گەشتیاران بۆ کۆتایی هەفتە پلان بکە. تێچووی دوو هەڵبژاردە و سوودیان بۆ کاروباری ناوخۆ بەراورد بکە."
+    ]
+  },
+  "erbil-technical-administrative-institute-translation-techniques": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=683",
+    "courses": [
+      ["Translation from English to Kurdish","وەرگێڕان لە ئینگلیزییەوە بۆ کوردی"],
+      ["Language and Culture","زمان و کەلتوور"],
+      ["Academic Writing","نووسینی ئەکادیمی"]
+    ],
+    "example": [
+      "Translate a short announcement for a second audience. Which phrase needs a different expression to keep its meaning?",
+      "ڕاگەیەنراوێکی کورت بۆ خوێنەرانی زمانێکی تر وەربگێڕە. کام دەستەواژە پێویستی بە دەربڕینێکی جیاواز هەیە تا ماناکەی بپارێزێت؟"
+    ]
+  },
+  "koya-technical-institute-business-administration-taq-taq": {
+    "source": "https://archive.epu.edu.iq/koya-technical-institute/tourism-foundation-administration/",
+    "courses": [
+      ["Managerial Correspondence","نامەنووسیی کارگێڕی"],
+      ["Marketing Management","بەڕێوەبردنی بازاڕگەری"],
+      ["Human Resources Management","بەڕێوەبردنی سەرچاوە مرۆییەکان"]
+    ],
+    "example": [
+      "A shop expects twice as many customers on Friday. Plan staffing and explain how you would know the plan worked.",
+      "دووکانێک چاوەڕوانی دوو ئەوەندە کڕیارە لە هەینی. کارمەندەکان دابەش بکە و ڕوون بکەرەوە چۆن دەزانیت پلانەکە سەرکەوتوو بووە."
+    ]
+  },
+  "koya-technical-institute-community-health": {
+    "source": "https://archive.epu.edu.iq/koya-technical-institute/community-health-department-koya/",
+    "courses": [
+      ["Community Health I","تەندروستیی کۆمەڵگا ١"],
+      ["Nursing & First Aid","پەرستاری و فریاگوزاریی سەرەتایی"],
+      ["Physiology","فیزیۆلۆژیا"]
+    ],
+    "example": [
+      "Map access to health services in two neighbourhoods and identify one question the map leaves unanswered.",
+      "شوێنی خزمەتگوزارییە تەندروستییەکان لە دوو گەڕەکدا لەسەر نەخشە دیاری بکە و پرسیارێک بدۆزەوە کە نەخشەکە وەڵامی ناداتەوە."
+    ]
+  },
+  "koya-technical-institute-midwifery": {
+    "source": "https://archive.epu.edu.iq/koya-technical-institute/midwifery/",
+    "courses": [
+      ["Obstetrics I","زانستی منداڵبوون ١"],
+      ["Fundamentals of Nursing","بنەماکانی پەرستاری"],
+      ["Anatomy and Physiology","ئەناتۆمی و فیزیۆلۆژیا"]
+    ],
+    "example": [
+      "Imagine a family preparing to welcome a newborn. What would you ask so you could understand their care needs?",
+      "خێزانێک لەبەرچاو بگرە کە بۆ هاتنی ساوایەک ئامادە دەبێت. چی دەپرسیت بۆ تێگەیشتن لە پێداویستییەکانی چاودێرییان؟"
+    ]
+  },
+  "khabat-technical-institute-food-security-and-public-health": {
+    "source": "https://academicstaff.epu.edu.iq/directory/zhyan.ahmed/teaching/1134_teaching_1_20230621113814282392.pdf",
+    "program": "2022–2023",
+    "courses": [
+      ["Food Safety","سەلامەتیی خۆراک"],
+      ["Farm and Storage Management","بەڕێوەبردنی کێڵگە و کۆگا","https://academicstaff.epu.edu.iq/directory/neyaz.mustafa/teaching/345_teaching_1_20230606060449705332.pdf"],
+      ["General Microbiology","وردەزیندەناسیی گشتی","https://academicstaff.epu.edu.iq/directory/ausama.safar/teaching/902_teaching_1_20230619075636492077.pdf"]
+    ],
+    "example": [
+      "Follow a food product from delivery to storage. Where would you check its condition and record what you saw?",
+      "بەدوای بەرهەمێکی خۆراکیدا بچۆ لە گەیاندنەوە تا کۆگاکردن. لە کوێ دۆخەکەی دەپشکنیت و تێبینییەکانت تۆمار دەکەیت؟"
+    ]
+  },
+  "mergasor-technical-institute-medicinal-plants": {
+    "source": "https://academicstaff.epu.edu.iq/directory/ali.mer/teaching/6003_teaching_1_2025062908450374759.pdf",
+    "program": "2024–2025",
+    "courses": [
+      ["Analytical Chemistry","کیمیای شیکاری"],
+      ["English Skills","تواناکانی زمانی ئینگلیزی","https://academicstaff.epu.edu.iq/directory/ali.mer/teaching/6004_teaching_1_20250629084805498098.pdf"]
+    ],
+    "example": [
+      "Compare two measurement results for the same sample. How would you report the difference and its uncertainty?",
+      "دوو ئەنجامی پێوانەکردن بۆ هەمان نموونە بەراورد بکە. جیاوازییەکە و ئاستی نادڵنیاییەکەی چۆن تۆمار دەکەیت؟"
+    ]
+  },
+  "erbil-technical-administrative-institute-quality-assurance-and-insurance": {
+    "source": "https://moodle.epu.edu.iq/course/index.php?categoryid=1174",
+    "courses": [
+      ["Liability Insurance","بیمەی بەرپرسیارێتی"],
+      ["Insurance Companies Accounting","ژمێریاریی کۆمپانیاکانی بیمە"],
+      ["Insurance Marketing","بازاڕگەریی بیمە"]
+    ],
+    "example": [
+      "Compare two fictional policies for a shop. Which losses does each cover, and what questions would you ask?",
+      "دوو نموونەی گرێبەستی بیمە بۆ دووکانێک بەراورد بکە. هەر یەک کام زیان دەگرێتەوە و چ پرسیارێکت هەیە؟"
+    ]
+  }
+}

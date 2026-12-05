@@ -1,0 +1,6 @@
+<button class="save-major" type="button" data-save-major="{{ department.id }}"
+        data-save-error="{{ t('Saved majors are unavailable in this browser.') }}"
+        aria-label="{{ t('Save program') }} — {{ t(department.name) }} ({{ university.short_name }})"
+        aria-pressed="false" hidden>
+    <span data-save-label>{{ t("Save") }}</span><span data-saved-label hidden>{{ t("Saved") }}</span>
+</button>

@@ -1,0 +1,8 @@
+<div class="major-nav-bar">
+    <div class="home-shell major-nav-inner">
+        <nav class="major-nav-links" aria-label="{{ t('Major navigation') }}">
+            <a href="{{ url_for('home', _anchor='find-a-major') }}">{{ t('Find a major') }}</a>
+            <a href="{{ url_for('saved_majors') }}"{% if request.endpoint == 'saved_majors' %} aria-current="page"{% endif %}>{{ t('Saved majors') }}</a>
+        </nav>
+    </div>
+</div>

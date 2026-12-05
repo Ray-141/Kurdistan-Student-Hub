@@ -53,18 +53,47 @@
     text-underline-offset: 5px;
 }
 
+.home-brand-group {
+    display: flex;
+    align-items: center;
+    gap: clamp(8px, 1.5vw, 20px);
+    max-inline-size: 100%;
+}
+
+.home-brand-group .language-switch {
+    display: inline-flex;
+    flex-shrink: 0;
+    align-items: center;
+    min-height: 44px;
+    padding-inline: 10px;
+    border: 1px solid var(--home-rule);
+    border-radius: 7px;
+    background: var(--home-night);
+    color: var(--home-cream);
+    font-family: inherit;
+    font-size: .9rem;
+    font-weight: 650;
+    line-height: 1.2;
+    white-space: nowrap;
+    text-decoration: none;
+}
+
+.home-brand-group .language-switch:hover { background: var(--home-panel-hover); text-decoration: none; }
+.home-brand-group .language-switch:focus-visible { outline: 2px solid var(--home-cream); outline-offset: 2px; }
+
 .home-brand {
     display: inline-flex;
     align-items: center;
     gap: 10px;
     min-height: 44px;
-    white-space: nowrap;
+    min-inline-size: 0;
 }
 
 .home-header .home-brand:hover { text-decoration: none; }
 
 .home-brand-mark {
     display: block;
+    flex-shrink: 0;
     width: clamp(44px, 4vw, 56px);
     height: auto;
     filter: drop-shadow(0 1px 2px #182e32);
@@ -76,7 +105,9 @@
     text-shadow: 0 1px 4px #1d282a;
 }
 
-.home-brand-name span {
+.home-brand-name span { overflow-wrap: anywhere; }
+
+.home-brand-second-line {
     display: block;
     margin-top: 4px;
     font: 700 10px/1.2 Arial, sans-serif;
@@ -220,7 +251,7 @@
     text-shadow: 0 2px 6px rgb(18 29 41 / 42%), 0 3px 20px rgb(18 29 41 / 38%);
 }
 
-.parallax__title span { white-space: nowrap; }
+.parallax__title-second-line { white-space: nowrap; }
 
 .parallax__subtitle {
     margin: 0;
@@ -268,7 +299,7 @@
 @media (max-width: 650px) {
     .parallax__layer-title { padding-bottom: clamp(64px, 8svh, 80px); }
     .parallax__title { font-size: clamp(34px, 10vw, 44px); }
-    .parallax__title span { display: block; }
+    .parallax__title-second-line { display: block; }
     .parallax__subtitle { max-inline-size: 24ch; }
 }
 
@@ -488,11 +519,28 @@
 .home-university-list a:focus-visible { outline-offset: -4px; }
 .home-header nav { flex-wrap: wrap; }
 [dir="rtl"] .ksh-theme { font-family: "Noto Sans Arabic", Tahoma, sans-serif; }
-[dir="rtl"] .ksh-theme :is(h1,h2,h3,strong,.home-brand-name,.home-brand-name span) {
+[dir="rtl"] .ksh-theme :is(h1,h2,h3,strong,.home-brand-name,.home-brand-second-line) {
     font-family: Leraw, "Noto Sans Arabic", sans-serif;
     letter-spacing: normal;
     line-height: 1.45;
 }
+
+@media (max-width: 650px) {
+    :lang(ckb) .site-title-first-line {
+        font-family: "Noto Sans Arabic", Tahoma, sans-serif;
+        font-style: normal;
+        font-weight: 800;
+    }
+
+    :lang(ckb) .parallax__title .site-title-first-line {
+        font-size: clamp(30px, 8.4vw, 38px);
+    }
+
+    :lang(ckb) .home-brand-name .site-title-first-line {
+        font-size: 19px;
+    }
+}
+
 [dir="rtl"] .home-university-arrow { transform: scaleX(-1); }
 [dir="rtl"] .breadcrumb, [dir="rtl"] .directory-card { text-align: start; }
 
@@ -621,6 +669,45 @@
 }
 .ksh-theme .home-header { z-index: 5; }
 .site-navigation { align-items: center; }
+.major-nav-bar {
+    position: relative;
+    background: var(--home-panel);
+    border-block: 1px solid var(--home-rule);
+}
+
+.major-nav-inner, .major-nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px clamp(8px, 2vw, 24px);
+}
+
+.major-nav-inner {
+    padding-block: 6px;
+}
+
+.ksh-theme .major-nav-bar a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding-inline: clamp(8px, 1.4vw, 16px);
+    border-radius: 7px;
+    color: var(--home-ink);
+    font-weight: 650;
+    text-decoration: none;
+}
+
+.ksh-theme .major-nav-bar a:hover,
+.ksh-theme .major-nav-bar a[aria-current="page"] {
+    background: var(--home-panel-hover);
+    color: var(--home-cream);
+}
+
+.ksh-theme .major-nav-bar a:focus-visible {
+    outline: 2px solid var(--home-cream);
+    outline-offset: 2px;
+}
+
 .nav-directory { position: relative; }
 .nav-directory summary {
     cursor: pointer;

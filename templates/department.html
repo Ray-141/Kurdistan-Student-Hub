@@ -1,4 +1,5 @@
 {% extends "directory.html" %}
+{% from "_directory_hero.html" import directory_hero %}
 {% block title %}{{ t(department.name) }}{% endblock %}
 {% block content %}
 <main class="content">
@@ -12,13 +13,101 @@
             <span aria-current="page">{{ t(department.name) }}</span>
         </nav>
 
-        <section class="hero directory-hero">
-            <h1>{{ t(department.name) }}</h1>
+        {% call directory_hero(t(department.name), train_banner=true) %}
             <p>{{ t(college.name) }} &middot; {{ t(college.location) }}</p>
             {% if department.awards %}
                 <p>{{ department.awards | map('translate') | join(' / ') }}</p>
             {% endif %}
+            {% if intro %}<p class="directory-intro">{{ intro }}</p>{% endif %}
+            {% include "_save_major.html" %}
+        {% endcall %}
+
+        {% set guide = department.study_guide %}
+        {% if guide %}
+        <section class="card study-guide" aria-labelledby="study-heading">
+            <h2 id="study-heading">{{ t("What would I study?") }}</h2>
+            {% if guide.program %}<p><bdi>{{ t(guide.program) }}</bdi></p>{% endif %}
+            {% if years %}
+            <h3>{{ t("Explore by year") }}</h3>
+            <p>{{ t("The university lists these courses by year. Semester placements are unverified.") }}</p>
+            {% for titles in years %}
+            <details class="study-term" id="year-{{ loop.index }}"><summary>{{ t("Year") }} {{ loop.index }} <small>· {{ titles|length }} {{ t("subjects listed") }}</small></summary>
+                <ul>{% for title in titles %}
+                    <li><bdi>{{ course_names.get(title, t(title)) if rtl else title }}</bdi><p>{{ course_notes[title][1 if rtl else 0] }}</p></li>
+                {% endfor %}</ul>
+                <a href="{{ guide.source }}">{{ t("View the university source") }}</a>
+            </details>
+            {% endfor %}
+            {% endif %}
+            {% for group in ranges %}
+            <details class="study-term" id="range-{{ group.first }}"><summary>{{ t("Semesters") }} {{ group.first }}–{{ group.last }} · {{ t("Exact semester unverified") }}</summary>
+                <ul>{% for title in group.courses %}<li><bdi>{{ course_names.get(title, t(title)) if rtl else title }}</bdi></li>{% endfor %}</ul>
+                <a href="{{ group.source }}">{{ t("View the university source") }}</a>
+            </details>
+            {% endfor %}
+            <h3>{{ t("Explore by semester") }}</h3>
+            <p>{{ t("Open a semester to see the subjects listed by the university.") }}</p>
+            {% for term in semesters %}
+            <details class="study-term" name="curriculum">
+                <summary>{{ t("Semester") }} {{ term.number }} <small>· {% if term.courses %}{{ term.courses|length }} {{ t("subjects listed") }}{% else %}{{ t("Course list unverified") }}{% endif %}</small></summary>
+                {% if term.courses %}
+                <ul>
+                    {% for title in term.courses %}
+                    <li><bdi>{{ course_names.get(title, t(title)) if rtl else title }}</bdi>{% if title in term.electives %} · {{ t("Elective") }}{% endif %}
+                        {% if term.review or title in term.get('uncertain', {}) %} · {{ t("Needs review") }}{% endif %}
+                        {% if title in term.get('sources', {}) %}<a href="{{ term.sources[title] }}">{{ t("Course source") }}</a>{% endif %}
+                        {% if title in course_notes %}<p>{{ course_notes[title][1 if rtl else 0] }}</p>{% endif %}
+                    </li>
+                    {% endfor %}
+                </ul>
+                <a href="{{ term.source }}">{{ t("Archived university curriculum") if term.archive else t("View the university source") }}</a>
+                {% else %}
+                <p>{{ t("KSH has not verified which courses belong to this semester.") }}</p>
+                {% if years %}<a href="#year-{{ (term.number + 1) // 2 }}">{{ t("Year") }} {{ (term.number + 1) // 2 }}</a> · {% endif %}
+                {% for group in ranges if group.first <= term.number <= group.last %}<a href="#range-{{ group.first }}">{{ t("Semesters") }} {{ group.first }}–{{ group.last }}</a> · {% endfor %}
+                <a href="{{ guide.source }}">{{ t("View the university source") }}</a>
+                {% endif %}
+            </details>
+            {% endfor %}
+            <details class="study-term"><summary>{{ t("Program overview") }}</summary>
+            <h3>{{ t("Study topics") if guide.topics else t("Sample courses") }}</h3>
+            <ul>
+                {% for course in guide.courses %}
+                    <li>
+                        {% if course|length > 2 %}<a href="{{ course[2] }}">{% endif %}<bdi>{{ course[1 if rtl else 0] }}</bdi>{% if course|length > 2 %}</a>{% endif %}
+                        <p>{{ course_notes[course[0]][1 if rtl else 0] }}</p>
+                    </li>
+                {% endfor %}
+            </ul>
+            <a href="{{ guide.source }}">{{ t("View the university source") }}</a>
+            </details>
+            <ul class="directory-links">
+                <li><a href="{{ url_for('static', filename='KSH-curriculum-review.pdf') }}">{{ t("Courses to review (PDF)") }}</a></li>
+                <li><a href="{{ url_for('static', filename='KSH-missing-semesters.pdf') }}">{{ t("Semesters with no course list (PDF)") }}</a></li>
+            </ul>
         </section>
+        <section class="card study-guide">
+            <h2>{{ t("Picture yourself doing this") }}</h2>
+            <p>{{ guide.example[1 if rtl else 0] }}</p>
+            {% if work %}
+            {% set project = work.ckb if rtl else work.en %}
+            <h3>{{ project[0] }}</h3>
+            <p>{{ project[1] }}</p>
+            <p>{{ work.follow_up[1 if rtl else 0] }}</p>
+            {% endif %}
+        </section>
+        {% if careers %}
+        <section class="card study-guide">
+            <h2>{{ t("Career paths") }}</h2>
+            <dl class="career-paths">
+                {% for role in careers %}
+                {% set entry = role.ckb if rtl else role.en %}
+                <dt>{{ entry[0] }}</dt><dd>{{ entry[1] }}</dd>
+                {% endfor %}
+            </dl>
+        </section>
+        {% endif %}
+        {% endif %}
 
         <section class="card">
             <h2>{{ t("Program and admissions information") }}</h2>

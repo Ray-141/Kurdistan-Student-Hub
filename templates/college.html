@@ -1,4 +1,5 @@
 {% extends "directory.html" %}
+{% from "_directory_hero.html" import directory_hero %}
 {% block title %}{{ t(college.name) }}{% endblock %}
 {% block content %}
 <main class="content">
@@ -10,11 +11,10 @@
             <span aria-current="page">{{ t(college.name) }}</span>
         </nav>
 
-        <section class="hero directory-hero">
-            <h1>{{ t(college.name) }}</h1>
+        {% call directory_hero(t(college.name), train_banner=true) %}
             <p>{{ t(college.location) }}</p>
-            {% if college.summary %}<p>{{ t(college.summary) }}</p>{% endif %}
-        </section>
+            {% if intro %}<p class="directory-intro">{{ intro }}</p>{% endif %}
+        {% endcall %}
 
         {% if college.departments %}
         <section aria-labelledby="departments-heading">

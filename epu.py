@@ -2,6 +2,8 @@
 
 import re
 
+from study_data import load_guides
+
 
 PROGRAMS = "https://epu.edu.iq/en/programs"
 REGISTRATION = "https://apply.epu.edu.iq/?lang=E"
@@ -9,6 +11,7 @@ ARCHIVE = "https://archive.epu.edu.iq/"
 DIPLOMA = ("Technical diploma",)
 BACHELOR = ("Bachelor's degree",)
 BOTH = DIPLOMA + BACHELOR
+STUDY_GUIDES = load_guides("epu")
 
 
 def registration_page(college_number):
@@ -25,9 +28,11 @@ def institution(
     for program in programs:
         title, awards = (program, default_awards) if isinstance(program, str) else program
         department_slug = re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")
+        department_id = existing_department_ids.get(title, f"{slug}-{department_slug}")
         departments.append({
-            "id": existing_department_ids.get(title, f"{slug}-{department_slug}"),
+            "id": department_id,
             "name": title,
+            "study_guide": STUDY_GUIDES.get(department_id),
             "awards": awards,
             "resources": program_resources.get(title, ()),
         })

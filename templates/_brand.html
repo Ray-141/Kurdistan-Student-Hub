@@ -1,4 +1,7 @@
-<a class="home-brand" href="{{ brand_url }}" aria-label='{{ t("Kurdistan Student Hub home") }}'>
-    <img class="home-brand-mark" src="{{ url_for('static', filename='images/ksh-logo.svg') }}" width="56" height="48" alt="">
-    <span class="home-brand-name">{{ t("Kurdistan") }} <span>{{ t("Student Hub") }}</span></span>
-</a>
+<div class="home-brand-group">
+    <a class="home-brand" href="{{ brand_url }}" aria-label='{{ t("Kurdistan Student Hub home") }}'>
+        <img class="home-brand-mark" src="{{ url_for('static', filename='images/ksh-logo.svg') }}" width="56" height="48" alt="">
+        <span class="home-brand-name"><span class="site-title-first-line">{{ t("Kurdistan") }}</span> <span class="home-brand-second-line">{{ t("Student Hub") }}</span></span>
+    </a>
+    {% include "_language.html" %}
+</div>

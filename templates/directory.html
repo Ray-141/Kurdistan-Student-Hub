@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
     <link rel="stylesheet" href="{{ url_for('static', filename='css/home.css') }}">
     <link rel="stylesheet" href="{{ url_for('static', filename='css/university.css') }}">
+    {% if request.endpoint in ('department_detail', 'saved_majors') %}{% include "_saved_assets.html" %}{% endif %}
 </head>
 <body class="ksh-theme university-page">
 
@@ -17,6 +18,7 @@
         {% endwith %}
         {% include "_main_nav.html" %}
     </header>
+    {% include "_major_nav.html" %}
     {% block content %}{% endblock %}
 </body>
 </html>
