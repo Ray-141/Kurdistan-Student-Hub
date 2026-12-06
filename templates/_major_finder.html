@@ -9,10 +9,11 @@
             {% if search_query %}<input type="hidden" name="q" value="{{ search_query }}">{% endif %}
             {% for key in major_selection %}<input type="hidden" name="compare" value="{{ key }}">{% endfor %}
             <div class="major-search-field">
-                <label for="major-input">{{ t("Search majors") }}</label>
-                <input type="search" id="major-input" name="major" placeholder="{{ t('Try Nursing or Computer Science') }}" value="{{ major_query }}">
-                <ul id="major-options" role="listbox" aria-label="{{ t('Suggested majors') }}" hidden></ul>
-                <script type="application/json" id="major-suggestions-data">{{ major_suggestions | tojson }}</script>
+                <label for="major-input">{{ t("Search by major or interest") }}</label>
+                <input type="search" id="major-input" name="major" placeholder="{{ t('Try Nursing or working with numbers') }}" value="{{ major_query }}">
+                <ul id="major-options" role="listbox" aria-label="{{ t('Search suggestions') }}" hidden></ul>
+                <script type="application/json" id="major-suggestions-data"
+                        data-abbreviations='{{ major_abbreviations | tojson }}'>{{ major_suggestions | tojson }}</script>
             </div>
             <label>{{ t("University") }}
                 <select name="campus">
@@ -24,13 +25,9 @@
             </label>
             <button class="major-primary" type="submit">{{ t("Search") }}</button>
         </form>
-        <div class="major-suggestions">
-            {% for subject in ("Nursing", "Computer Science", "Accounting") %}
-                <a href="{{ finder_url(major=subject, page=1) }}"{% if major_query == subject %} aria-current="true"{% endif %}>{{ t(subject) }}</a>
-            {% endfor %}
-            {% if major_query or major_campus %}<a href="{{ finder_url(major='', campus='', page=1, browse=None) }}">{{ t("Clear filters") }}</a>{% endif %}
-            {% if not major_query and not major_campus and not request.args.get('browse') %}<a href="{{ finder_url(page=1, browse=1) }}">{{ t("Browse all majors") }}</a>{% endif %}
-        </div>
+        {% if major_query or major_campus %}
+            <a class="major-clear-filters" href="{{ finder_url(major='', campus='', page=1, browse=None) }}">{{ t("Clear filters") }}</a>
+        {% endif %}
 
         <div class="major-shortlist" id="major-shortlist" tabindex="-1">
             <div><strong>{{ t("Compare majors") }}</strong>
@@ -67,6 +64,9 @@
                             <p>{{ t(university.name) }}</p>
                             <h4>{{ t(department.name) }}</h4>
                             <p>{{ t(college.name) }} <span aria-hidden="true">·</span> {{ t(college.location) }}</p>
+                            {% if department.id in major_activities %}
+                                <p><strong>{{ t("Sample activity") }}</strong><br>{{ major_activities[department.id] }}</p>
+                            {% endif %}
                             <div class="major-card-actions">
                                 <a href="{{ url_for('department_detail', department_id=department.id) }}">{{ t("View program") }} <span aria-hidden="true">↗</span></a>
                                 {% include "_save_major.html" %}
@@ -89,7 +89,7 @@
                 </nav>
             {% endif %}
         {% else %}
-            <p class="major-empty">{{ t("No programs match. Try a different major or university.") }}</p>
+            <p class="major-empty">{{ t("No programs match. Try a different major, interest, or university.") }}</p>
         {% endif %}
         {% endif %}
 

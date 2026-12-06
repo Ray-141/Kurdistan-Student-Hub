@@ -1,3 +1,5 @@
+import re
+
 from flask import Flask, abort, render_template, request, url_for
 
 from epu import epu
@@ -21,6 +23,54 @@ major_suggestions = [
     (department["name"], SORANI.get(department["name"], department["name"]), university["id"])
     for university, _, department in major_directory.values()
 ]
+
+
+def normalize_major_term(text):
+    text = text.casefold().replace("ك", "ک").replace("ي", "ی")
+    return re.sub(r"[\W_]+", " ", text).strip()
+
+
+def within_one_edit(first, second):
+    """Match a missing, extra, replaced, or swapped letter in a program name."""
+    if abs(len(first) - len(second)) > 1:
+        return False
+    if len(first) > len(second):
+        first, second = second, first
+    mismatch = next((i for i, (left, right) in enumerate(zip(first, second)) if left != right), len(first))
+    if len(first) < len(second):
+        return first[mismatch:] == second[mismatch + 1:]
+    if first[mismatch + 1:] == second[mismatch + 1:]:
+        return True
+    return (first[mismatch:mismatch + 2] == second[mismatch:mismatch + 2][::-1]
+            and first[mismatch + 2:] == second[mismatch + 2:])
+
+
+major_abbreviation_groups = (
+    (("it", "i.t.", "ئای تی", "ئایتی"), (
+        "Information Technology", "Computer Science and Information Technology",
+        "Information Systems Engineering", "Management Information Systems",
+    )),
+    (("cs", "c.s.", "سی ئێس", "سی ئیس"), ("Computer Science", "Computer Science and Information Technology")),
+)
+major_abbreviations = {
+    normalize_major_term(abbreviation): {name: rank for rank, name in enumerate(programs)}
+    for abbreviations, programs in major_abbreviation_groups
+    for abbreviation in abbreviations
+}
+
+
+major_interest_lookup = {}
+for interest in load_guides("major_interests"):
+    english, sorani, aliases = interest["en"], interest["ckb"], interest["aliases"]
+    department_ranks = {name: index for index, name in enumerate(interest["departments"])}
+    for phrase in (english, sorani, *aliases):
+        major_interest_lookup[normalize_major_term(phrase)] = department_ranks
+    campuses = {
+        university["id"] for university, _, department in major_directory.values()
+        if department["name"] in department_ranks
+    }
+    major_suggestions.extend((english, sorani, campus, aliases) for campus in sorted(campuses))
+
 semester_guides = load_guides("semesters")
 year_courses = load_guides("year_courses")
 course_ranges = load_guides("course_ranges")
@@ -125,34 +175,61 @@ def home():
 
 def major_finder():
     query = request.args.get("major", "").strip()
+    term = normalize_major_term(query)
+    interest = major_interest_lookup.get(term)
+    ranks = interest if interest is not None else major_abbreviations.get(term)
     campus = request.args.get("campus", "")
     if campus not in {university["id"] for university in universities}:
         campus = ""
 
-    words = query.casefold().split()
+    available = [entry for entry in major_directory.values() if not campus or entry[0]["id"] == campus]
+    folded_query = query.casefold()
+    words = folded_query.split()
     results = []
-    for university, college, department in major_directory.values():
-        if campus and university["id"] != campus:
+    for university, college, department in available:
+        if ranks is not None:
+            if department["name"] in ranks:
+                results.append((university, college, department))
             continue
         names = (department["name"], college["name"], university["name"], college["location"])
         searchable = " ".join((*names, *(SORANI.get(name, "") for name in names), university["short_name"]))
         if all(word in searchable.casefold() for word in words):
             results.append((university, college, department))
+
+    if not results and ranks is None and len(term) >= 4:
+        for entry in available:
+            name = entry[2]["name"]
+            if any(within_one_edit(term, normalize_major_term(label)) for label in (name, SORANI.get(name, name))):
+                results.append(entry)
+
     def relevance(entry):
         university, _, department = entry
         name = department["name"]
         names = (name.casefold(), SORANI.get(name, name).casefold())
-        term = query.casefold()
-        rank = 0 if term in names else 1 if any(value.startswith(term) for value in names) else 2
+        rank = 0 if folded_query in names else 1 if any(value.startswith(folded_query) for value in names) else 2
         return rank, translate(name).casefold(), university["short_name"]
 
-    results.sort(key=relevance)
+    if ranks is None:
+        results.sort(key=relevance)
+    else:
+        results.sort(key=lambda entry: (ranks[entry[2]["name"]], entry[0]["short_name"]))
+    if interest is not None:
+        first_by_department = {}
+        for _, _, department in results:
+            first_by_department.setdefault(department["name"], department["id"])
+        results.sort(key=lambda entry: entry[2]["id"] != first_by_department[entry[2]["name"]])
 
     selection = list(dict.fromkeys(key for key in request.args.getlist("compare") if key in major_directory))[:2]
     page_size = 3
     pages = max(1, (len(results) + page_size - 1) // page_size)
     page = min(max(request.args.get("page", 1, type=int), 1), pages)
     start = (page - 1) * page_size
+    visible_results = results[start:start + page_size]
+    activities = {
+        department["id"]: work_examples[department["name"]]["ckb" if is_sorani() else "en"][1]
+        for _, _, department in visible_results
+        if interest is not None and department["name"] in work_examples
+    }
 
     def finder_url(anchor="find-a-major", **changes):
         options = dict(q=request.args.get("q", ""), major=query, campus=campus, page=page,
@@ -161,10 +238,11 @@ def major_finder():
         return url_for(request.endpoint, _anchor=anchor, **{key: value for key, value in options.items() if value})
 
     return dict(
-        major_query=query, major_campus=campus, major_results=results[start:start + page_size],
+        major_query=query, major_campus=campus, major_results=visible_results,
+        major_activities=activities,
         major_count=len(results), major_page=page, major_pages=pages, finder_url=finder_url,
         major_first=start + 1, major_last=min(start + page_size, len(results)),
-        major_suggestions=major_suggestions,
+        major_suggestions=major_suggestions, major_abbreviations=major_abbreviations,
         major_selection=selection,
         major_comparison=[(*major_directory[key], department_careers(major_directory[key][2])) for key in selection],
     )

@@ -1,0 +1,40 @@
+[
+  {
+    "en": "I like figuring out how things work",
+    "ckb": "حەز دەکەم بزانم شتەکان چۆن کار دەکەن",
+    "aliases": [
+      "how things work", "figuring out how things work", "how stuff works",
+      "how machines work", "building things", "i like building things",
+      "شتەکان چۆن کار دەکەن", "چۆن کار دەکەن", "ئامێرەکان چۆن کار دەکەن"
+    ],
+    "departments": ["Computer Science", "Civil Engineering", "Electrical Engineering"]
+  },
+  {
+    "en": "I like working with numbers",
+    "ckb": "حەز دەکەم بە ژمارە کار بکەم",
+    "aliases": [
+      "working with numbers", "work with numbers", "numbers", "i like numbers",
+      "i like math", "i like maths", "working with data", "i like working with data",
+      "کارکردن بە ژمارە", "ژمارە", "حەزم لە ژمارەیە", "حەزم لە بیرکارییە"
+    ],
+    "departments": ["Accounting", "Statistics and Informatics", "Economics"]
+  },
+  {
+    "en": "I want to help people",
+    "ckb": "دەمەوێت یارمەتی خەڵک بدەم",
+    "aliases": [
+      "help people", "helping people", "i like helping people", "i want to work with people",
+      "یارمەتیدانی خەڵک", "یارمەتی خەڵک بدەم", "حەز دەکەم یارمەتی خەڵک بدەم"
+    ],
+    "departments": ["Nursing", "Social Work", "Special Education", "Physiotherapy"]
+  },
+  {
+    "en": "I like writing and languages",
+    "ckb": "حەزم لە نووسین و زمانەکانە",
+    "aliases": [
+      "writing and languages", "writing", "i like writing", "i like languages",
+      "نووسین و زمانەکان", "نووسین", "حەزم لە نووسینە", "حەزم لە زمانەکانە"
+    ],
+    "departments": ["Translation", "Media", "English"]
+  }
+]

@@ -51,9 +51,15 @@
 
 .major-finder .major-primary:hover { background: #ead3ae; }
 .major-finder :is(a, button, input, select):focus-visible { outline: 3px solid var(--home-amber); outline-offset: 3px; }
-.major-suggestions, .major-pagination, .major-card-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
-.major-suggestions { margin-block: 14px 28px; }
-.major-suggestions a, .major-pagination a {
+.major-pagination, .major-card-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.major-finder .major-clear-filters {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    margin-block-start: 8px;
+    text-decoration: underline;
+}
+.major-pagination a {
     display: inline-flex;
     align-items: center;
     min-height: 42px;
@@ -63,9 +69,10 @@
     text-decoration: none;
     font-size: .92rem;
 }
-.major-suggestions a:hover, .major-pagination a:hover, .major-suggestions [aria-current] { background: var(--home-panel-hover); }
+.major-pagination a:hover { background: var(--home-panel-hover); }
 .major-shortlist {
     display: flex;
+    margin-block-start: 24px;
     flex-wrap: wrap;
     gap: 12px 20px;
     align-items: center;
